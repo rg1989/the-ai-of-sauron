@@ -102,9 +102,12 @@
 
 /* ---- the backlog (ui/log.js `peek`; owner, 2026-11-23: "show the already disappeared text ... semi-transparent,
    but still readable, and I could scroll through it ... like 20% opacity"). At rest an unseen strip over the
-   subtitle's words; under the pointer it grows upward, the newest line at the bottom (column-reverse starts the
-   scroll there), and the live subtitle steps aside. The Skip button stays on top of the strip. */
+   subtitle's words; under the pointer it shows the lines already told in that same box, the newest at the bottom
+   (column-reverse starts the scroll there), and the live words step aside. It is the words' box and no more: it
+   scrolls and never grows over the board (owner, 2026-12-01: "it should not block the rest of the screen"). It
+   ends above the Skip button, and Skip stays shown under the pointer, so it can always be pressed. */
 #speech {
+  --skip-room: 44px; /* the Skip button and its margin under the words (#subtitle #skipAll) */
   position: relative;
   width: min(880px, 100%);
 }
@@ -114,26 +117,27 @@
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0;
-  height: 110px;
+  top: 0;
+  bottom: var(--skip-room);
   display: flex;
   flex-direction: column-reverse;
   overflow-y: auto;
   opacity: 0;
   pointer-events: auto;
   scrollbar-width: thin;
-  transition:
-    opacity 0.2s ease,
-    height 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 #backlog:hover {
-  height: 42vh;
   opacity: var(--backlog-opacity);
 }
 
 #backlog:hover ~ #subtitle {
   visibility: hidden;
+}
+
+#backlog:hover ~ #subtitle #skipAll {
+  visibility: visible; /* the words step aside; Skip does not */
 }
 
 #backlogList {
