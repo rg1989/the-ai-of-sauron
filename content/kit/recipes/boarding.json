@@ -1,0 +1,11 @@
+{
+ "id": "boarding",
+ "about": "A partition of rough dark mine boards with a flat top and no roof: a store wall in a mine, a hoarding in a tunnel.",
+ "walls": {"piece": "wall-boards", "tall": 1.1},
+ "roof": null,
+ "cap": "#7a5634",
+ "door": null,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

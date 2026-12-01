@@ -1,0 +1,45 @@
+{
+ "id": "crystal-lamp",
+ "about": "An iron lamp post with a glowing crystal in its lantern.",
+ "hides": false,
+ "size": [
+  0.4,
+  0.4
+ ],
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/lightpost-single.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.75,
+   "tint": "#4a4744",
+   "grey": 0.92
+  },
+  {
+   "model": "cropots-crystals/crystal_28.glb",
+   "at": [
+    0,
+    1.66,
+    0.47
+   ],
+   "scale": 0.075,
+   "tint": "#bfe6ff",
+   "emit": 0.5,
+   "bright": 0.55
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    1.85,
+    0.45
+   ],
+   "colour": "#9fd8ff",
+   "size": 1.9
+  }
+ ]
+}

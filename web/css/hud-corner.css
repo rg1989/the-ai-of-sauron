@@ -1,0 +1,215 @@
+/* The HUD's top right corner (the story log, the sound, the game's menu) and the fault line (web/css/hud.css has
+   the rest). The corner's buttons are the action panel's kind (docs/action-panel.md section 5.4): a 44 px round
+   dark bronze frame with the gold rim of End turn (panel-frame.css), a game-icons.net glyph tinted parchment
+   through a CSS mask (web/js/ui/hud.js paintCorner), the styled tooltip under it from data-tip; the sound's glyph
+   is struck through while off. */
+
+/* ---- top right: the story log, the sound, the menu */
+#corner {
+  position: absolute;
+  top: var(--gutter);
+  right: var(--gutter);
+  display: flex;
+  gap: 8px;
+}
+
+#corner button.gi {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border: 2px solid rgba(217, 164, 65, 0.8);
+  background: radial-gradient(circle, #3e2e1a 0, #21180f 72%);
+  backdrop-filter: none;
+  box-shadow:
+    inset 0 0 12px rgba(0, 0, 0, 0.7),
+    0 3px 10px rgba(0, 0, 0, 0.55);
+  transition:
+    box-shadow 0.2s,
+    background 0.2s,
+    transform 0.1s;
+}
+
+#corner button.gi:hover,
+#corner button.gi:focus-visible {
+  outline: none;
+  border-color: var(--gold-bright);
+  background: radial-gradient(circle, #4f3b20 0, #2a1f13 72%);
+  box-shadow:
+    inset 0 0 12px rgba(0, 0, 0, 0.6),
+    0 0 16px rgba(242, 194, 90, 0.55);
+}
+
+#corner .cglyph {
+  width: 24px;
+  height: 24px;
+  background: #eadcbc;
+  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+
+#corner button.gi:hover .cglyph {
+  background: var(--gold-pale);
+  transform: scale(1.08);
+}
+
+/* the sound while off: the lyre dimmed under a red-brown stroke */
+#muteBtn .strike {
+  display: none;
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 50%;
+  height: 3px;
+  margin-top: -1.5px;
+  border-radius: 2px;
+  background: #e0674f;
+  box-shadow: 0 0 0 1.5px #21180f;
+  transform: rotate(-45deg);
+}
+
+#muteBtn.muted .strike {
+  display: block;
+}
+
+#muteBtn.muted .cglyph {
+  background: #8f816c;
+}
+
+/* the styled tooltip: a dark card with a gold edge under the button, its right edge on the button's */
+#corner button.gi[data-tip]::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 8px);
+  right: -2px;
+  padding: 4px 10px 5px;
+  border-radius: 8px;
+  border: 1px solid rgba(217, 164, 65, 0.65);
+  border-top: 2px solid var(--gold);
+  background: linear-gradient(to bottom, #2a2017, #15100b);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  font: 600 13px var(--serif);
+  white-space: nowrap;
+  color: var(--gold-pale);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s;
+}
+
+#corner button.gi:hover::after,
+#corner button.gi:focus-visible::after {
+  opacity: 1;
+  transition-delay: 0.25s;
+}
+
+/* ---- the fault line: the board could not start (a module, the catalog or a zone is missing) */
+#fault {
+  position: fixed;
+  left: 50%;
+  top: 38%;
+  transform: translate(-50%, -50%);
+  z-index: 30;
+  max-width: min(640px, calc(100vw - 2 * var(--gutter)));
+  padding: 16px 22px;
+  border-radius: 12px;
+  border: 1px solid var(--bad);
+  background: rgba(16, 13, 11, 0.95);
+  color: var(--text);
+  font: 15px/1.45 var(--serif);
+  text-align: center;
+}
+
+.pcard .marks {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.pcard .mark {
+  padding: 0 6px;
+  border-radius: 6px;
+  font: 600 10px/16px var(--sans);
+  letter-spacing: 0.04em;
+  cursor: help;
+  color: #fff1c9;
+  background: rgba(212, 175, 55, 0.22);
+  border: 1px solid rgba(242, 194, 90, 0.55);
+}
+
+.pcard .mark.bad {
+  color: #ffd6cf;
+  background: rgba(190, 60, 50, 0.25);
+  border-color: rgba(230, 110, 95, 0.6);
+}
+
+.pcard .mark.conc {
+  color: #e3d8ff;
+  background: rgba(140, 110, 220, 0.22);
+  border-color: rgba(185, 150, 255, 0.6);
+}
+
+/* a sneaking hero (docs/sight-and-sneak.md section 5): the quiet sea green of the Sneak tile */
+.pcard .mark.sneak {
+  color: #d6faea;
+  background: rgba(110, 225, 175, 0.16);
+  border-color: rgba(143, 227, 192, 0.6);
+  font-style: italic;
+}
+
+/* ---- the story drawer's button while a newly pinned quest waits to be read (ui/quest-fresh.js): a quiet gold
+   glow that breathes, the old game's quest book's (archive web/css/play/quests.css), until the drawer opens */
+#corner #logBtn.fresh {
+  border-color: var(--gold-bright);
+  animation: quest-fresh 1.6s ease-in-out infinite;
+}
+
+@keyframes quest-fresh {
+  50% {
+    box-shadow:
+      inset 0 0 12px rgba(0, 0, 0, 0.6),
+      0 0 14px 4px rgba(255, 210, 120, 0.7);
+  }
+}
+
+/* the DM's patience with a card's player (ui/moods.js, docs/notes/patience-design.md section 5): a small word before
+   the player's name, warmer to hotter as the mood rises; nothing at calm */
+.pcard .who .mood {
+  display: inline-block;
+  margin-right: 5px;
+  padding: 0 5px;
+  border-radius: 6px;
+  font: 600 10px/15px var(--sans);
+  letter-spacing: 0.04em;
+  vertical-align: 1px;
+  cursor: help;
+  border: 1px solid transparent;
+}
+
+.pcard .who .mood.amused {
+  color: #e2f5d4;
+  background: rgba(110, 190, 90, 0.18);
+  border-color: rgba(150, 215, 120, 0.55);
+}
+
+.pcard .who .mood.irritated {
+  color: #ffe6b8;
+  background: rgba(220, 150, 40, 0.24);
+  border-color: rgba(240, 175, 70, 0.65);
+}
+
+.pcard .who .mood.angry {
+  color: #ffd6cb;
+  background: rgba(215, 85, 50, 0.32);
+  border-color: rgba(240, 110, 80, 0.75);
+}
+
+.pcard .who .mood.fed_up {
+  color: #fff3ef;
+  background: rgba(175, 30, 30, 0.6);
+  border-color: rgba(255, 95, 80, 0.9);
+  box-shadow: 0 0 8px rgba(255, 80, 60, 0.45);
+}

@@ -1,0 +1,184 @@
+/* The bottom of the play screen (owner, 2026-11-22): the hero's round card at the left mirrors the round minimap at
+   the right, both in the ornate bronze ring (web/img/hud/ring.png, tools/cut_ring.py; its hole is 72% of its width);
+   the action bar and the text box above it stand between them, on the same bottom line, in the game menu's rune
+   frame (web/img/menu/frame.webp). The card: the portrait round in the middle, an outer ring of health and an inner
+   ring of the squares left to walk (web/js/ui/hero-gauges.js), both open at the bottom, where the name and the
+   numbers sit. A click on the card opens the sheet. */
+:root {
+  --edge: 30px; /* in from the screen's edge, at the left, the right and the bottom */
+  --side: 236px; /* the hero card's width and the minimap's, ring and all */
+  --hole: 13.5%; /* the ring's band: the inside starts this far in */
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --edge: 16px;
+    --side: 176px;
+  }
+}
+
+/* ---- the ring round both: over its content, never in the way of a click */
+#heroCard::after,
+#minimap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/img/hud/ring.png") center / contain no-repeat;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.75));
+  pointer-events: none;
+}
+
+/* ---- the hero's round card */
+#heroCard {
+  position: absolute;
+  left: var(--edge);
+  bottom: var(--edge);
+  width: var(--side);
+  height: var(--side);
+  z-index: 5;
+}
+
+#heroCard[hidden] {
+  display: none;
+}
+
+#heroCard .hero {
+  --face: 50%;
+  position: absolute;
+  inset: var(--hole);
+  display: block;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #2c2219 0%, #140f0b 70%);
+  box-shadow: inset 0 0 18px #000;
+  overflow: hidden;
+}
+
+#heroCard.mine .hero {
+  box-shadow:
+    inset 0 0 18px #000,
+    inset 0 0 0 2px rgba(242, 194, 90, 0.45);
+}
+
+#heroCard .gauges {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#heroCard .gauges circle {
+  fill: none;
+  stroke-linecap: round;
+}
+
+#heroCard .gauges .track {
+  stroke: rgba(0, 0, 0, 0.55);
+}
+
+#heroCard .gauges .health {
+  stroke-width: 5.5;
+}
+
+#heroCard .gauges .moves {
+  stroke-width: 3.2;
+}
+
+#heroCard .gauges .fill.health {
+  stroke: #5fcf4f;
+  filter: drop-shadow(0 0 2px rgba(95, 207, 79, 0.7));
+  transition: stroke-dasharray 0.4s ease;
+}
+
+#heroCard .gauges .fill.health.mid {
+  stroke: #e9b83c;
+}
+
+#heroCard .gauges .fill.health.low {
+  stroke: #e0553f;
+}
+
+#heroCard .gauges .fill.moves {
+  stroke: #5fd6c4;
+  transition: stroke-dasharray 0.3s ease;
+}
+
+#heroCard .gauges.no-moves .moves {
+  opacity: 0.25;
+}
+
+#heroCard .portrait {
+  position: absolute;
+  left: 25%;
+  top: 14%;
+  width: var(--face);
+  height: var(--face);
+}
+
+#heroCard .hero-name {
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  top: 67%;
+  font-size: 13px;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+
+#heroCard .hp {
+  display: none; /* the ring is the health */
+}
+
+#heroCard .stats {
+  position: absolute;
+  left: 12%;
+  right: 12%;
+  top: 77%;
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+
+#heroCard .stats::before {
+  content: attr(data-hp);
+  font: 700 11px/16px var(--sans);
+  color: #e9f7e4;
+}
+
+#heroCard .hero-moves {
+  display: inline-block;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid rgba(95, 214, 196, 0.55);
+  background: rgba(95, 214, 196, 0.12);
+  font: 600 10px/14px var(--sans);
+  color: #d6faea;
+}
+
+#heroCard .hero-moves[hidden] {
+  display: none;
+}
+
+#heroCard .marks {
+  position: absolute;
+  left: 50%;
+  top: 102%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(var(--side) * 1.2);
+}
+
+/* ---- the action bar and the text box in the rune frame (over panel-frame.css and deck.css, loaded later) */
+body #turnbar {
+  border: 0;
+  border-image: url("/img/menu/frame.webp") 300 / 20px / 3px round; /* lighter (owner: "a bit overdone") */
+  background-clip: padding-box;
+  padding: 12px 16px 9px 18px;
+}
+
+body #composer {
+  border: 0;
+  border-image: url("/img/menu/frame.webp") 300 / 16px / 2px round;
+  background-clip: padding-box;
+  padding: 8px 10px 8px 14px;
+  margin-bottom: 10px; /* a small gap above the action bar (owner, 2026-11-22) */
+}

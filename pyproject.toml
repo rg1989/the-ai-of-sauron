@@ -1,0 +1,29 @@
+[project]
+name = "ai-dm"
+version = "0.1.0"
+description = "A voiced, multiplayer, 3D AI game master"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "kokoro-onnx>=0.4",
+    "parakeet-mlx>=0.3 ; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff==0.6.9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10

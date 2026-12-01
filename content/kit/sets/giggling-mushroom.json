@@ -1,0 +1,19 @@
+{
+ "id": "giggling-mushroom",
+ "about": "A fat red mushroom that shakes as if it were laughing.",
+ "size": [
+  1.0,
+  1.0
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/mushroom_red.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 6.5
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weapons: dev page</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #1c1916;
+        color: #eee3cf;
+        font:
+          13px/1.4 system-ui,
+          sans-serif;
+      }
+      #stage {
+        position: absolute;
+        inset: 0 240px 0 0;
+      }
+      #panel {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 224px;
+        padding: 8px;
+        overflow-y: auto;
+        background: #26211c;
+      }
+      #panel h3 {
+        margin: 10px 0 4px;
+        font-size: 12px;
+        text-transform: uppercase;
+        color: #b9a98c;
+      }
+      #panel button,
+      #panel select {
+        margin: 2px;
+        padding: 3px 7px;
+        background: #3a3229;
+        color: #f1e7d4;
+        border: 1px solid #5a4d3e;
+        border-radius: 4px;
+      }
+      #panel select {
+        width: 205px;
+      }
+      #log {
+        white-space: pre-wrap;
+        font:
+          11px ui-monospace,
+          monospace;
+        color: #cdbf9f;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="panel">
+      <h3>Hero</h3>
+      <select id="hero"></select>
+      <h3>Weapon in the hand</h3>
+      <select id="held"></select>
+      <h3>Camera</h3>
+      <div id="views"></div>
+      <h3>Log</h3>
+      <div id="log"></div>
+    </div>
+    <script type="module">
+      // The fit check of docs/weapons.md section 2: every ready hero in a row with its kit weapon in the hand,
+      // and a rack of every generated weapon skin. ?hero=<id>&item=<id>&skin=<id> shows one hero holding one.
+      //   window.weapons: {ready, state, hold(hero, item, skin?) -> Promise, reset() -> Promise,
+      //                    view("row" | hero id, side = "front" | "right" | "left" | "behind" | "play"),
+      //                    view("rack", skin?) the whole rack, or one skin close up with its neighbours,
+      //                    kit(hero) -> [{item, skin}], errors() -> [text]}
+      import { H, HEROES, ROW, STEP, W, holdsWith, kitOf, stateOf } from "./weapons-cast.js";
+      import { SPACING, buildRack, rackSkins } from "./weapons-rack.js";
+      import { makeMiniStage } from "./mini-stage.js";
+      import { makeFigures } from "../js/board/figures/index.js";
+
+      const RACK = { x: 1.5, z: H - 3.5 }; // beyond the last hero of the diagonal
+      const SIDES = { front: 0, left: Math.PI / 2, behind: Math.PI, right: -Math.PI / 2 };
+      const query = new URLSearchParams(location.search);
+      const only = query.get("hero")
+        ? { hero: query.get("hero"), item: query.get("item"), skin: query.get("skin") }
+        : null;
+      const log = (text) => (document.getElementById("log").textContent = text);
+
+      async function readAll() {
+        const read = (path) => fetch(path).then((r) => r.json());
+        const [figures, skins, items] = await Promise.all(
+          ["figures", "skins", "items"].map((n) => read(`/content/catalog/${n}.json`)),
+        );
+        const heroes = await Promise.all(HEROES.map((id) => read(`/content/heroes/${id}.json`)));
+        return { catalog: { figures, skins, items }, heroes };
+      }
+
+      // The whole rack, or (side: a skin id) that skin and its neighbours close up.
+      function rackView(skin) {
+        const ids = rackSkins(weapons.catalog);
+        const at = ids.indexOf(skin);
+        if (skin !== "front" && at < 0) throw new Error(`no skin ${skin} on the rack`);
+        if (at < 0) {
+          const middle = RACK.x + ((ids.length - 1) * SPACING) / 2;
+          return weapons.stage.view({ x: middle, y: RACK.z, yaw: 0, tilt: 0.3, dist: ids.length * 1.2 });
+        }
+        return weapons.stage.view({ x: RACK.x + at * SPACING, y: RACK.z, yaw: 0, tilt: 0.15, dist: 3.6 });
+      }
+
+      function view(name, side = "front") {
+        const s = weapons.stage;
+        const middle = ROW + 0.5 + (HEROES.length - 1) * STEP * 0.5;
+        if (name === "row")
+          return s.view({
+            x: middle,
+            y: middle,
+            yaw: -Math.PI / 4,
+            tilt: 0.3,
+            dist: HEROES.length * STEP * 1.35,
+          });
+        if (name === "rack") return rackView(side);
+        const f = weapons.state.figures.find((x) => x.id === name);
+        if (!f) throw new Error(`no hero ${name} on the page`);
+        const at = { x: f.cell[0] + 0.5, y: f.cell[1] + 0.5 };
+        if (side === "play") return s.view({ ...at, yaw: 0.35, tilt: 0.75, dist: 13 });
+        if (!(side in SIDES)) throw new Error(`no side ${side}`);
+        return s.view({ ...at, yaw: SIDES[side], tilt: 0.12, dist: 3.4 });
+      }
+
+      async function hold(id, item, skin) {
+        const hero = weapons.heroes.find((h) => h.id === id);
+        if (!hero) throw new Error(`no hero ${id}`);
+        const next = JSON.parse(JSON.stringify(weapons.state));
+        next.v += 1;
+        next.figures.find((f) => f.id === id).holds = holdsWith(hero, weapons.catalog, { item, skin });
+        weapons.state = next;
+        await weapons.board.sync(next);
+        log(`${id} holds ${item} (${skin || "its default skin"}); errors: ${weapons.board.errors().length}`);
+      }
+
+      async function reset() {
+        weapons.state = { ...stateOf(weapons.catalog, weapons.heroes, only), v: weapons.state.v + 1 };
+        await weapons.board.sync(weapons.state);
+      }
+
+      function fillHeld() {
+        const id = document.getElementById("hero").value;
+        const hero = weapons.heroes.find((h) => h.id === id);
+        const select = document.getElementById("held");
+        const own = kitOf(hero, weapons.catalog).map((k) => `${k.item}|${k.skin}`);
+        const rack = rackSkins(weapons.catalog).flatMap((skin) =>
+          Object.entries(weapons.catalog.items)
+            .filter(([, it]) => it.skin === skin)
+            .map(([item]) => `${item}|${skin}`),
+        );
+        const all = [...new Set([...own, ...rack])];
+        select.innerHTML = all.map((v) => `<option value="${v}">${v.replace("|", " · ")}</option>`).join("");
+      }
+
+      function panel() {
+        const heroSelect = document.getElementById("hero");
+        heroSelect.innerHTML = weapons.state.figures
+          .map((f) => `<option value="${f.id}">${f.name}</option>`)
+          .join("");
+        heroSelect.onchange = fillHeld;
+        document.getElementById("held").onchange = (e) => {
+          const [item, skin] = e.target.value.split("|");
+          hold(heroSelect.value, item, skin).catch((err) => log(`error: ${err.message}`));
+        };
+        const add = (text, run) => {
+          const b = document.createElement("button");
+          b.textContent = text;
+          b.onclick = run;
+          document.getElementById("views").appendChild(b);
+        };
+        add("row", () => view("row"));
+        add("rack", () => view("rack"));
+        for (const side of [...Object.keys(SIDES), "play"]) add(side, () => view(heroSelect.value, side));
+        add("reset", () => reset());
+        fillHeld();
+      }
+
+      const { catalog, heroes } = await readAll();
+      const stage = makeMiniStage(document.getElementById("stage"), W, H);
+      const board = makeFigures(stage, catalog);
+      const weapons = {
+        stage,
+        board,
+        catalog,
+        heroes,
+        state: stateOf(catalog, heroes, only),
+        view,
+        hold,
+        reset,
+      };
+      weapons.kit = (id) =>
+        kitOf(
+          heroes.find((h) => h.id === id),
+          catalog,
+        );
+      weapons.errors = () => board.errors();
+      window.weapons = weapons;
+      panel();
+      await board.sync(weapons.state);
+      await buildRack(stage.scene, catalog, RACK);
+      view(only ? only.hero : "row");
+      weapons.ready = true;
+      log(
+        `ready: ${weapons.state.figures.length} heroes, ${STEP} squares apart; errors: ${board.errors().length}`,
+      );
+    </script>
+  </body>
+</html>

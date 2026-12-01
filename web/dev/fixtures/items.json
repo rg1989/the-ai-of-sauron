@@ -1,0 +1,85 @@
+{
+ "pie": {
+  "name": "pie",
+  "words": [
+   "pie",
+   "pies"
+  ],
+  "slot": "hand",
+  "use": "food",
+  "skin": "pie-berry",
+  "stats": {}
+ },
+ "quarterstaff": {
+  "name": "quarterstaff",
+  "words": [
+   "staff",
+   "quarterstaff"
+  ],
+  "slot": "hand",
+  "use": "staff",
+  "skin": "staff-crystal",
+  "stats": {
+   "damage": "1d6",
+   "versatile": "1d8",
+   "type": "bludgeoning",
+   "props": [
+    "versatile"
+   ]
+  }
+ },
+ "dagger": {
+  "name": "dagger",
+  "words": [
+   "dagger",
+   "knife"
+  ],
+  "slot": "hand",
+  "use": "dagger",
+  "skin": "dagger-steel",
+  "stats": {
+   "damage": "1d4",
+   "type": "piercing",
+   "props": [
+    "finesse",
+    "light",
+    "thrown"
+   ]
+  }
+ },
+ "shortsword": {
+  "name": "shortsword",
+  "words": [
+   "sword",
+   "shortsword"
+  ],
+  "slot": "hand",
+  "use": "blade",
+  "skin": "sword-bronze",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "props": [
+    "finesse",
+    "light"
+   ]
+  }
+ },
+ "shortbow": {
+  "name": "shortbow",
+  "words": [
+   "bow",
+   "shortbow"
+  ],
+  "slot": "hand",
+  "use": "bow",
+  "skin": "bow-yew",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "props": [
+    "two-handed"
+   ]
+  }
+ }
+}

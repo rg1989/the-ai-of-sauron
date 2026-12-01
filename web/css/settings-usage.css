@@ -1,0 +1,80 @@
+/* Settings > Usage (ui/settings/usage.js): one row a paid service, its name in Cinzel with who runs it beside it,
+   a thin bar of the share used (gold; red when under a fifth is left), its words in the game's serif, the reset
+   time and Gemini's link in the pale gold of the panel's lines. A row that is off is its words only, muted. */
+
+#settings .usage-row {
+  margin: 12px 0;
+  padding: 10px 12px 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(8, 6, 5, 0.45);
+}
+
+#settings .usage-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-bottom: 6px;
+}
+
+#settings .usage-name {
+  font: 600 15px var(--display);
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+}
+
+#settings .usage-by {
+  font: italic 14px var(--serif);
+  color: var(--muted);
+}
+
+#settings .usage-bar {
+  height: 8px;
+  margin: 4px 0 8px;
+  border-radius: 4px;
+  background: rgba(234, 223, 205, 0.12);
+  overflow: hidden;
+}
+
+#settings .usage-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--gold);
+}
+
+#settings .usage-bar.low .usage-fill {
+  background: var(--bad);
+}
+
+#settings .usage-words,
+#settings .usage-more {
+  margin: 2px 0;
+  overflow-wrap: anywhere;
+}
+
+#settings .usage-words {
+  font: 16px var(--serif);
+  color: var(--text);
+}
+
+#settings .usage-more {
+  font: 14px var(--serif);
+  color: var(--muted);
+}
+
+#settings .usage-row.off .usage-words {
+  font-style: italic;
+  color: var(--muted);
+}
+
+#settings .usage-link {
+  display: inline-block;
+  margin-top: 4px;
+  font: 15px var(--serif);
+  color: var(--gold-pale);
+}
+
+#settings .usage-link:hover {
+  color: var(--gold-bright);
+}

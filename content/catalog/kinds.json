@@ -1,0 +1,533 @@
+{
+ "kobold": {
+  "worlds": ["dappled-downs"],
+  "name": "kobold",
+  "type": "dragon",
+  "saves": {"str": -2, "dex": 2, "con": -1, "int": -1, "wis": -2, "cha": -1},
+  "model": "creatures/kobold",
+  "size": "small",
+  "cr": "1/8",
+  "stats": {
+   "hp": 5,
+   "ac": 12,
+   "speed": 6,
+   "init": 2,
+   "attacks": [
+    {
+     "id": "claws",
+     "name": "claws",
+     "to_hit": 4,
+     "damage": "1d4+2",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "slashing"
+    }
+   ]
+  },
+  "traits": ["pack tactics"],
+  "about": "Tiny dragon-folk, brave only in a crowd: with a friend beside them they get advantage. Bright sun spoils their aim.",
+  "tip": "Split them up! A lonely kobold misses a lot, and one standing in sunshine misses even more.",
+  "befriend": "Call them 'mighty dragon-kin'. Kobolds adore being told they are related to dragons.",
+  "trick": "Lure them into the sunshine with something shiny, then watch them squint.",
+  "teaches": "advantage and disadvantage",
+  "spawnable": true,
+  "voice": "kobold"
+ },
+ "mimic": {
+  "worlds": ["dappled-downs"],
+  "name": "mimic",
+  "type": "monstrosity",
+  "saves": {"str": 3, "dex": 1, "con": 2, "int": -3, "wis": 1, "cha": -1},
+  "immune": ["acid"],
+  "model": "creatures/mimic",
+  "size": "medium",
+  "cr": "2",
+  "stats": {
+   "hp": 58,
+   "ac": 12,
+   "speed": 3,
+   "init": 1,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "to_hit": 5,
+     "damage": "1d8+3",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "bite",
+     "type": "piercing"
+    }
+   ]
+  },
+  "traits": ["adhesive", "false appearance", "grappler"],
+  "about": "The treasure chest that bites! It looks exactly like a chest until you touch it, and then you're stuck to it.",
+  "tip": "Poke before you open: an Investigation check spots the fake. Stuck? Get free fast.",
+  "befriend": "Feed it a sandwich. A well-fed mimic coughs up the loot it swallowed.",
+  "trick": "Sit on it and tell boring stories. It pretends to be furniture until it nods off.",
+  "teaches": "disguise and Investigation",
+  "spawnable": false
+ },
+ "pseudodragon": {
+  "worlds": ["dappled-downs"],
+  "name": "pseudodragon",
+  "type": "dragon",
+  "saves": {"str": -2, "dex": 2, "con": 1, "int": 0, "wis": 1, "cha": 0},
+  "blindsight": 2,
+  "model": "creatures/pseudodragon",
+  "size": "tiny",
+  "cr": "1/4",
+  "stats": {
+   "hp": 7,
+   "ac": 13,
+   "speed": 3,
+   "init": 2,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "to_hit": 4,
+     "damage": "1d4+2",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "bite",
+     "type": "piercing"
+    },
+    {
+     "id": "sting",
+     "name": "sting",
+     "to_hit": 4,
+     "damage": "1d4+2",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "piercing"
+    }
+   ]
+  },
+  "traits": ["keen senses", "magic resistance", "limited telepathy"],
+  "about": "A dragon the size of a cat that talks in pictures right inside your head. Its tail sting makes you drowsy.",
+  "tip": "Magic Resistance gives it advantage on saves against spells. Use a plain old net, or snacks.",
+  "befriend": "Offer it a warm sunny windowsill and a spoonful of honey. It may adopt you.",
+  "trick": "Show it a pretty gem and look away. It will be busy hoarding it.",
+  "teaches": "magic resistance",
+  "spawnable": false
+ },
+ "gelatinous-cube": {
+  "worlds": ["dappled-downs"],
+  "name": "gelatinous cube",
+  "type": "ooze",
+  "saves": {"str": 2, "dex": -4, "con": 5, "int": -5, "wis": -2, "cha": -5},
+  "immune": ["acid"],
+  "blindsight": 12,
+  "model": "creatures/gelatinous-cube",
+  "size": "large",
+  "cr": "2",
+  "stats": {
+   "hp": 84,
+   "ac": 6,
+   "speed": 3,
+   "init": -4,
+   "attacks": [
+    {
+     "id": "pseudopod",
+     "name": "pseudopod",
+     "to_hit": 4,
+     "damage": "3d6",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "slam",
+     "type": "acid"
+    }
+   ]
+  },
+  "traits": ["ooze cube", "transparent", "engulf"],
+  "about": "A see-through jelly block that slurps up everything in the hall: bones, coins and adventurers.",
+  "tip": "Spot it first (Passive Perception)! Then step aside: a Dexterity save keeps you from being engulfed.",
+  "befriend": "It doesn't have feelings, but it loves tidying. Show it a messy room.",
+  "trick": "It only moves straight ahead. Lead it into a dead end and walk round it.",
+  "teaches": "surprise and Passive Perception",
+  "spawnable": false
+ },
+ "giant-badger": {
+  "worlds": ["dappled-downs"],
+  "name": "giant badger",
+  "type": "beast",
+  "saves": {"str": 1, "dex": 0, "con": 3, "int": -4, "wis": 1, "cha": -3},
+  "resist": ["poison"],
+  "model": "creatures/giant-badger",
+  "size": "medium",
+  "cr": "1/4",
+  "stats": {
+   "hp": 13,
+   "ac": 10,
+   "speed": 6,
+   "init": 0,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "to_hit": 3,
+     "damage": "1d6+1",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "bite",
+     "type": "piercing"
+    },
+    {
+     "id": "claws",
+     "name": "claws",
+     "to_hit": 3,
+     "damage": "2d4+1",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "slashing"
+    }
+   ]
+  },
+  "traits": ["keen smell", "multiattack"],
+  "about": "A grumpy digging machine with a bite and a claw every turn. It can tunnel under the ground!",
+  "tip": "It can't see far in the dark (30 feet). Stand on bare rock where it can't dig.",
+  "befriend": "Give it a worm sandwich and scratch behind its ears.",
+  "trick": "Its nose is keen: leave a trail of something smelly leading away from you.",
+  "teaches": "special senses: darkvision and a keen nose",
+  "spawnable": false
+ },
+ "steam-mephit": {
+  "worlds": ["dappled-downs"],
+  "name": "steam mephit",
+  "type": "elemental",
+  "saves": {"str": -3, "dex": 0, "con": 0, "int": 0, "wis": 0, "cha": 1},
+  "immune": ["fire", "poison"],
+  "model": "creatures/steam-mephit",
+  "size": "small",
+  "cr": "1/4",
+  "stats": {
+   "hp": 21,
+   "ac": 10,
+   "speed": 6,
+   "init": 0,
+   "attacks": [
+    {
+     "id": "claws",
+     "name": "claws",
+     "to_hit": 2,
+     "damage": "1d4",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "slashing"
+    }
+   ]
+  },
+  "traits": ["death burst", "steam breath"],
+  "about": "A grumpy little puff of steam. When it is beaten it pops in a burst of hot steam: step back!",
+  "tip": "When it is nearly beaten, hit it from range, or be ready for a Dexterity saving throw when it bursts.",
+  "befriend": "Flatter it. Tell it how dramatic and misty it looks. Mephits are terribly vain.",
+  "trick": "Hand it a mirror. It will admire itself for ages.",
+  "teaches": "saving throws (Dexterity)",
+  "spawnable": false
+ },
+ "risen-dead": {
+  "worlds": ["karnholt-vale"],
+  "name": "risen dead",
+  "type": "undead",
+  "tags": ["undead"],
+  "saves": {
+   "str": 1,
+   "dex": -2,
+   "con": 3,
+   "int": -4,
+   "wis": 0,
+   "cha": -3
+  },
+  "immune": [
+   "poison"
+  ],
+  "model": "karnholt-vale/risen-dead",
+  "size": "medium",
+  "cr": "1/4",
+  "stats": {
+   "hp": 15,
+   "ac": 8,
+   "speed": 4,
+   "init": -2,
+   "attacks": [
+    {
+     "id": "slam",
+     "name": "slam",
+     "to_hit": 3,
+     "damage": "1d8+1",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "bludgeoning"
+    }
+   ]
+  },
+  "traits": [
+   "darkvision"
+  ],
+  "about": "One of the village dead, out of the grave in its burial shirt. Slow and stupid, but it does not feel pain and it does not stop.",
+  "tip": "It is slow: step back out of its reach and it spends its turn walking. It never runs and never tires.",
+  "befriend": "Lay it to rest: say its name and what it left undone, and the dead thing remembers and lies down.",
+  "trick": "The dead follow sound and old habit: a church bell turns them, and a shut gate holds them.",
+  "teaches": "slow foes and keeping your distance",
+  "spawnable": true,
+  "voice": "risen-dead",
+  "voice_of": "none"
+ },
+ "risen-pale": {
+  "worlds": ["karnholt-vale"],
+  "name": "pale dead",
+  "type": "undead",
+  "tags": ["undead"],
+  "saves": {
+   "str": 0,
+   "dex": 0,
+   "con": 2,
+   "int": -4,
+   "wis": 0,
+   "cha": -3
+  },
+  "immune": [
+   "poison"
+  ],
+  "model": "karnholt-vale/risen-pale",
+  "size": "medium",
+  "cr": "1/8",
+  "stats": {
+   "hp": 11,
+   "ac": 9,
+   "speed": 6,
+   "init": 0,
+   "attacks": [
+    {
+     "id": "slam",
+     "name": "slam",
+     "to_hit": 3,
+     "damage": "1d6+1",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "bludgeoning"
+    }
+   ]
+  },
+  "traits": [
+   "darkvision"
+  ],
+  "about": "A dead body drained white: smaller and lighter than the other risen, and quicker on its bare feet.",
+  "tip": "It closes fast and hits softer than the others; it falls sooner too.",
+  "befriend": "Lay it to rest by its name and what it left undone.",
+  "trick": "A church bell turns it; a shut gate holds it.",
+  "teaches": "quick foes",
+  "spawnable": true,
+  "voice": "risen-pale",
+  "voice_of": "none"
+ },
+ "grave-brute": {
+  "worlds": ["karnholt-vale"],
+  "name": "grave brute",
+  "type": "undead",
+  "tags": ["undead"],
+  "saves": {
+   "str": 3,
+   "dex": -2,
+   "con": 4,
+   "int": -4,
+   "wis": 0,
+   "cha": -3
+  },
+  "immune": [
+   "poison"
+  ],
+  "model": "karnholt-vale/grave-brute",
+  "size": "medium",
+  "cr": "1",
+  "stats": {
+   "hp": 30,
+   "ac": 9,
+   "speed": 3,
+   "init": -3,
+   "attacks": [
+    {
+     "id": "greataxe",
+     "name": "greataxe",
+     "to_hit": 4,
+     "damage": "1d12+2",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "axe",
+     "type": "slashing"
+    }
+   ]
+  },
+  "traits": [
+   "darkvision"
+  ],
+  "about": "A huge dead man black with grave earth, slower than the other risen and far stronger, with a woodsman's greataxe.",
+  "tip": "Every blow of the greataxe is heavy: keep out of its reach, and let the slow thing come to you.",
+  "befriend": "Lay it to rest by its name and what it left undone.",
+  "trick": "A church bell turns it; a shut gate holds it.",
+  "teaches": "heavy blows and reach",
+  "spawnable": true,
+  "voice": "grave-brute",
+  "voice_of": "none"
+ },
+ "wolf": {
+  "worlds": ["karnholt-vale"],
+  "name": "wolf",
+  "type": "beast",
+  "saves": {
+   "str": 2,
+   "dex": 2,
+   "con": 1,
+   "int": -4,
+   "wis": 1,
+   "cha": -2
+  },
+  "model": "karnholt-vale/wolf",
+  "size": "medium",
+  "cr": "1/4",
+  "stats": {
+   "hp": 11,
+   "ac": 12,
+   "speed": 8,
+   "init": 2,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "to_hit": 4,
+     "damage": "1d6+2",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "piercing"
+    }
+   ]
+  },
+  "traits": [
+   "pack tactics",
+   "darkvision"
+  ],
+  "about": "One of the lord's grey mountain wolves: quick, silent, and never alone. With a packmate at the same throat it bites with advantage.",
+  "tip": "Never let two of them on one hero: back into a corner or a doorway so only one can reach you.",
+  "befriend": "The lord's wolves take nothing from a stranger's hand; a lone one whose pack has fallen can be stared down and sent off.",
+  "trick": "Fire and the church bell turn them, and the pack follows its leader.",
+  "teaches": "pack tactics and fighting from a wall",
+  "spawnable": true,
+  "voice": "wolf",
+  "voice_of": "none"
+ },
+ "pack-leader": {
+  "worlds": ["karnholt-vale"],
+  "name": "pack leader",
+  "type": "beast",
+  "saves": {
+   "str": 3,
+   "dex": 2,
+   "con": 2,
+   "int": -3,
+   "wis": 1,
+   "cha": -1
+  },
+  "model": "karnholt-vale/pack-leader",
+  "size": "medium",
+  "cr": "1/2",
+  "stats": {
+   "hp": 22,
+   "ac": 13,
+   "speed": 8,
+   "init": 2,
+   "attacks": [
+    {
+     "id": "bite",
+     "name": "bite",
+     "to_hit": 5,
+     "damage": "1d8+3",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "piercing"
+    }
+   ]
+  },
+  "traits": [
+   "pack tactics",
+   "darkvision"
+  ],
+  "about": "The leader of the lord's wolves: a huge dark wolf, heavier than the others and cleverer. It sends its pack in first, and when the pack is gone it runs.",
+  "tip": "Kill the pack and the leader runs: it does not fight alone.",
+  "befriend": "It answers only to the lord; once its pack is down it can be stared down and sent off.",
+  "trick": "It follows its master's call: fire and the church bell turn it, and it will not fight alone.",
+  "teaches": "pack leaders and foes that run",
+  "spawnable": true,
+  "voice": "pack-leader",
+  "voice_of": "none"
+ },
+ "night-bride": {
+  "worlds": ["karnholt-vale"],
+  "name": "night bride",
+  "type": "undead",
+  "tags": ["undead"],
+  "saves": {
+   "str": 3,
+   "dex": 6,
+   "con": 3,
+   "int": 0,
+   "wis": 3,
+   "cha": 1
+  },
+  "resist": [
+   "necrotic"
+  ],
+  "model": "karnholt-vale/sabine",
+  "size": "medium",
+  "cr": "5",
+  "stats": {
+   "hp": 90,
+   "ac": 16,
+   "speed": 6,
+   "init": 3,
+   "attacks": [
+    {
+     "id": "claws",
+     "name": "claws",
+     "to_hit": 6,
+     "damage": "2d4+3",
+     "reach": 1,
+     "range": 0,
+     "kind": "melee",
+     "use": "claws",
+     "type": "slashing"
+    }
+   ]
+  },
+  "traits": [
+   "darkvision"
+  ],
+  "about": "One of the lord's brides: a dead woman who walks by night, drinks the living and casts no reflection.",
+  "tip": "She is quick and cold and far stronger than she looks: fight her two at a time, or not at all.",
+  "befriend": "She will not be laid to rest; she can be bargained with, if she is losing.",
+  "trick": "A mirror, holy water and the grey of dawn drive her off.",
+  "teaches": "foes who bargain",
+  "spawnable": false
+ }
+}

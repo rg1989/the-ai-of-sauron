@@ -1,0 +1,11 @@
+{
+ "id": "cottage-plank",
+ "about": "A sky-blue plank cottage under an old thatch, a green door and small red-shuttered windows.",
+ "walls": {"piece": "wall-plank", "tall": 2.0},
+ "roof": {"kind": "gable", "piece": "roof-thatch", "gable": "gable-plank", "pitch": 40, "overhang": 0.38, "tile": 2.4, "tint": "#d9ccb4", "max": 3.8},
+ "door": "door-green",
+ "window": "window-small",
+ "dress": true,
+ "posts": "#4a3a2a",
+ "chimney": false
+}

@@ -1,0 +1,23 @@
+{
+ "id": "headstone-bevel",
+ "about": "A plain square headstone at the head of a grave, a name and two dates cut into it.",
+ "size": [
+  0.9,
+  0.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/gravestone-bevel.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.0,
+   "grey": 1,
+   "tint": "#8a8986"
+  }
+ ]
+}

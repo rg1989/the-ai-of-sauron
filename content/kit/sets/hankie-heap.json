@@ -1,0 +1,31 @@
+{
+ "id": "hankie-heap",
+ "about": "A heap of crumpled handkerchiefs as tall as a table: lumps of white and pastel cloth, each lump its own handkerchief's colour, with flat squares of handkerchief, each its own colour, draped flat on its slopes, one on its crown and one slipped onto the floor at its foot.",
+ "size": [1.0, 1.0],
+ "parts": [
+  {"shape": "disc", "size": [0.5, 24], "at": [0, 0.004, 0], "tint": "#2a241e", "bright": 1},
+  {"shape": "cone", "size": [0.46, 0.5, 28], "at": [0, 0, 0], "tint": "#efe6d8", "bright": 1.05, "crumple": 1.3},
+  {"shape": "cone", "size": [0.17, 0.13, 28], "at": [0.089, 0.0, 0.287], "lean": -4.2, "turn": 54.3, "tint": "#f4c2cf", "bright": 1.05, "crumple": 0.5},
+  {"shape": "cone", "size": [0.2, 0.17, 28], "at": [0.318, 0.02, 0.168], "lean": 3.6, "turn": 26.1, "tint": "#bcd6f2", "bright": 1.05, "crumple": 2.4},
+  {"shape": "cone", "size": [0.23, 0.13, 28], "at": [0.287, 0.0, -0.089], "lean": 0.9, "turn": 131.6, "tint": "#f1e3a6", "bright": 1.05, "crumple": 4.3},
+  {"shape": "cone", "size": [0.17, 0.17, 28], "at": [0.168, 0.02, -0.318], "lean": -10.6, "turn": 182.7, "tint": "#c4e6b8", "bright": 1.05, "crumple": 6.199999999999999},
+  {"shape": "cone", "size": [0.2, 0.13, 28], "at": [-0.089, 0.0, -0.287], "lean": -11.1, "turn": 156.1, "tint": "#f5f0e6", "bright": 1.05, "crumple": 8.1},
+  {"shape": "cone", "size": [0.23, 0.17, 28], "at": [-0.318, 0.02, -0.168], "lean": -10.3, "turn": 32.7, "tint": "#dcc6f2", "bright": 1.05, "crumple": 10.0},
+  {"shape": "cone", "size": [0.17, 0.13, 28], "at": [-0.287, 0.0, 0.089], "lean": -1.8, "turn": 297.7, "tint": "#f6cdb0", "bright": 1.05, "crumple": 11.899999999999999},
+  {"shape": "cone", "size": [0.2, 0.17, 28], "at": [-0.168, 0.02, 0.318], "lean": -9.0, "turn": 80.4, "tint": "#e9e4dc", "bright": 1.05, "crumple": 13.799999999999999},
+  {"shape": "cone", "size": [0.15, 0.12, 28], "at": [0.109, 0.36, 0.07], "lean": 5.1, "turn": 341.2, "tint": "#f7d0da", "bright": 1.05, "crumple": 9.0},
+  {"shape": "cone", "size": [0.15, 0.12, 28], "at": [0.07, 0.38, -0.109], "lean": 3.1, "turn": 142.8, "tint": "#c8def5", "bright": 1.05, "crumple": 11.7},
+  {"shape": "cone", "size": [0.15, 0.12, 28], "at": [-0.109, 0.4, -0.07], "lean": 19.1, "turn": 16.8, "tint": "#f3e9b8", "bright": 1.05, "crumple": 14.4},
+  {"shape": "cone", "size": [0.15, 0.12, 28], "at": [-0.07, 0.42, 0.109], "lean": 14.3, "turn": 104.3, "tint": "#d0ebc6", "bright": 1.05, "crumple": 17.1},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.131, 0.3, 0.36], "turn": 20, "lean": 47.1, "roll": 0, "tint": "#ff9fbf", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.441, 0.14, 0.118], "turn": 75, "lean": 63.7, "roll": 0, "tint": "#8fc0ff", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.321, 0.24, -0.269], "turn": 130, "lean": 53.8, "roll": 0, "tint": "#ffe27a", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [-0.041, 0.08, -0.467], "turn": 185, "lean": 69.3, "roll": 0, "tint": "#9fe3a8", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [-0.295, 0.33, -0.207], "turn": 235, "lean": 43.4, "roll": 0, "tint": "#ffffff", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [-0.417, 0.18, 0.152], "turn": 290, "lean": 59.9, "roll": 0, "tint": "#d0a8ff", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [-0.161, 0.06, 0.443], "turn": 340, "lean": 71.1, "roll": 0, "tint": "#ffb48a", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.1, 0.4, -0.273], "turn": 160, "lean": 33.3, "roll": 0, "tint": "#7fe0e0", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.0, 0.47, 0.0], "lean": 6, "turn": 79, "roll": -5, "tint": "#fff4e6", "bright": 1.0},
+  {"shape": "box", "size": [0.25, 0.005, 0.25], "at": [0.52, 0.008, 0.18], "lean": 0, "turn": 33, "roll": 0, "tint": "#ff9fbf", "bright": 1.0}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "stalagmite",
+ "about": "A tall point of rock.",
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/stone_tallC.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.0,
+   "bright": 0.85,
+   "tint": "#b49c8a",
+   "paint": "wall-rock",
+   "paintTall": 1.2
+  }
+ ]
+}

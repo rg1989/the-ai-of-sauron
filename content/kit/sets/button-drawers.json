@@ -1,0 +1,47 @@
+{
+ "id": "button-drawers",
+ "about": "A low cabinet of button drawers with an honesty jar on top.",
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Cabinet.gltf",
+   "at": [
+    0,
+    0,
+    -0.27
+   ],
+   "scale": 0.52
+  },
+  {
+   "model": "props/Vase_2.gltf",
+   "at": [
+    0.13,
+    0.52,
+    -0.27
+   ],
+   "scale": 0.26
+  },
+  {
+   "model": "props/SmallBottles_1.gltf",
+   "at": [
+    -0.18,
+    0.52,
+    -0.28
+   ]
+  },
+  {
+   "model": "props/Coin.gltf",
+   "at": [
+    -0.03,
+    0.53,
+    -0.22
+   ],
+   "lean": -90,
+   "scale": 2,
+   "bright": 2
+  }
+ ]
+}

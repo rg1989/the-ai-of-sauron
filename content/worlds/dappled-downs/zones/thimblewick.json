@@ -1,0 +1,555 @@
+{
+ "id": "thimblewick",
+ "name": "Thimblewick",
+ "place": "village",
+ "tags": ["thimblewick", "bloomfest", "dappled downs", "maypole", "festival tent", "inkwell tower"],
+ "width": 56,
+ "height": 42,
+ "light": 8,
+ "long_rest": true,
+ "critters": {"rat": 4, "frog": 5},
+ "ambience": "meadow",
+ "music": {"place": "village", "explore": "peaceful"},
+ "tint": "morning",
+ "about": "A village of round doors, flower boxes and candy-striped chimneys on the River Dapple, dressed for the Bloomfest in bunting that is losing a fight with the wind. Round the cobbled square stand the maypole, the stage, the Missing Pages board, the market stalls and the bell frame; the festival tent, the bakery and Butterbun Hall are close by.",
+ "places": [
+  {
+   "name": "The Inkwell Tower",
+   "at": "J11",
+   "about": "Professor Quillfeather's round stone tower: bookshelves to the ceiling, a hearth with a sneeze-proof kettle, a mountain of used handkerchiefs and an empty lectern. The round window the pages blew out of hangs open."
+  },
+  {
+   "name": "The Bloomfest Square",
+   "at": "AB19",
+   "about": "Cobbles round a ribboned maypole, the stage where the Mayor practises her speeches, a greengrocer's stall, a potion cart, an armourer's stall and the Missing Pages board."
+  },
+  {
+   "name": "The Festival Tent",
+   "at": "AC33",
+   "about": "A striped tent of long tables set with plates and mugs, and not a pie on them. On the judging dais sits the Grand Pie: nine berries, a lattice like lace, and a faint but definite heartbeat."
+  },
+  {
+   "name": "Well Lane",
+   "at": "K24",
+   "about": "A cobbled yard behind the bakery, walled in low stone, with a trail of pie crumbs and the old well: a round stone wall under a little red roof, its bucket rope going down, and down, to the Underburrow."
+  },
+  {
+   "name": "Granny Bramblewick's Windmill",
+   "at": "AX14",
+   "about": "Across the Big Bridge: the Candy-Stripe Windmill, where Granny lives among her knitting and her honey, with a scarecrow, a garden and two straw beehives gone terribly quiet."
+  }
+ ],
+ "doors": {
+  "I15": {"name": "the Inkwell Tower's door", "home": "Professor Barnaby Quillfeather"},
+  "U11": {"name": "the door of Butterbun Hall"},
+  "AH13": {"name": "the night watchman's door", "lock": 12},
+  "AX13": {"name": "the windmill's door"},
+  "E20": {"name": "a cottage door"},
+  "U28": {"name": "the bakery's door"},
+  "P38": {"name": "a cottage door"},
+  "E38": {"name": "the door of Number 3, Lower Lane", "lock": 13},
+  "AM12": {"name": "the door of Buttons & Bobbins"},
+  "AB39": {"name": "the tent's back flap", "hidden": true}
+ },
+ "diorama": {
+  "lighting": "sky",
+  "recipe": "cottage",
+  "buildings": [
+   {"id": "inkwell-tower", "recipe": "tower", "box": [3, 3, 12, 13]},
+   {"id": "butterbun-hall", "recipe": "hall", "box": [16, 3, 10, 9]},
+   {"id": "bakery", "recipe": "bakery", "box": [16, 20, 7, 8]},
+   {"id": "well-lane", "recipe": "yard", "box": [3, 21, 13, 9]},
+   {"id": "festival-tent", "recipe": "tent", "box": [19, 29, 18, 10], "room": [[20, 30, 16, 8], [26, 29, 4, 1]]},
+   {"id": "south-cottage", "recipe": "cottage-moss", "box": [13, 32, 6, 6]},
+   {"id": "windmill", "recipe": "mill", "box": [48, 7, 4, 6]},
+   {"id": "snoring-cottage", "recipe": "cottage", "box": [31, 8, 4, 5]},
+   {"id": "east-cottage", "recipe": "cottage", "box": [37, 8, 4, 4]},
+   {"id": "west-cottage", "recipe": "cottage", "box": [2, 17, 5, 3]},
+   {"id": "southwest-cottage", "recipe": "cottage-thatch", "box": [2, 32, 5, 6]}
+  ],
+  "props": {
+   "tree": ["tree-oak", "tree-oak", "tree-apple", "tree-apple", "tree-gnarled", "tree-birch", "tree-willow"],
+   "bush": ["bush-*", "hedge-*", "flowers-*", "grass-*", "fern-*"]
+  },
+  "tiles3d": {
+   "barrel": [{"model": "props/Barrel.gltf"}, {"model": "props/Barrel.gltf"}, {"model": "props/Barrel_Apples.gltf"}],
+   "crate": [
+    {"model": "props/Crate_Wooden.gltf", "scale": 0.62, "spin": 25},
+    {"model": "props/Crate_Wooden.gltf", "scale": 0.5, "spin": 25},
+    {"model": "props/Bag.gltf"}
+   ],
+   "bookshelf": [
+    {"set": "bookcase-a", "scale": 0.55, "face": "wall"},
+    {"set": "bookcase-b", "scale": 0.55, "face": "wall"}
+   ],
+   "chair": [{"model": "props/Chair_1.gltf", "face": "open"}],
+   "bed": {"run": {"model": "props/Bed_Twin1.gltf", "long": 2.41, "deep": 0.45, "lies": "z", "max": 2}},
+   "bench": {"run": {"model": "props/Bench.gltf", "long": 2.78, "max": 4}},
+   "table": {
+    "run": {
+     "model": "props/Table_Large.gltf",
+     "long": 2.85,
+     "deep": 0.7,
+     "max": 4,
+     "height": 0.81,
+     "top": [
+      {"model": "props/Table_Plate.gltf", "scale": 0.55},
+      {"model": "props/Mug.gltf"},
+      {"model": "props/Pot_1.gltf", "scale": 0.45},
+      {"model": "props/Chalice.gltf"},
+      {"model": "props/CandleStick_Triple.gltf"},
+      {"model": "props/Bottle_1.gltf"},
+      {"model": "props/Table_Plate.gltf", "scale": 0.55},
+      {"model": "props/Mug.gltf"}
+     ]
+    }
+   }
+  },
+  "trim": {"planter": ["planter-*"], "lean": ["woodpile-*", "cart-*", "ladder-*", "churns-*", "pots-*"]},
+  "at": {
+   "AS8": "none",
+   "N3": "fence-rope",
+   "C16": "trough-water",
+   "B23": "birdbath-stone",
+   "B30": "haystack",
+   "B31": "gate-garden",
+   "B32": "gate-garden",
+   "S41": "fence-rope",
+   "T41": "fence-picket"
+  },
+  "models": [
+   {"set": "stall-produce", "at": [31.2, 15.9], "turn": -19, "cloth": "#ffffff"},
+   {"set": "stall-potions", "at": [34.37, 17.5], "turn": -39, "cloth": "#8fd08a"},
+   {"set": "stall-books", "at": [25.0, 24.5], "turn": 90, "scale": 0.85, "cloth": "#8ab4ff"},
+   {"set": "mill-sails", "at": [50.0, 13.3], "turn": 0, "outside": "windmill"},
+   {"set": "lectern", "at": [6.5, 9.6], "turn": 90},
+   {"set": "workbench", "at": [12.5, 7.5], "turn": -90},
+   {"set": "hankie-heap", "at": [11.55, 11.7]},
+   {"set": "hearth-kettle", "at": [9.0, 5.25], "against": true},
+   {"set": "well", "at": [9.58, 25.5]},
+   {"set": "bell-frame", "at": [39.5, 14.4]},
+   {"set": "maypole", "at": [28.5, 19.5]},
+   {"set": "thimble-statue", "at": [23.5, 21.5]},
+   {"set": "beehives", "at": [52.5, 13.5], "turn": -90},
+   {"set": "beehives", "at": [53.5, 15.5], "turn": -90},
+   {"set": "scarecrow", "at": [52.5, 24.5], "turn": -30},
+   {"set": "pumpkin-cart", "at": [48.5, 28.5], "turn": 35},
+   {"set": "apple-pile", "at": [42.5, 7.5]},
+   {"set": "prize-marrow", "at": [31.5, 36.5], "scale": 1.35},
+   {"set": "lamp-post", "at": [25.3, 13.6], "turn": 0},
+   {"set": "lamp-post", "at": [36.4, 18.5], "turn": -90},
+   {"set": "lamp-post", "at": [23.4, 28.6], "turn": 90},
+   {"set": "lamp-post", "at": [37.5, 27.5], "turn": 180},
+   {"set": "notice-board", "at": [29.45, 13.3], "turn": 10},
+   {"set": "signpost", "at": [29.2, 9.25], "turn": -20},
+   {"set": "stage-backdrop", "at": [21.5, 14.25], "turn": 0},
+   {"set": "rowboat", "at": [43.5, 15.7], "turn": 4},
+   {"set": "rowboat", "at": [45.5, 28.5], "turn": -6},
+   {"set": "veg-bed-carrots", "at": [52.4, 16.6]},
+   {"set": "veg-bed-greens", "at": [52.4, 17.7]},
+   {"set": "veg-bed-corn", "at": [52.4, 18.8]},
+   {"set": "veg-bed-short", "at": [52.9, 25.6]},
+   {"set": "veg-bed-short", "at": [52.9, 26.7]},
+   {"set": "veg-bed-pumpkins", "at": [52.4, 33.6]},
+   {"set": "veg-bed-greens", "at": [52.4, 35.0]},
+   {"set": "veg-bed-pumpkins", "at": [52.4, 36.4]},
+   {"set": "stall-arms", "at": [32.03, 24.58], "turn": 215, "cloth": "#ffd36b"},
+   {"set": "brass-hourglass", "at": [20.5, 5.5]},
+   {"set": "workbench", "at": [18.0, 7.5]},
+   {"set": "practice-ribbon", "at": [23.5, 9.5]},
+   {"set": "bakery-oven", "at": [18.0, 22.5]},
+   {"set": "pie-cots", "at": [17.5, 25.0]},
+   {"set": "iron-pie", "at": [19.5, 26.5]},
+   {"set": "watch-rack", "at": [33.5, 10.5], "turn": -90},
+   {"set": "button-drawers", "at": [38.5, 9.5]},
+   {"set": "giant-thimble", "at": [39.5, 9.5]},
+   {"set": "workbench", "at": [3.5, 18.5], "turn": 90, "scale": 0.65},
+   {"set": "hat-cage", "at": [5.5, 18.5], "turn": -90},
+   {"set": "hearth-kettle", "at": [15.5, 33.5], "scale": 0.5},
+   {"set": "workbench", "at": [16.5, 36.5], "turn": 180},
+   {"set": "balloon-bunch", "at": [4.5, 33.5]},
+   {"set": "burst-balloons", "at": [5.5, 33.5]},
+   {"set": "workbench", "at": [3.5, 34.5], "turn": 90, "scale": 0.8},
+   {"set": "millstone", "at": [49.5, 9.5]},
+   {"set": "honey-shelf", "at": [50.5, 11.5], "turn": -90},
+   {"set": "knitting-heap", "at": [50.5, 8.5]}
+  ],
+  "items": []
+ },
+ "rows": [
+  "TTTTTTTTTTTTTTTTTTTT.....*.,,**TTTTTTTTTTTTT.~WW~TTTTTTT",
+  "TTTTTTTTTTTTTTTTT*********.,,**TTTTTTTTTTTTT.~WW~TTTTTTT",
+  "TTTTTTTTTTTTT|TTT*********.,,************TTT.~WW~.***TTT",
+  "TTTT..######..TT...........,,......*.....TT.~~WW~.....TT",
+  "TTT..#KK##KK#...#########..,,...*...*.*.....~WWW~.....TT",
+  "T*..#KKKHH:::w..#KK_A_Kx#..,,...............~WW~~.....TT",
+  "T..#KKKKHH::oK#.#___k___#..,,,,,,,,,,,,,,,,,~~~~......TT",
+  "T..wK:::::::tK#.wtt_k_bbw..,,.............%.*WW~.###..TT",
+  "T*.#K:hkkkk::K#.#_h_k___#..,,..####..####...~WW.#__w..*T",
+  "T*.#K:Akkkkk:Kw.#x__k__A#..,,..#BB#..#__#..~~WW.#A_#..*T",
+  "T..#K::kkkkk:K#.#w##+##w#o.,,.*w__#..#__w*.~WWW.#__#.x.T",
+  "T..#:t:kkkk:::#.....,,.....,,.*#__#*.#+##*~~WW~.#__#...T",
+  "T*..#::::::::#......,,.....,,..##+#*......~~WW~.#+##..TT",
+  "T*...#::::::#.......,,.....,,.........WWWW~~WW~.....x..T",
+  "TTT...##++##......._____.::::::.......W____~WW~........T",
+  "TTx................_____:::::o:::::.::W____~WW~..,,..Y.T",
+  "T*......,,........._____::::::::::x:..W____~WW~..,,....T",
+  "TT#####.,,,........_____::::::::::o::.W...~~WW~..,,....T",
+  "TTwA__#.,,,,,......_____::::::::::o::.....~~WW~.,,,....T",
+  "TT##+##...,,,,,,,,,,,:::::::P::::::::.....~~WW~...,,**.T",
+  "TT..........,,,,.......:::::::::::::,,,,,,======,,...TTT",
+  "TT.######:::######w#w##Y:::::::::::o,,,,,,======,,...TTT",
+  "Tx.#ooo:::::oxxo#HH_oo#:::::::::::::......~~WW~.,,...TTT",
+  "TT.#o::::::::::x#_____#::::::::::::.......~~WW~.,,*..TTT",
+  "T*.#::::::::::::#A_tt_#.::::::::::..,,.....~WWW.,,..Y.TT",
+  "T*.#x::::::::::o#A____w.::::::x::...,,,....~~WW.,,.....T",
+  "T*.#x:::::::::::#__A__#...::::.......,,,,...~WW.,,.*.*.T",
+  "T*.#::::::::::::##w#++#...::::.......,,,,,___dW~,,*...TT",
+  "T*.#xox::::::::::.,,,,,...::::.......,,.,,..~dW~,,..*.TT",
+  "Tx.#####..#####::,,#######kkkk#######,,.....~WWW,,....TT",
+  "T|,,,,,,,,,,,,,::,,#kkktbkkkkokktkkk#,,.....~~WW,,....TT",
+  "T|,,,,,,,,,,,,,,,,,#ktktbkkkkkkktktk#,,..,,..~WW,,....TT",
+  "TT#####......#######ktktb______ktktk#,,..,,..~WW,,,.,,.T",
+  "TT#_A_#*.....#_H__##ktktk______ktktk#,,..,,,=====,,,,,,T",
+  "TT#t__#*.tt..#B__x##ktkkkttttttkkbtk#,,..,,..~WW~,,,,,,T",
+  "TT#B__w......wB___##ktkkkbbbbbbkkbtb#,,..,,*.~WW~.,,,,,T",
+  "TT#B__#......#__A_##ktkkkkkkkkkxkbtb#,,..,,*.~WW~.,,,,,T",
+  "TT##+##......##+####ktkkttkkkkttkbtb#,,..,,*.~WW~..,,,.T",
+  "TTTT...............########+#########,,,,,,*.~WW~......T",
+  "TTTT..~~~~~~~~~.*...*...*..,,,,,,,,,,,,,,,TT*~WW~TTTTTTT",
+  "TTTT..~WWWWWW~~...||TTTTTTTT*****TTTTTTTTTTTT~WW~TTTTTTT",
+  "TTTT..~WWWWWW~~...TTTTTTTTTT*****TTTTTTTTTTTT~WW~TTTTTTT"
+ ],
+ "legend": {
+  ".": "grass",
+  ",": "dirt",
+  ":": "floor-stone",
+  "_": "floor-wood",
+  "k": "carpet",
+  "=": "bridge",
+  ">": "stairs",
+  "+": "door",
+  "~": "water-shallow",
+  "W": "water-deep",
+  "%": "rubble",
+  "*": "bush",
+  "h": "chair",
+  "b": "bench",
+  "w": "window",
+  "t": "table",
+  "|": "railing",
+  "o": "barrel",
+  "x": "crate",
+  "A": "altar",
+  "#": "wall",
+  "T": "tree",
+  "P": "pillar",
+  "Y": "statue",
+  "K": "bookshelf",
+  "H": "hearth",
+  "d": "ship-deck",
+  "B": "bed"
+ },
+ "spawns": {"hero": [[8, 10], [9, 10], [10, 10], [8, 11], [9, 11], [10, 11]]},
+ "exits": {
+  "AB1": {
+   "to": "The North Road to the Glimmerwood",
+   "zone": "glimmerwood",
+   "closed": "The North Road runs off the edge of the page here: the Glimmerwood is a chapter still to come."
+  },
+  "AC1": {
+   "to": "The North Road to the Glimmerwood",
+   "zone": "glimmerwood",
+   "closed": "The North Road runs off the edge of the page here: the Glimmerwood is a chapter still to come."
+  },
+  "J26": {"to": "The Underburrow (down the old well)", "zone": "underburrow", "arrive": "D10"}
+ },
+ "objects": {
+  "AD14": {
+   "name": "The Missing Pages board",
+   "uses": ["Read the notices", "Pin up a drawing of a creature", "Count the gaps"],
+   "finds": [
+    {
+     "use": "Read the notices",
+     "text": "'MISSING: one Grand Bestiary's worth of pages. Reward: the gratitude of a book.' 'WANTED: bees. Ask Granny Bramblewick. Bring your own courage.' 'LOST: forty pies. Last seen leaving. M. Crumbsworth.' 'HELP WANTED: the Kobold Toll-Bridge Company. Apply within (the ground). Must own a hat.' 'The Bloomfest opens at sundown. Attendance is compulsory and FUN. H. Butterbun, Mayor.'"
+    }
+   ]
+  },
+  "G10": {
+   "name": "The Grand Bestiary's empty lectern",
+   "uses": ["Look at the sneeze marks", "Sniff the dust (carefully)"],
+   "finds": [
+    {
+     "use": "Look at the sneeze marks",
+     "text": "The sneeze blew the pages out of the window in a fan. All but one: a scorch of copper ink on the lectern shows the last page went up, not out, toward the mountain.",
+     "fact": "The last page, the Final Page, flew up toward Snoozeberry Peak.",
+     "leads": "catch-the-bestiary"
+    }
+   ]
+  },
+  "L12": {"name": "The Hankie Mountain", "uses": ["Rummage through it", "Look for a clean one (good luck)"]},
+  "N6": {
+   "name": "The round window the pages blew out of",
+   "uses": ["Look out over the valley", "Wave at a passing page"],
+   "finds": [
+    {
+     "use": "Look out over the valley",
+     "text": "Pages swirl round the top of Snoozeberry Peak like snow. One ragged string of them trails north over the Glimmerwood; another dives, fluttering, toward the old well.",
+     "leads": "catch-the-bestiary"
+    }
+   ]
+  },
+  "I7": {"name": "The sneeze-proof kettle", "uses": ["Make a cup of tea", "Read the label"]},
+  "AC20": {"name": "The Bloomfest maypole", "uses": ["Climb it for a look around", "Untangle the ribbons"]},
+  "V16": {"name": "The Bloomfest stage", "uses": ["Give a speech", "Try out a joke on the crowd"]},
+  "X22": {
+   "name": "The statue of Thimble the First",
+   "uses": ["Read the plaque", "Look inside the giant thimble"],
+   "finds": [
+    {
+     "use": "Read the plaque",
+     "text": "THIMBLE THE FIRST, who founded Thimblewick with a thimble, a needle and a very good excuse. Below it, newer and smaller: AND BRAMBLE THE BOLD, WHO SAVED IT FROM AN OWLBEAR SIXTY YEARS AGO. SHE WOULD LIKE IT KNOWN THAT SHE IS RETIRED.",
+     "fact": "Bramble the Bold saved Thimblewick from an owlbear sixty years ago, then retired."
+    }
+   ]
+  },
+  "S28": {"name": "The bakery's cooling windowsills", "uses": ["Look at the empty sills", "Sniff for clues"]},
+  "P25": {"name": "A trail of pie crumbs", "uses": ["Follow the crumbs", "Taste one"]},
+  "J26": {"name": "The old well", "uses": ["Peer down", "Drop a pebble and listen", "Climb down into it"]},
+  "AN15": {
+   "name": "The bell rope",
+   "uses": ["Ring the bell", "Climb the rope", "Look up at the bell"],
+   "finds": [
+    {
+     "use": "Look up at the bell",
+     "text": "Two big golden eyes peer back from behind the frame post, and something small and copper-red clutches a shiny brass pocket watch to its chest as if it were the crown jewels."
+    }
+   ]
+  },
+  "BA14": {
+   "name": "Granny Bramblewick's beehives",
+   "uses": ["Listen at a hive", "Lift a lid"],
+   "finds": [
+    {
+     "use": "Lift a lid",
+     "text": "Under the lid of the empty hive, a brass plate: PROPERTY OF B. BRAMBLEWICK (FORMERLY 'THE BOLD'). It smells of honey and, very faintly, of owlbear.",
+     "fact": "Granny Bramblewick is Bramble the Bold."
+    }
+   ]
+  },
+  "BA25": {"name": "Sir Reginald the scarecrow", "uses": ["Ask him the way", "Shake his hand"]},
+  "AX13": {
+   "name": "The Candy-Stripe Windmill",
+   "uses": ["Spin the sails", "Climb up for the best view in the valley"]
+  },
+  "AU34": {"name": "The Wobbly Bridge", "uses": ["Cross very carefully", "Bounce on it"]},
+  "AT29": {"name": "The Soggy Biscuit (a rowing boat)", "uses": ["Row across the river", "Bail it out"]},
+  "AD10": {
+   "name": "The North Road signpost",
+   "uses": ["Read the signpost"],
+   "finds": [
+    {
+     "use": "Read the signpost",
+     "text": "GLIMMERWOOD (PLEASANT). SNOOZEBERRY PEAK (STEEP). And a third arm, new, unofficial and in pencil: OWLBEAR.",
+     "leads": "bees-knees"
+    }
+   ]
+  },
+  "AF37": {"name": "The prize marrow", "uses": ["Lift it", "Guess its weight"]},
+  "AD35": {"name": "The judges' table", "uses": ["Judge a pie", "Look under the tablecloth"]},
+  "AD4": {
+   "name": "A blank page caught in a branch",
+   "uses": ["Pull it down", "Read it"],
+   "finds": [
+    {
+     "use": "Read it",
+     "text": "One of Folio's pages, blank except for a tiny inky footprint: three toes, and a smear of berry juice beside it.",
+     "leads": "pie-panic"
+    }
+   ]
+  },
+  "AS21": {
+   "name": "The Big Bridge",
+   "uses": ["Cross it", "Read the little sign"],
+   "finds": [
+    {
+     "use": "Read the little sign",
+     "text": "THIS IS THE BIG BRIDGE. THE OTHER ONE IS WOBBLY. WE DO NOT TALK ABOUT THE OTHER ONE."
+    }
+   ]
+  },
+  "AW29": {"name": "A wheelbarrow of prize pumpkins", "uses": ["Count the pumpkins", "Push it"]},
+  "AH13": {"name": "The night watchman's cottage", "uses": ["Knock", "Peer through the window"]},
+  "AQ8": {"name": "The windfall apple pile", "uses": ["Count the bite marks", "Look for worms"]},
+  "E38": {"name": "Number 3, Lower Lane", "uses": ["Read the note on the door", "Knock"]},
+  "J40": {
+   "name": "The duck pond",
+   "uses": ["Skim a stone across it", "Look for the duck (it has gone to see the Bloomfest)"]
+  },
+  "AT7": {
+   "name": "Mossy stepping stones (a short cut over the river)",
+   "uses": ["Hop across", "Look for loose stones"],
+   "secret": true
+  },
+  "F27": {
+   "name": "A loose flagstone",
+   "uses": ["Wiggle it", "Lift it and look underneath"],
+   "secret": true,
+   "finds": [
+    {
+     "use": "Lift it and look underneath",
+     "text": "A hollow scraped in the earth, empty now but for pie crumbs and one tiny three-toed footprint.",
+     "leads": "pie-panic"
+    }
+   ]
+  },
+  "AB39": {"name": "The tent's back flap", "uses": ["Slip out the back"], "secret": true},
+  "U6": {
+   "name": "The brass hourglass",
+   "uses": [
+    "Watch the sand run through it",
+    "Turn it over (please don't)",
+    "Read the engraving on it: IF THIS RUNS OUT, PANIC NEATLY"
+   ],
+   "secret": true
+  },
+  "R8": {
+   "name": "The Golden Invitation",
+   "uses": ["Read it (the guest's name is left blank)", "Hold it up to the light"],
+   "secret": true
+  },
+  "X10": {
+   "name": "The practice ribbon",
+   "uses": ["Cut it, officially", "Count the knots on it (212)", "Declare something open with it"],
+   "secret": true
+  },
+  "X6": {
+   "name": "A dusty box marked FUN (FOR LATER)",
+   "uses": ["Blow the dust off it", "Open it"],
+   "finds": [{"use": "Open it", "text": "Nothing inside but a note in the Mayor's hand: FUN STARTS AT SUNDOWN."}],
+   "secret": true
+  },
+  "R23": {
+   "name": "The oven",
+   "uses": ["Open it", "Sniff it"],
+   "finds": [
+    {
+     "use": "Open it",
+     "text": "Warm air and the smell of gooseberries: Maple keeps her emergency gooseberry pie in here. It is hers to give: ask her.",
+     "leads": "grand-pie-appetite"
+    }
+   ]
+  },
+  "R25": {
+   "name": "The pie nursery",
+   "uses": ["Read the name tags on it (one cot is empty, and its tag says GOOSEBERRY)", "Tuck a pie into it"],
+   "secret": true
+  },
+  "T27": {
+   "name": "An iron pie (a doorstop)",
+   "uses": ["Lift it (two hands)", "Read the rosette on it: D. IRONMUFFIN. FOURTH YEAR RUNNING. BRAVE"],
+   "secret": true
+  },
+  "AG10": {
+   "name": "The night watchman's bed (empty: he is out looking for the pies)",
+   "uses": ["Look under it", "Sit on it"],
+   "secret": true
+  },
+  "AH11": {
+   "name": "The night-watch log",
+   "uses": [
+    "Read last night's page of it: 'Dawn: dreamt two small dragons carried pies down the well. Silly dream'",
+    "Look at the lantern beside it"
+   ],
+   "secret": true
+  },
+  "AM12": {"name": "Buttons & Bobbins", "uses": ["Read the sign on it: BACK AFTER THE PIES"]},
+  "AM10": {
+   "name": "The button drawers",
+   "uses": ["Look in the drawers", "Read the note on the honesty jar"],
+   "finds": [
+    {"use": "Look in the drawers", "text": "Every drawer is empty: the buttons are BACK AFTER THE PIES, like the shop."},
+    {"use": "Read the note on the honesty jar", "text": "FOR A SHINY BUTTON, ASK THE MAYOR. SHE HAS A POCKETFUL."}
+   ]
+  },
+  "AN10": {
+   "name": "A thimble the size of a bucket",
+   "uses": ["Try it on as a hat", "Look underneath it: NOT FOR SALE. YES, IT IS A BUCKET"],
+   "secret": true
+  },
+  "E20": {
+   "name": "The Professor's box room",
+   "uses": ["Read the label on it: BOX ROOM. DO NOT OPEN. (OPENED DAILY)"],
+   "finds": [
+    {
+     "use": "Read the label on it: BOX ROOM. DO NOT OPEN. (OPENED DAILY)",
+     "text": "Through the keyhole: a very small school desk, and pinned above it a crayon drawing of a dragon, its corners curled from being looked at every single day.",
+     "leads": "wobbly-wings"
+    }
+   ]
+  },
+  "D19": {
+   "name": "A very small school desk",
+   "uses": [
+    "Lift the lid of it: a crayon dragon with wobbly wings, signed 'Barnaby, aged 7. My best one'",
+    "Try the crayons in it"
+   ],
+   "secret": true
+  },
+  "F19": {
+   "name": "A birdcage labelled HAT",
+   "uses": ["Look inside it (empty but for one grey feather)", "Read the label again"],
+   "secret": true
+  },
+  "P34": {"name": "Dorrin's soup pot", "uses": ["Sniff it (mushroom, again)", "Taste it"], "secret": true},
+  "Q37": {
+   "name": "Dorrin Puffcap's diary",
+   "uses": [
+    "Read today's entry in it: 'Going foraging. Expect to be eaten. Owlbears love honey. Not that it will help ME'",
+    "Write something cheerful in it"
+   ]
+  },
+  "R35": {
+   "name": "A box marked IN CASE OF DOOM",
+   "uses": ["Open it", "Read the note on it: DON'T PANIC. (TOO LATE)"],
+   "finds": [{"use": "Open it", "text": "Inside: a second, smaller note. STILL DON'T PANIC."}],
+   "secret": true
+  },
+  "E34": {
+   "name": "Penny's balloons",
+   "uses": [
+    "Hold on tight to them",
+    "Read the tag on them: 3 LIFT ONE SMALL HERO, 6 LIFT ANYONE. NO REFUNDS AT ALTITUDE"
+   ]
+  },
+  "D35": {
+   "name": "Penny's order book",
+   "uses": ["Read today's orders in it", "Read the complaints in it ('IT FLOATED AWAY.' 'THAT IS THE PRODUCT.')"],
+   "secret": true
+  },
+  "F34": {
+   "name": "A heap of burst balloons",
+   "uses": ["Dig through it", "Stamp on it, just in case"],
+   "finds": [{"use": "Dig through it", "text": "Rubber and string, all the way down. Penny keeps a tidy shop, except here."}],
+   "secret": true
+  },
+  "AX10": {
+   "name": "The millstone",
+   "uses": ["Give it a push", "Taste the flour on it", "Read the sign on it: HONEY-CAKE FLOUR. DO NOT SNEEZE"],
+   "secret": true
+  },
+  "AY12": {
+   "name": "Granny's honey shelf",
+   "uses": [
+    "Count the jars on it",
+    "Read the labels on it: SULKING HONEY, SULKING HONEY, and an empty space marked EMERGENCIES"
+   ],
+   "secret": true
+  },
+  "AY9": {
+   "name": "A lumpy heap of knitting",
+   "uses": ["Poke it", "Pull a loose end (carefully)"],
+   "secret": true
+  }
+ }
+}

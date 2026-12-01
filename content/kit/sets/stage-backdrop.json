@@ -1,0 +1,81 @@
+{
+ "id": "stage-backdrop",
+ "about": "The back wall of a fair stage: striped cloths hung between two tall posts.",
+ "hides": true,
+ "cut": true,
+ "size": [
+  4.5,
+  0.3
+ ],
+ "parts": [
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -2.15,
+    0,
+    0
+   ],
+   "scale": 2.7,
+   "paint": "wall-plank",
+   "tint": "#8a6040",
+   "paintTall": 1.2
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    2.15,
+    0,
+    0
+   ],
+   "scale": 2.7,
+   "paint": "wall-plank",
+   "tint": "#8a6040",
+   "paintTall": 1.2
+  },
+  {
+   "model": "props/Banner_1_Cloth.gltf",
+   "at": [
+    -1.62,
+    2.6,
+    0
+   ],
+   "cloth": "#b48cff"
+  },
+  {
+   "model": "props/Banner_2_Cloth.gltf",
+   "at": [
+    -0.81,
+    2.6,
+    0
+   ],
+   "cloth": "#f3e7c6"
+  },
+  {
+   "model": "props/Banner_1_Cloth.gltf",
+   "at": [
+    0.0,
+    2.6,
+    0
+   ],
+   "cloth": "#7fc48a"
+  },
+  {
+   "model": "props/Banner_2_Cloth.gltf",
+   "at": [
+    0.81,
+    2.6,
+    0
+   ],
+   "cloth": "#f3e7c6"
+  },
+  {
+   "model": "props/Banner_1_Cloth.gltf",
+   "at": [
+    1.62,
+    2.6,
+    0
+   ],
+   "cloth": "#b48cff"
+  }
+ ]
+}

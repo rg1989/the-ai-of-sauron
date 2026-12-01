@@ -1,0 +1,217 @@
+/* The hero windows (web/js/ui/heroes/): the old game's character sheet (archive .../web/css/play/sheet.css) in the
+   new page's dark glass and gold. A dimmed board behind, the window in the middle; it scrolls inside itself. Above
+   the log (8) and the menus (12), under the settings (18), the hover tip (19) and the toasts (20). */
+
+#heroWindow {
+  position: fixed;
+  inset: 0;
+  z-index: 16;
+  display: flex;
+  align-items: flex-start; /* the top stays where it is when the refusal line comes and goes */
+  justify-content: center;
+  padding: max(var(--gutter), 5vh) var(--gutter) var(--gutter);
+  background: rgba(5, 4, 3, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.hw-box {
+  display: flex;
+  flex-direction: column;
+  width: min(1180px, 100%);
+  max-height: 100%;
+  min-height: 0;
+  border-radius: 18px;
+  color: var(--text);
+  background: linear-gradient(180deg, rgba(30, 23, 16, 0.98), rgba(14, 11, 8, 0.98));
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.8);
+}
+
+.hw-box[data-view="inventory"] {
+  width: min(1060px, 100%);
+}
+
+.hw-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hw-face {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 50%;
+  border: 3px solid var(--gold-bright);
+  background: #2a231d center 20% / cover no-repeat;
+  box-shadow: 0 0 22px rgba(242, 194, 90, 0.3);
+}
+
+.hw-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.hw-name {
+  font: 600 26px/1.1 var(--display);
+  color: #f6ead2;
+}
+
+.hw-sub {
+  margin-top: 3px;
+  font: 16px var(--serif);
+  color: #c9b796;
+}
+
+.hw-who {
+  margin-top: 2px;
+  font: italic 14px var(--serif);
+  color: var(--muted);
+}
+
+.hw-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.hw-tab.chosen {
+  border-color: var(--gold-bright);
+  color: var(--gold-pale);
+  background: rgba(242, 194, 90, 0.14);
+}
+
+.hw-body {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 164, 65, 0.45) transparent;
+  padding: 16px 22px 18px;
+}
+
+.hw-msg {
+  margin: 0;
+  padding: 0 22px;
+  font: italic 15px var(--serif);
+  color: #ffb3a0;
+}
+
+.hw-msg:not(:empty) {
+  padding: 8px 22px 12px;
+  border-top: 1px solid var(--line);
+}
+
+.hw-box h4 {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  font: 600 13px var(--serif);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(217, 164, 65, 0.25);
+}
+
+.hw-box h4 small,
+.hw-box h5 small {
+  margin-left: auto;
+  font: italic 13px var(--serif);
+  letter-spacing: 0;
+  text-transform: none;
+  color: #a8946f;
+}
+
+.hw-box h5 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 10px 0 5px;
+  font: 600 11px var(--serif);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #bfa77f;
+}
+
+.hw-box section {
+  margin-bottom: 18px;
+}
+
+.hw-box .linkbtn {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: italic 13px var(--serif);
+  letter-spacing: 0;
+  text-transform: none;
+  color: #f2c879;
+  text-decoration: underline dotted;
+}
+
+.hw-box .linkbtn:hover {
+  color: var(--gold-pale);
+}
+
+.sh-none {
+  margin: 0;
+  font: italic 14px var(--serif);
+  color: #8f816c;
+}
+
+.tag {
+  padding: 0 6px;
+  border-radius: 6px;
+  font: 600 10px/16px var(--sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.tag.later {
+  color: #d9c9ff;
+  background: rgba(150, 110, 255, 0.18);
+  border: 1px solid rgba(185, 150, 255, 0.5);
+}
+
+.tag.ex {
+  color: var(--gold-pale);
+  background: rgba(242, 194, 90, 0.14);
+  border: 1px solid rgba(242, 194, 90, 0.5);
+}
+
+.pips {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.pips i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+}
+
+.pips i.full {
+  background: var(--gold-bright);
+  box-shadow: 0 0 6px rgba(242, 194, 90, 0.7);
+}
+
+.pips.slot i {
+  width: 14px;
+  height: 14px;
+  transform: rotate(45deg);
+  border-radius: 3px;
+  border-color: #9f8cff;
+}
+
+.pips.slot i.full {
+  background: #b9a6ff;
+  box-shadow: 0 0 8px rgba(170, 140, 255, 0.8);
+}

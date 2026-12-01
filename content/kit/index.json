@@ -1,0 +1,3687 @@
+{
+ "version": 1,
+ "pieces": {
+  "balloons-bunch": {
+   "type": "cutout",
+   "file": "pieces/balloons-bunch.png",
+   "px": [
+    459,
+    1024
+   ],
+   "sha256": "63cf3ab43049da070aa70a9b501b311df3474c2ed2235235c85087063b844e5a",
+   "bytes": 433140,
+   "tall": 2.6,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "barrel-ale": {
+   "type": "cutout",
+   "file": "pieces/barrel-ale.png",
+   "px": [
+    316,
+    512
+   ],
+   "sha256": "dbcfd59c1c519899cfb0120b7c036e6889691d9a1ef6bb856ad22fb66e84d0ec",
+   "bytes": 272105,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "barrel-rain": {
+   "type": "cutout",
+   "file": "pieces/barrel-rain.png",
+   "px": [
+    280,
+    384
+   ],
+   "tall": 0.75,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "72b93ea49f40309108f2bf8a1b7cf882166404ede43f878a5b696aaaa84820b4",
+   "bytes": 213923
+  },
+  "barrel-stack": {
+   "type": "cutout",
+   "file": "pieces/barrel-stack.png",
+   "px": [
+    456,
+    512
+   ],
+   "sha256": "f1e61d4477ba708ddd4014084b8d9afde644a62ccbb01978ed75f134a5f705ae",
+   "bytes": 392874,
+   "tall": 1.0,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "barrel-tipped": {
+   "type": "cutout",
+   "file": "pieces/barrel-tipped.png",
+   "px": [
+    689,
+    512
+   ],
+   "sha256": "1566eddab05a373dc40f7c060ed2b9719ef2aabb8327d156ae489f8e594e89ee",
+   "bytes": 542529,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bed-bunk": {
+   "type": "cutout",
+   "file": "pieces/bed-bunk.png",
+   "px": [
+    787,
+    512
+   ],
+   "sha256": "e2df18c971f8578a3e9e3e6b4e3f3df4abb3321bdd45a58c4aa79357b4d2c08d",
+   "bytes": 638864,
+   "tall": 0.6,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bed-quilt": {
+   "type": "cutout",
+   "file": "pieces/bed-quilt.png",
+   "px": [
+    670,
+    512
+   ],
+   "sha256": "c89c6a7105953379a344ea3ebe479e4941e4d212a82d899d2ba8946e0d0d252d",
+   "bytes": 489251,
+   "tall": 0.8,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "beehive": {
+   "type": "cutout",
+   "file": "pieces/beehive.png",
+   "px": [
+    629,
+    512
+   ],
+   "sha256": "3f139d1420160af210c99a0b1ea8160562364cb7192937b16fa308f4a45c234e",
+   "bytes": 472488,
+   "tall": 0.9,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "garden"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bell-frame": {
+   "type": "cutout",
+   "file": "pieces/bell-frame.png",
+   "px": [
+    544,
+    1024
+   ],
+   "sha256": "c60acf646b9a218834d926b74b200bbb3bb21530e1b7481d14411ea33619ebb0",
+   "bytes": 643583,
+   "tall": 3.2,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bench-log": {
+   "type": "cutout",
+   "file": "pieces/bench-log.png",
+   "px": [
+    976,
+    512
+   ],
+   "sha256": "7924a06f2fac19e162d1822917d4563bbf5b5b5df8a8d2264b517f0ca7bcfca1",
+   "bytes": 747471,
+   "tall": 0.45,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bench-plank": {
+   "type": "cutout",
+   "file": "pieces/bench-plank.png",
+   "px": [
+    633,
+    512
+   ],
+   "sha256": "c43bf8627a2056b90ac91e1a9fc6ede5edcd9d97e67e71a6228d66bb974de4cb",
+   "bytes": 426018,
+   "tall": 0.5,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "birdbath-stone": {
+   "type": "cutout",
+   "file": "pieces/birdbath-stone.png",
+   "px": [
+    333,
+    512
+   ],
+   "sha256": "ce6a9fe84a2c0552a5948d97938466659b66472fb9f568990382ab3141400a25",
+   "bytes": 202900,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "yard"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "books-pile": {
+   "type": "cutout",
+   "file": "pieces/books-pile.png",
+   "px": [
+    525,
+    512
+   ],
+   "sha256": "0c5939cb0c95a164dc911c953c6f96366f5b4c3a2e6fa154de9c3c01cdef8263",
+   "bytes": 431931,
+   "tall": 0.4,
+   "vary": 0.1,
+   "jitter": 0.2,
+   "tags": [
+    "book"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bookshelf-scroll": {
+   "type": "cutout",
+   "file": "pieces/bookshelf-scroll.png",
+   "px": [
+    280,
+    512
+   ],
+   "sha256": "c9a5c84dd04f10e472b29b49a231fff9d376fdbe1173281df0a0839ab06ffc5d",
+   "bytes": 299541,
+   "tall": 1.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bookshelf-short": {
+   "type": "cutout",
+   "file": "pieces/bookshelf-short.png",
+   "px": [
+    608,
+    512
+   ],
+   "sha256": "176b725a9c9a84a79f24d87119893d304cb49ccfaf4ca93c3fc6ac9cf93bcd0f",
+   "bytes": 499564,
+   "tall": 1.2,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bookshelf-tall": {
+   "type": "cutout",
+   "file": "pieces/bookshelf-tall.png",
+   "px": [
+    294,
+    512
+   ],
+   "sha256": "b45693750bded9c21c2f527ea0e0ec0eb11d4e48b914f2dc0c52640d7f3affd2",
+   "bytes": 292973,
+   "tall": 1.9,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "booth-toll": {
+   "type": "cutout",
+   "file": "pieces/booth-toll.png",
+   "px": [
+    438,
+    512
+   ],
+   "sha256": "ff64ed5f555a8832bfc8e9e0e10dfb3e69799c891422042b2addb47aa0c466cd",
+   "bytes": 347050,
+   "tall": 1.5,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bucket-spoons": {
+   "type": "cutout",
+   "file": "pieces/bucket-spoons.png",
+   "px": [
+    684,
+    512
+   ],
+   "sha256": "d27d6ddabcb196d519d5529b7f872c651fc5ebbe824c18f5b67ba4114a79a936",
+   "bytes": 584113,
+   "tall": 0.5,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-berry": {
+   "type": "cutout",
+   "file": "pieces/bush-berry.png",
+   "px": [
+    669,
+    512
+   ],
+   "sha256": "404583a117d8b7a2da2f420dc2b45b3937d95c58c022e0a16668a903146941a3",
+   "bytes": 557850,
+   "tall": 0.75,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-blueberry": {
+   "type": "cutout",
+   "file": "pieces/bush-blueberry.png",
+   "px": [
+    737,
+    512
+   ],
+   "sha256": "36c7a394e15b78f68555a2921834ecbdad221516b65155632c2ecc775fe7ec72",
+   "bytes": 623515,
+   "tall": 0.8,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-fern": {
+   "type": "cutout",
+   "file": "pieces/bush-fern.png",
+   "px": [
+    391,
+    512
+   ],
+   "sha256": "b723d959aabb85f4c29307c4a2959447c921e86d004275ee98c8e365550d9876",
+   "bytes": 341531,
+   "tall": 0.7,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-flower": {
+   "type": "cutout",
+   "file": "pieces/bush-flower.png",
+   "px": [
+    902,
+    512
+   ],
+   "tall": 0.8,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tint": [
+    0.86,
+    1.0,
+    0.84
+   ],
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "cbcfd6770ea076b556a72559c9956eb301ec136c4b5fad680734c5278a6f44c2",
+   "bytes": 778580
+  },
+  "bush-heather": {
+   "type": "cutout",
+   "file": "pieces/bush-heather.png",
+   "px": [
+    843,
+    512
+   ],
+   "sha256": "a7776efd8a656023291eac3a7ddb13c3be28573733424566936f0341286bc684",
+   "bytes": 887758,
+   "tall": 0.6,
+   "vary": 0.2,
+   "jitter": 0.25,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-lilac": {
+   "type": "cutout",
+   "file": "pieces/bush-lilac.png",
+   "px": [
+    402,
+    512
+   ],
+   "sha256": "56aeccf42ddb8553a637a75cb350f378874373032067121e5edcb92ce2e7b421",
+   "bytes": 414485,
+   "tall": 1.1,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-rose": {
+   "type": "cutout",
+   "file": "pieces/bush-rose.png",
+   "px": [
+    700,
+    512
+   ],
+   "sha256": "451a1e49b1a9d1ef7acc07a080a16928ae9d4646d5d5a7259ca99f368f7be25e",
+   "bytes": 661115,
+   "tall": 0.8,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-round": {
+   "type": "cutout",
+   "file": "pieces/bush-round.png",
+   "px": [
+    609,
+    512
+   ],
+   "sha256": "95758b6d2ef4e4c98d01b48106b97d1a6d2681a9f903253df0466465a568c83c",
+   "bytes": 568077,
+   "tall": 0.7,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "bush-sleepberry": {
+   "type": "cutout",
+   "file": "pieces/bush-sleepberry.png",
+   "px": [
+    665,
+    512
+   ],
+   "sha256": "d2378983aca6793bff7b481301b3d76253b3dec20ee9aa0011a2b2db47c3fd7e",
+   "bytes": 570102,
+   "tall": 0.85,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush"
+   ],
+   "usd": 0,
+   "made": "2026-11-12"
+  },
+  "cart-hand": {
+   "type": "cutout",
+   "file": "pieces/cart-hand.png",
+   "px": [
+    661,
+    512
+   ],
+   "sha256": "59bb48da159fc7cbb490063a90970a91f0a086b0c641115b3d3482cb464c4f96",
+   "bytes": 481340,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "lean"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "chair-ladder": {
+   "type": "cutout",
+   "file": "pieces/chair-ladder.png",
+   "px": [
+    291,
+    512
+   ],
+   "sha256": "51283f9d54b0a32e068cecafd707a457c1e32847f73168b1a6d76f7509601eaa",
+   "bytes": 214981,
+   "tall": 0.85,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "chest-iron": {
+   "type": "cutout",
+   "file": "pieces/chest-iron.png",
+   "px": [
+    681,
+    512
+   ],
+   "sha256": "fa357053b94d11351d47861d04291cac6b9079581df13e2b4ef83cb2381884d7",
+   "bytes": 587552,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "chest"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "churns-milk": {
+   "type": "cutout",
+   "file": "pieces/churns-milk.png",
+   "px": [
+    662,
+    512
+   ],
+   "sha256": "15804ff9bb6867afd1bb7aa28b6cfc2d055f14cacae9c88d14377ae433ef83f4",
+   "bytes": 573041,
+   "tall": 0.55,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "lean"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cloud-long": {
+   "type": "cutout",
+   "file": "pieces/cloud-long.png",
+   "px": [
+    1168,
+    512
+   ],
+   "sha256": "4089bfd105cabd980c062dbd952d2b34510bdc6b13ad3a9c3d40d850d28b2fee",
+   "bytes": 936872,
+   "tall": 0.9,
+   "vary": 0.2,
+   "jitter": 0.0,
+   "tags": [
+    "cloud"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cloud-puff": {
+   "type": "cutout",
+   "file": "pieces/cloud-puff.png",
+   "px": [
+    714,
+    512
+   ],
+   "sha256": "a3bd59a7af9f016c3ac86766be71eccf200938e481ed0d5454ab733c04648c9d",
+   "bytes": 445850,
+   "tall": 1.2,
+   "vary": 0.2,
+   "jitter": 0.0,
+   "tags": [
+    "cloud"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "cloud-swirl": {
+   "type": "cutout",
+   "file": "pieces/cloud-swirl.png",
+   "px": [
+    633,
+    512
+   ],
+   "sha256": "62dcd4a87e20f610c0542203b30cbb06c447fd1dbd61a9c76df6b019bce6e20f",
+   "bytes": 292255,
+   "tall": 1.5,
+   "vary": 0.2,
+   "jitter": 0.0,
+   "tags": [
+    "cloud"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "cloud-wisp": {
+   "type": "cutout",
+   "file": "pieces/cloud-wisp.png",
+   "px": [
+    968,
+    452
+   ],
+   "sha256": "7d39ba5f85e6e493a05344b1c042819973b62df6d2b949110bdbf3834d4c30dd",
+   "bytes": 479073,
+   "tall": 1.0,
+   "vary": 0.2,
+   "jitter": 0.0,
+   "tags": [
+    "cloud"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crate-apples": {
+   "type": "cutout",
+   "file": "pieces/crate-apples.png",
+   "px": [
+    434,
+    384
+   ],
+   "tall": 0.62,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "ecb054f181278da91607a868014ee319b8c3344669a40a0fd7841b914b251c2a",
+   "bytes": 305624
+  },
+  "crate-ore": {
+   "type": "cutout",
+   "file": "pieces/crate-ore.png",
+   "px": [
+    605,
+    512
+   ],
+   "sha256": "7133604bf67976c691fd64fa7d58fee34a4089c7f38572f879a96162febdd2f2",
+   "bytes": 534257,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crate-pile": {
+   "type": "cutout",
+   "file": "pieces/crate-pile.png",
+   "px": [
+    358,
+    512
+   ],
+   "sha256": "f8c4f781d9112cf5fbbadbd33fa45cfaafe9f6360b746c16b67a3ce5fac6885a",
+   "bytes": 343895,
+   "tall": 1.2,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crate-plain": {
+   "type": "cutout",
+   "file": "pieces/crate-plain.png",
+   "px": [
+    572,
+    512
+   ],
+   "sha256": "4ba0187a982f22a87ecafe5c97ffbc0a21e6a98edcc394e7c56a57c11e6f926d",
+   "bytes": 516198,
+   "tall": 0.65,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crate-stack": {
+   "type": "cutout",
+   "file": "pieces/crate-stack.png",
+   "px": [
+    467,
+    512
+   ],
+   "sha256": "374cc962ecfebb4af16ee51509db0347610787f70002a71138aa9d9c27a33bf5",
+   "bytes": 412221,
+   "tall": 0.95,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-amber": {
+   "type": "cutout",
+   "file": "pieces/crystal-amber.png",
+   "px": [
+    521,
+    512
+   ],
+   "sha256": "297b41f1f7fdee2ad7ad7ffd26ab421a09b0175b6037d4e3f44ff1fcfb9dabee",
+   "bytes": 426676,
+   "tall": 0.9,
+   "vary": 0.2,
+   "jitter": 0.25,
+   "glow": 0.5,
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-blue": {
+   "type": "cutout",
+   "file": "pieces/crystal-blue.png",
+   "px": [
+    326,
+    512
+   ],
+   "sha256": "7f105f8bcbc8363360333de3e31c2da2efdc4cb9e999ec6920452ad2a224689e",
+   "bytes": 292789,
+   "tall": 1.5,
+   "vary": 0.2,
+   "jitter": 0.2,
+   "glow": 0.55,
+   "glowColour": "#6fc3ff",
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-giant": {
+   "type": "cutout",
+   "file": "pieces/crystal-giant.png",
+   "px": [
+    590,
+    1024
+   ],
+   "sha256": "7353bfb6c8266d33170a9eb9d4e502a5161229d29a829957520901e5188900e7",
+   "bytes": 906249,
+   "tall": 2.8,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "glow": 0.6,
+   "glowColour": "#8fd0ff",
+   "tags": [
+    "crystal",
+    "light",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-pink": {
+   "type": "cutout",
+   "file": "pieces/crystal-pink.png",
+   "px": [
+    359,
+    512
+   ],
+   "sha256": "9de45c62625e111a250328751016617dff27303e974b13e963b93443ee4100a1",
+   "bytes": 294973,
+   "tall": 1.3,
+   "vary": 0.2,
+   "jitter": 0.2,
+   "glow": 0.55,
+   "glowColour": "#ff7ad9",
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "crystal-shard": {
+   "type": "cutout",
+   "file": "pieces/crystal-shard.png",
+   "px": [
+    445,
+    512
+   ],
+   "sha256": "a40f997446fbd32a4a4f2f7c124a76e48472fecfd1d4554b3ad25dff70176ebc",
+   "bytes": 309823,
+   "tall": 0.5,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "crystal-teal": {
+   "type": "cutout",
+   "file": "pieces/crystal-teal.png",
+   "px": [
+    319,
+    512
+   ],
+   "sha256": "b9dfb40c85b460b4bd889d59d496cfecb7b7f79ad18dd773a3c76aebd3a2a476",
+   "bytes": 267018,
+   "tall": 1.3,
+   "vary": 0.2,
+   "jitter": 0.2,
+   "glow": 0.55,
+   "glowColour": "#5fe8d0",
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-violet": {
+   "type": "cutout",
+   "file": "pieces/crystal-violet.png",
+   "px": [
+    420,
+    512
+   ],
+   "sha256": "192b77d4df68f51f9c1bc222d3f91edebf11beae49a64e8426fdcfba6c66badb",
+   "bytes": 311538,
+   "tall": 1.2,
+   "vary": 0.2,
+   "jitter": 0.2,
+   "glow": 0.55,
+   "glowColour": "#b58cff",
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "crystal-white": {
+   "type": "cutout",
+   "file": "pieces/crystal-white.png",
+   "px": [
+    707,
+    512
+   ],
+   "sha256": "8dd58656a941990d9b3cd7cedeb63a85462fea87d4bed53d85a24a566b1dfe18",
+   "bytes": 533173,
+   "tall": 1.4,
+   "vary": 0.2,
+   "jitter": 0.2,
+   "glow": 0.5,
+   "glowColour": "#dff3ff",
+   "tags": [
+    "crystal",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-blue": {
+   "type": "cutout",
+   "file": "pieces/cushion-blue.png",
+   "px": [
+    166,
+    512
+   ],
+   "sha256": "f50d41f59892b4b66d1c9a6d2749c56f3618faf7bc06cbc0ef3fe302fcc2d9b9",
+   "bytes": 160197,
+   "tall": 0.9,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-green": {
+   "type": "cutout",
+   "file": "pieces/cushion-green.png",
+   "px": [
+    789,
+    512
+   ],
+   "sha256": "317b2012142d8b8b7e8126c85704ea251a805d52c125f48595080eb6d8765957",
+   "bytes": 485830,
+   "tall": 0.6,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-moon": {
+   "type": "cutout",
+   "file": "pieces/cushion-moon.png",
+   "px": [
+    388,
+    512
+   ],
+   "sha256": "761b4f1f8a674ac9f44539437ba43ab95d5e8bbaceb5f5423aee5997fcd945d0",
+   "bytes": 275834,
+   "tall": 0.7,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-orange": {
+   "type": "cutout",
+   "file": "pieces/cushion-orange.png",
+   "px": [
+    692,
+    512
+   ],
+   "sha256": "c71c3729908338ce8fdd4612be11cd8934dc0c543a46bc2f62f4079720eccd7a",
+   "bytes": 572908,
+   "tall": 0.6,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-patch": {
+   "type": "cutout",
+   "file": "pieces/cushion-patch.png",
+   "px": [
+    549,
+    512
+   ],
+   "sha256": "2aeac8de453b3d7de5d2a734fc93c45321dd1853e7ff570b78758649ac3e1795",
+   "bytes": 534809,
+   "tall": 0.65,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-red": {
+   "type": "cutout",
+   "file": "pieces/cushion-red.png",
+   "px": [
+    700,
+    512
+   ],
+   "sha256": "c36249e68665f2cacc579ce0e5f1b982995f6ab691880f57a4df2f3ef88ca0c4",
+   "bytes": 419183,
+   "tall": 0.7,
+   "vary": 0.15,
+   "jitter": 0.15,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "cushion-stack": {
+   "type": "cutout",
+   "file": "pieces/cushion-stack.png",
+   "px": [
+    371,
+    512
+   ],
+   "sha256": "78c698b190eb35fc050eeb9c21397dfe844d7d46ffc595db74346eb1aacfc148",
+   "bytes": 320386,
+   "tall": 1.3,
+   "vary": 0.1,
+   "jitter": 0.1,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "desk-ledger": {
+   "type": "cutout",
+   "file": "pieces/desk-ledger.png",
+   "px": [
+    617,
+    512
+   ],
+   "sha256": "f4968e2a27ffdbcb2aef64e3571ae3b91a79f46114c4b067400887d17a1c1d16",
+   "bytes": 425996,
+   "tall": 0.9,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "door-blue": {
+   "type": "door",
+   "file": "pieces/door-blue.png",
+   "px": [
+    320,
+    512
+   ],
+   "sha256": "b44a4fb8d64bdd749ac6dc6ddd0d16648304f02460f367fd4c50d1fc611d3b97",
+   "bytes": 271031,
+   "wide": 0.92,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "door-green": {
+   "type": "door",
+   "file": "pieces/door-green.png",
+   "px": [
+    309,
+    512
+   ],
+   "sha256": "548dc31c17d591ecaeecf8d07bf5558a83bc670c1b9298c5f56c3a638c67aedb",
+   "bytes": 228608,
+   "wide": 0.92,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "door-red": {
+   "type": "door",
+   "file": "pieces/door-red.png",
+   "px": [
+    366,
+    512
+   ],
+   "sha256": "9f005efa35a6ffbd0fa58091ba308b88863cf43cbaa3b701e724d9d73ac25da1",
+   "bytes": 275409,
+   "wide": 0.92,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "door-round": {
+   "type": "door",
+   "file": "pieces/door-round-r5.png",
+   "px": [
+    383,
+    512
+   ],
+   "wide": 0.92,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "4080d5871c3bbf37735e31ee8021eb5ccf80446cc218c8b84ac51ab78a68d5ac",
+   "bytes": 313169
+  },
+  "door-shop": {
+   "type": "door",
+   "file": "pieces/door-shop.png",
+   "px": [
+    296,
+    512
+   ],
+   "sha256": "5fe88ad80a05c743c92dfbc5393b6f7f1ec94e074e313490fc9f1affd46d77f6",
+   "bytes": 241155,
+   "wide": 0.95,
+   "tags": [
+    "shop",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "feather-pile": {
+   "type": "cutout",
+   "file": "pieces/feather-pile.png",
+   "px": [
+    695,
+    512
+   ],
+   "sha256": "106a9f336586af8e55cd3b3c7ff5791d07de2374d9cbaa4d9b264b8427897683",
+   "bytes": 515223,
+   "tall": 0.25,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "cushion"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "fence-picket": {
+   "type": "cutout",
+   "file": "pieces/fence-picket.png",
+   "px": [
+    804,
+    512
+   ],
+   "sha256": "ab7901098dcb1f916614bc42fb2abe9d1de6dae5c790d6745580dc8eb66a4650",
+   "bytes": 701346,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "fence"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "fence-rope": {
+   "type": "cutout",
+   "file": "pieces/fence-rope.png",
+   "px": [
+    711,
+    512
+   ],
+   "sha256": "bc224962e2d267aad5b9e4dcbc54960d7df3c3c253282d06154b1cd7a260281e",
+   "bytes": 363934,
+   "tall": 0.8,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "fence"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "fern-clump": {
+   "type": "cutout",
+   "file": "pieces/fern-clump.png",
+   "px": [
+    552,
+    512
+   ],
+   "sha256": "24bb3c44165e91ed3f454c31fb5251324b19a4d8ab4efcdcd94b1404b16e5abd",
+   "bytes": 536897,
+   "tall": 0.5,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush",
+    "fern"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "flag-quilt": {
+   "type": "cutout",
+   "file": "pieces/flag-quilt.png",
+   "px": [
+    500,
+    991
+   ],
+   "sha256": "46276b44358b6554919afcd0630a59d3a462f8903f385c1dfcc36f6763fd6aa8",
+   "bytes": 583804,
+   "tall": 2.2,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "flower-glowbell": {
+   "type": "cutout",
+   "file": "pieces/flower-glowbell.png",
+   "px": [
+    310,
+    512
+   ],
+   "sha256": "8ab20e11f862df358c7e9278e4cab3f4847087e8581ddce5815ee622ca8d85ca",
+   "bytes": 220353,
+   "tall": 0.7,
+   "vary": 0.15,
+   "jitter": 0.25,
+   "glow": 0.75,
+   "glowColour": "#7df0ff",
+   "tags": [
+    "flower",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "flowers-alpine": {
+   "type": "cutout",
+   "file": "pieces/flowers-alpine.png",
+   "px": [
+    708,
+    512
+   ],
+   "sha256": "4375b52b7799bbe33162881ace5b3ce67500cd9eca1b03967e93fdafc35fc667",
+   "bytes": 612226,
+   "tall": 0.3,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "flower"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "flowers-sunflower": {
+   "type": "cutout",
+   "file": "pieces/flowers-sunflower.png",
+   "px": [
+    336,
+    512
+   ],
+   "sha256": "eaaa198bb810490ad17013bc0443eceae2803b5b6ff6f466a43c746e5c3735b2",
+   "bytes": 290129,
+   "tall": 1.2,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush",
+    "flowers"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "flowers-wild": {
+   "type": "cutout",
+   "file": "pieces/flowers-wild.png",
+   "px": [
+    1128,
+    457
+   ],
+   "sha256": "57bae85e78538e85b700f5f721617eb35244118d40e0b188d333cea82a8ff53f",
+   "bytes": 1112474,
+   "tall": 0.35,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush",
+    "flowers"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gable-brick": {
+   "type": "gable",
+   "file": "pieces/gable-brick.png",
+   "px": [
+    1355,
+    766
+   ],
+   "sha256": "78f858b5521632302740c8b5117859ca4e506d20aa6d580b0f50df62a3a8da12",
+   "bytes": 1210011,
+   "tags": [
+    "brick",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gable-fieldstone": {
+   "type": "gable",
+   "file": "pieces/gable-fieldstone.png",
+   "px": [
+    1351,
+    732
+   ],
+   "sha256": "0807c7532c876d853bb0e55b2cde27ac6f573b7c64a1e676e5d77867ed239a5f",
+   "bytes": 1248959,
+   "tags": [
+    "stone",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gable-plank": {
+   "type": "gable",
+   "file": "pieces/gable-plank.png",
+   "px": [
+    1371,
+    748
+   ],
+   "sha256": "640367995e67a8fd13489427abf177ad843d8c7d78864fa9da55892f2f1c5611",
+   "bytes": 1161319,
+   "tags": [
+    "wood",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gable-plaster": {
+   "type": "gable",
+   "file": "pieces/gable-plaster.png",
+   "px": [
+    1371,
+    768
+   ],
+   "sha256": "299e73436dc4145af42fdef9d465be23ca4a52c2262bce94e97384c5f08c1ff9",
+   "bytes": 1175885,
+   "tags": [
+    "plaster",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gable-timber": {
+   "type": "gable",
+   "file": "pieces/gable-timber.png",
+   "px": [
+    1376,
+    768
+   ],
+   "tags": [
+    "village",
+    "half-timbered"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "5b4dd70bd97c1db79762200559f301a95566e7f77f4ff4706367522242ff1350",
+   "bytes": 1069961
+  },
+  "gate-barrier": {
+   "type": "cutout",
+   "file": "pieces/gate-barrier.png",
+   "px": [
+    581,
+    512
+   ],
+   "sha256": "6240756f46000467c23c7962a8c17eb20e38602ac5a85efd5f43fef23f338376",
+   "bytes": 346177,
+   "tall": 1.1,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "gate-garden": {
+   "type": "cutout",
+   "file": "pieces/gate-garden.png",
+   "px": [
+    581,
+    512
+   ],
+   "sha256": "89130571c0547e756eaf14abf46ff9844bbe1d47f451a47d80c1e7db3546c943",
+   "bytes": 483052,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "gate"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "grass-tall": {
+   "type": "cutout",
+   "file": "pieces/grass-tall.png",
+   "px": [
+    382,
+    512
+   ],
+   "sha256": "8906cd9e32cb578e543d752e6a03b2ad6c9543fd5dc4664b61fce53e07c34921",
+   "bytes": 352556,
+   "tall": 0.6,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush",
+    "grass"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "hankie-pile": {
+   "type": "cutout",
+   "file": "pieces/hankie-pile.png",
+   "px": [
+    645,
+    512
+   ],
+   "sha256": "99ab04f72c852304cff0281ce843fb3eb540ff6f60b05da2998da643f9ccaa78",
+   "bytes": 585512,
+   "tall": 0.7,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "haystack": {
+   "type": "cutout",
+   "file": "pieces/haystack.png",
+   "px": [
+    561,
+    512
+   ],
+   "sha256": "543125df5d1ba10d6bdf0dd26861eddd45e9857b34c4e5b6351f8abba5d1759c",
+   "bytes": 480325,
+   "tall": 1.0,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "yard"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "hearth-kettle": {
+   "type": "cutout",
+   "file": "pieces/hearth-kettle.png",
+   "px": [
+    446,
+    512
+   ],
+   "sha256": "35b21beb637f975e354cb02e7149f8bcf58cf91206a1fcf8fcf7859fb996efbc",
+   "bytes": 441917,
+   "tall": 1.5,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "fire"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "hedge-box": {
+   "type": "cutout",
+   "file": "pieces/hedge-box.png",
+   "px": [
+    1139,
+    508
+   ],
+   "sha256": "5a3231f1b46c852cdcd1dc5b8af3761261dd6797c21d54a977a204c98fa8fb1d",
+   "bytes": 1035895,
+   "tall": 0.75,
+   "vary": 0.18,
+   "jitter": 0.2,
+   "tags": [
+    "bush",
+    "hedge"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "heron-grey": {
+   "type": "cutout",
+   "file": "pieces/heron-grey.png",
+   "px": [
+    251,
+    512
+   ],
+   "sha256": "66d1093f0f3efdf826ea97f2ab1f15d56b94ea982d54c0873bae22b381a72119",
+   "bytes": 148694,
+   "tall": 1.3,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "animal"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "hoard-books": {
+   "type": "cutout",
+   "file": "pieces/hoard-books.png",
+   "px": [
+    688,
+    512
+   ],
+   "sha256": "65e9fd2cf98f6cae3238e050943c1f56cd28e934541324bee1380321897eab0d",
+   "bytes": 580927,
+   "tall": 1.2,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "keg-ale": {
+   "type": "cutout",
+   "file": "pieces/keg-ale.png",
+   "px": [
+    486,
+    512
+   ],
+   "sha256": "60aeac8b9516f3763a55ab7f729df16bfb13c1cf85fb73854c49d42af39edd6c",
+   "bytes": 432810,
+   "tall": 0.65,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "ladder-lean": {
+   "type": "cutout",
+   "file": "pieces/ladder-lean.png",
+   "px": [
+    247,
+    512
+   ],
+   "sha256": "29f5a2346fd01a6fef41ba4194d6631029d61681ba6b4784c2fbe4cfc59f1b5f",
+   "bytes": 178796,
+   "tall": 1.5,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "lean"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "ladder-wood": {
+   "type": "cutout",
+   "file": "pieces/ladder-wood.png",
+   "px": [
+    314,
+    1024
+   ],
+   "sha256": "d1981fa84a4e8b0924517ea2d42a8e0f3fb7ce62518335bcbdec22719c666d96",
+   "bytes": 311036,
+   "tall": 2.6,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "lamp-crystal": {
+   "type": "cutout",
+   "file": "pieces/lamp-crystal.png",
+   "px": [
+    314,
+    1024
+   ],
+   "sha256": "d9cabd4b59f3757b1b2d3f5e0857c7be0789ede7e946f8fa30d97b1262c774e5",
+   "bytes": 325639,
+   "tall": 2.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "glow": 0.9,
+   "glowColour": "#9fd8ff",
+   "tags": [
+    "light",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "lamp-post": {
+   "type": "cutout",
+   "file": "pieces/lamp-post.png",
+   "px": [
+    236,
+    768
+   ],
+   "tall": 2.1,
+   "vary": 0,
+   "jitter": 0,
+   "glow": 0.92,
+   "tags": [
+    "prop",
+    "light"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "df82794ee72ab957e42e08153ccdb3b800ceb3a70af4ed647fb7ddca59d4ac1f",
+   "bytes": 193729
+  },
+  "lantern-row": {
+   "type": "cutout",
+   "file": "pieces/lantern-row.png",
+   "px": [
+    1036,
+    512
+   ],
+   "sha256": "b843c413a423159523ec5699df277664a99fb48ec28a5f7a89fa3072475b86eb",
+   "bytes": 822271,
+   "tall": 0.7,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "glow": 0.6,
+   "tags": [
+    "light",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "laundry-line": {
+   "type": "cutout",
+   "file": "pieces/laundry-line.png",
+   "px": [
+    557,
+    512
+   ],
+   "sha256": "757d412857f4aa7fbd682892b85c1fd0d211056334fa5a9ef002c3e02ca55246",
+   "bytes": 294231,
+   "tall": 1.3,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "yard"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "lectern": {
+   "type": "cutout",
+   "file": "pieces/lectern.png",
+   "px": [
+    272,
+    512
+   ],
+   "sha256": "f9f551bdfd1b73453f2d6ecc6ffc177f6abb56711539bdd2e36881b22b81be5c",
+   "bytes": 181010,
+   "tall": 1.3,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "lever-rail": {
+   "type": "cutout",
+   "file": "pieces/lever-rail.png",
+   "px": [
+    283,
+    512
+   ],
+   "sha256": "9f793e6bc9285efeee5f6af32d78de6986f3f04ae186dd77edd7072848109e09",
+   "bytes": 151670,
+   "tall": 1.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "lift-frame": {
+   "type": "cutout",
+   "file": "pieces/lift-frame.png",
+   "px": [
+    601,
+    1024
+   ],
+   "sha256": "429e4f5f722c4f4e1f46848fdf64b28ac30c16f80428f76f98192bb0d47b220e",
+   "bytes": 872977,
+   "tall": 3.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "machine-gears": {
+   "type": "cutout",
+   "file": "pieces/machine-gears.png",
+   "px": [
+    722,
+    926
+   ],
+   "sha256": "ccaf15839f1c8636efb13b4be2f7d2ab8d455272999767a3fcf3fa46331a7af2",
+   "bytes": 1003950,
+   "tall": 2.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "maypole": {
+   "type": "cutout",
+   "file": "pieces/maypole.png",
+   "px": [
+    434,
+    1024
+   ],
+   "sha256": "b2aa0a56006f22f0cc50e2f95f4ce5fb1befa6c7102e52b65b6de0c2e1937683",
+   "bytes": 565107,
+   "tall": 4.6,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "landmark",
+    "festival"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "minecart-ore": {
+   "type": "cutout",
+   "file": "pieces/minecart-ore.png",
+   "px": [
+    525,
+    512
+   ],
+   "sha256": "2a210d7f13faed005897f05749edfa5b9d7a22bc82da7ca7544bc5bc352d9ae9",
+   "bytes": 451463,
+   "tall": 1.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mop-bucket": {
+   "type": "cutout",
+   "file": "pieces/mop-bucket.png",
+   "px": [
+    143,
+    512
+   ],
+   "sha256": "1b1a2e8eaa53d89b2d63f7525d38bd12edfc95edd3a35993652b960a4ebed73f",
+   "bytes": 84629,
+   "tall": 1.2,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-blue": {
+   "type": "cutout",
+   "file": "pieces/mushroom-blue.png",
+   "px": [
+    331,
+    512
+   ],
+   "sha256": "0bb808162685d1f57048f1913b7c9414de5c3335d31b1e7ec9bd02aa9b692d9b",
+   "bytes": 294691,
+   "tall": 0.45,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "glow": 0.6,
+   "glowColour": "#6fc3ff",
+   "tags": [
+    "mushroom",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-brown": {
+   "type": "cutout",
+   "file": "pieces/mushroom-brown.png",
+   "px": [
+    743,
+    512
+   ],
+   "sha256": "41077d9149f3949913b18b5e00ff56901f7c9178aecd6e2014f657220148a88d",
+   "bytes": 606938,
+   "tall": 0.35,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "mushroom"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-face": {
+   "type": "cutout",
+   "file": "pieces/mushroom-face.png",
+   "px": [
+    392,
+    512
+   ],
+   "sha256": "d5a702457ead759d8171236122c17915604a5ca40cd0773b8b57e6ba81164a47",
+   "bytes": 269365,
+   "tall": 1.6,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mushroom",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-butter": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-butter.png",
+   "px": [
+    630,
+    1024
+   ],
+   "sha256": "2352dc61ca39c40c9f6a8fee56b07c9188879875cb30f74ea78ba7a1f6b1ae79",
+   "bytes": 690020,
+   "tall": 5.4,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-indigo": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-indigo.png",
+   "px": [
+    740,
+    919
+   ],
+   "sha256": "ec87fb58573ad6aab330c010f92b9aa6312ffb88f4e46e9957aa4161d3d78946",
+   "bytes": 998032,
+   "tall": 3.0,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "glow": 0.3,
+   "glowColour": "#8f9bff",
+   "tags": [
+    "mushroom",
+    "tree",
+    "light"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-lilac": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-lilac.png",
+   "px": [
+    354,
+    1024
+   ],
+   "sha256": "547dfcc34f68086d592b54727d168b7af1953178988490a83a8eca26bf29606a",
+   "bytes": 367172,
+   "tall": 6.0,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-mint": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-mint.png",
+   "px": [
+    756,
+    933
+   ],
+   "sha256": "7e1f1e34a6dbdc358b84a5348322bd3389a4a56e2846ceeaade9120427156d86",
+   "bytes": 887393,
+   "tall": 5.0,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-peach": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-peach.png",
+   "px": [
+    846,
+    759
+   ],
+   "sha256": "625ea04d805596248d3e7383b184e75b432f94c19bac799ac8464333265f562f",
+   "bytes": 842739,
+   "tall": 4.8,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-pink": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-pink.png",
+   "px": [
+    757,
+    955
+   ],
+   "sha256": "d9548cda7f51e95c23fe7db79c03a54da58a7b58cd21904461b7f8ad3a8c7ded",
+   "bytes": 1018679,
+   "tall": 5.6,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-giant-red": {
+   "type": "cutout",
+   "file": "pieces/mushroom-giant-red.png",
+   "px": [
+    729,
+    899
+   ],
+   "sha256": "c95e4ec37fb4e046397b75ae55ec4657da19918166b76e381fbfa08af7cbcd58",
+   "bytes": 787838,
+   "tall": 3.2,
+   "vary": 0.2,
+   "jitter": 0.33,
+   "tags": [
+    "mushroom",
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-glow": {
+   "type": "cutout",
+   "file": "pieces/mushroom-glow.png",
+   "px": [
+    385,
+    512
+   ],
+   "sha256": "040b3c80a4621118f7a488df181dec04b5091fdd5f167a6061ecb0a5a1c927e4",
+   "bytes": 320764,
+   "tall": 0.5,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "mushroom",
+    "light",
+    "cave"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-red": {
+   "type": "cutout",
+   "file": "pieces/mushroom-red.png",
+   "px": [
+    409,
+    512
+   ],
+   "sha256": "06ad4b130ed0f5e55611c7ccbe80d7cd74e69f13c1022de4f01fb92a323604db",
+   "bytes": 356258,
+   "tall": 0.4,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "mushroom"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "mushroom-ring": {
+   "type": "cutout",
+   "file": "pieces/mushroom-ring.png",
+   "px": [
+    683,
+    446
+   ],
+   "sha256": "746a04b181f58ef6bf0052213c266a4a6b5de37a9a989e8d4a4bb17cdf2ec35b",
+   "bytes": 586281,
+   "tall": 0.4,
+   "vary": 0.1,
+   "jitter": 0.2,
+   "glow": 0.5,
+   "glowColour": "#fff0b0",
+   "tags": [
+    "mushroom",
+    "light"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "mushroom-signpost": {
+   "type": "cutout",
+   "file": "pieces/mushroom-signpost.png",
+   "px": [
+    619,
+    1023
+   ],
+   "sha256": "eea94d430dc0d0370648be8cc3b78ef2fde071118d316b802816b4c993e531c5",
+   "bytes": 853363,
+   "tall": 2.2,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mushroom",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "nest-pies": {
+   "type": "cutout",
+   "file": "pieces/nest-pies.png",
+   "px": [
+    812,
+    512
+   ],
+   "sha256": "461ad1c2c9e00f8980318071dea459e4ab950d5d935c32d502e5ca5ae5e80d03",
+   "bytes": 864239,
+   "tall": 1.1,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "notice-board": {
+   "type": "cutout",
+   "file": "pieces/notice-board.png",
+   "px": [
+    491,
+    512
+   ],
+   "sha256": "be72298a8bf4af2af34858b7c4c9ff53d7f7c58203e290abd7910bb06260afcf",
+   "bytes": 378651,
+   "tall": 1.5,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "pies-pile": {
+   "type": "cutout",
+   "file": "pieces/pies-pile.png",
+   "px": [
+    262,
+    512
+   ],
+   "sha256": "66e8966a340b4eeb8881264e4d7a0f1c94f9d7ac48c08d3cb7490894766c329b",
+   "bytes": 275143,
+   "tall": 1.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "planter-box": {
+   "type": "cutout",
+   "file": "pieces/planter-box.png",
+   "px": [
+    753,
+    512
+   ],
+   "sha256": "af2116646e1d6d9a6fbc9c1a4fecbbddba6b82de3dbb45ece2bcdb21280fb503",
+   "bytes": 602326,
+   "tall": 0.45,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "planter"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "planter-herbs": {
+   "type": "cutout",
+   "file": "pieces/planter-herbs.png",
+   "px": [
+    713,
+    512
+   ],
+   "sha256": "04750d0cdbcf71751cbb6787cfdf42d51a09e9aa6ce45dc19b3946955a8d042f",
+   "bytes": 644906,
+   "tall": 0.4,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "planter"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "portal-timber": {
+   "type": "cutout",
+   "file": "pieces/portal-timber.png",
+   "px": [
+    647,
+    690
+   ],
+   "sha256": "8700472c572f33d2d6070ec32716e79061a418fc8736603d07e6d1042835c9d2",
+   "bytes": 613652,
+   "tall": 2.3,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "post-timber": {
+   "type": "cutout",
+   "file": "pieces/post-timber.png",
+   "px": [
+    193,
+    512
+   ],
+   "sha256": "dd03d3aeda143d68da70f4a0300cbd69a5692cf268ab2b94a6ee39cc53e1b506",
+   "bytes": 197878,
+   "tall": 1.8,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "pots-flower": {
+   "type": "cutout",
+   "file": "pieces/pots-flower.png",
+   "px": [
+    495,
+    512
+   ],
+   "sha256": "60481bb4678bb854406110ff0cbfdd2c402f7bfd706a159c3aea016a180bc527",
+   "bytes": 433682,
+   "tall": 0.55,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "lean"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rack-picks": {
+   "type": "cutout",
+   "file": "pieces/rack-picks.png",
+   "px": [
+    419,
+    512
+   ],
+   "sha256": "9fb0261bbbe74136b77b1cc94199d2ace019af43063b184b19b2508c1e89cc73",
+   "bytes": 318133,
+   "tall": 1.0,
+   "vary": 0.05,
+   "jitter": 0.1,
+   "tags": [
+    "prop",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "reeds-tall": {
+   "type": "cutout",
+   "file": "pieces/reeds-tall.png",
+   "px": [
+    333,
+    512
+   ],
+   "sha256": "f83cff4c8f44525bf01cca0bc011c93d592a82051a340a2b084e85aca834b32c",
+   "bytes": 299550,
+   "tall": 1.0,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "bog"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rock-flat": {
+   "type": "cutout",
+   "file": "pieces/rock-flat.png",
+   "px": [
+    1175,
+    439
+   ],
+   "sha256": "fc91a7f11bb6a2fb53cbbef1265bdaa2ed26039f2e03510acad21526707f2da4",
+   "bytes": 877783,
+   "tall": 0.3,
+   "vary": 0.2,
+   "jitter": 0.25,
+   "tags": [
+    "rock"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rock-grey": {
+   "type": "cutout",
+   "file": "pieces/rock-grey.png",
+   "px": [
+    381,
+    512
+   ],
+   "sha256": "fdfa29478ea2522f2b41240f544b6d04340c5b5a8e78a7cc5249a254088c9acc",
+   "bytes": 324634,
+   "tall": 0.8,
+   "vary": 0.2,
+   "jitter": 0.15,
+   "tags": [
+    "rock"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rock-mossy": {
+   "type": "cutout",
+   "file": "pieces/rock-mossy.png",
+   "px": [
+    559,
+    512
+   ],
+   "sha256": "3f72658b53f4acd270005e190960bebcc61d025d1dec25b6322e7b1566e58464",
+   "bytes": 527057,
+   "tall": 0.9,
+   "vary": 0.2,
+   "jitter": 0.15,
+   "tags": [
+    "rock"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rock-tall": {
+   "type": "cutout",
+   "file": "pieces/rock-tall.png",
+   "px": [
+    200,
+    512
+   ],
+   "sha256": "603fbb2074857da384f37e1229bebe22fa9e039550c9c82c4e275d0a77438845",
+   "bytes": 189828,
+   "tall": 1.3,
+   "vary": 0.2,
+   "jitter": 0.15,
+   "tags": [
+    "rock"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "roof-canvas": {
+   "type": "roof",
+   "file": "pieces/roof-canvas.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "sha256": "3e826d8e5580b2ec59bc7a8482cbb439a09147482e90059b1080d5feabbde6b1",
+   "bytes": 79730,
+   "tags": [
+    "canvas",
+    "tent"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "roof-shingle": {
+   "type": "roof",
+   "file": "pieces/roof-shingle.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "sha256": "0c9e85052371296273b19d9d61bafb7cdacd5b19af47d21fb21e1c4ec521d11a",
+   "bytes": 167632,
+   "tags": [
+    "wood",
+    "moss",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "roof-slate": {
+   "type": "roof",
+   "file": "pieces/roof-slate.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "tags": [
+    "slate",
+    "purple"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "2cb83d9e1c6eac32327f915757471bbcc2fd0f0aaa2170d657b8d21d1bde6260",
+   "bytes": 107180
+  },
+  "roof-thatch": {
+   "type": "roof",
+   "file": "pieces/roof-thatch.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "sha256": "d7a880d49b24be570666e608c96dd1f906a67c7189dd4796291dc15f2af4d51b",
+   "bytes": 167872,
+   "tags": [
+    "thatch",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "roof-tile": {
+   "type": "roof",
+   "file": "pieces/roof-tile.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "sha256": "7d34ae4873eb13116bc9fe706386bcd97c6ada0a973c4f5bb92daf7c72575dce",
+   "bytes": 138966,
+   "tags": [
+    "tile",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rubble-stones": {
+   "type": "cutout",
+   "file": "pieces/rubble-stones.png",
+   "px": [
+    918,
+    512
+   ],
+   "sha256": "1ef7eaa0a2d61519fc67433bfcfeaae0c062f5d668eafa809f5fc75f34a03759",
+   "bytes": 687338,
+   "tall": 0.45,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "rock"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "rubble-timber": {
+   "type": "cutout",
+   "file": "pieces/rubble-timber.png",
+   "px": [
+    847,
+    512
+   ],
+   "sha256": "347c29449c2bf2b4e275e520a30662944aa7696790cdc765f0fcf5e898f3fdec",
+   "bytes": 768553,
+   "tall": 0.5,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "rock",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "sack-grain": {
+   "type": "cutout",
+   "file": "pieces/sack-grain.png",
+   "px": [
+    591,
+    512
+   ],
+   "sha256": "17ce5be5b2ffe69b41c6bdef831d506a0d4070fa6caaf26b4960997d0f331438",
+   "bytes": 495370,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "prop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "scarecrow": {
+   "type": "cutout",
+   "file": "pieces/scarecrow.png",
+   "px": [
+    333,
+    512
+   ],
+   "sha256": "224d358cd3cba5f54ac7c9b376c783cfd10564362f3e9df821330a33865157d8",
+   "bytes": 193762,
+   "tall": 1.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "scroll-pages": {
+   "type": "cutout",
+   "file": "pieces/scroll-pages.png",
+   "px": [
+    500,
+    512
+   ],
+   "sha256": "3cac2b1d48186d2e0a26eeca5af4c45954df797e1fe24f43dd46c2cff699fd0e",
+   "bytes": 363257,
+   "tall": 0.25,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "book"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "sign-frog": {
+   "type": "cutout",
+   "file": "pieces/sign-frog.png",
+   "px": [
+    258,
+    512
+   ],
+   "sha256": "b143e225de6b97afdf9e3da3da7020e38633f1de816dd74f321f4c19b9cd1d22",
+   "bytes": 172566,
+   "tall": 1.4,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "sign-loaf": {
+   "type": "cutout",
+   "file": "pieces/sign-loaf.png",
+   "px": [
+    243,
+    512
+   ],
+   "sha256": "fb80db09f3d70b07b91b34041da988a58c790a82253d806041abffb229f90d93",
+   "bytes": 132946,
+   "tall": 1.7,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "dressing",
+    "sign",
+    "shop"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "sign-mug": {
+   "type": "cutout",
+   "file": "pieces/sign-mug.png",
+   "px": [
+    224,
+    512
+   ],
+   "sha256": "eddd8e44e86f1862773e2549f8beabf2039b89160f175b3c8afd9f5770785f4e",
+   "bytes": 155195,
+   "tall": 1.7,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "dressing",
+    "sign"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "sign-toll": {
+   "type": "cutout",
+   "file": "pieces/sign-toll.png",
+   "px": [
+    512,
+    180
+   ],
+   "sha256": "7f840a6a29e258e964ae427b28462d267a9f89d03b110d5738c57111cbd0e5cf",
+   "bytes": 120315,
+   "tall": 0.4,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "sign"
+   ],
+   "usd": 0,
+   "made": "2026-11-14"
+  },
+  "signpost": {
+   "type": "cutout",
+   "file": "pieces/signpost.png",
+   "px": [
+    273,
+    512
+   ],
+   "sha256": "9ff0341f22a189a1d78b6d53ede0d1727ae22de9d213cb52e30fb17656af9a7b",
+   "bytes": 179710,
+   "tall": 1.7,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "signpost-arrows": {
+   "type": "cutout",
+   "file": "pieces/signpost-arrows.png",
+   "px": [
+    600,
+    360
+   ],
+   "sha256": "9b2f9bf6b60fbc256466babee8bc06a3feae5816f068fafd055c96a7f4a24bea",
+   "bytes": 322863,
+   "tall": 0.5,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "sign"
+   ],
+   "usd": 0,
+   "made": "2026-11-14"
+  },
+  "sky-clouds": {
+   "type": "roof",
+   "file": "pieces/sky-clouds.jpg",
+   "px": [
+    630,
+    630
+   ],
+   "sha256": "98921497702799778c0c5299d6ad60c14a997d39a3a07e553f9ad54c6c9c2ca9",
+   "bytes": 67456,
+   "tags": [
+    "sky"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "stage-backdrop": {
+   "type": "cutout",
+   "file": "pieces/stage-backdrop.png",
+   "px": [
+    666,
+    675
+   ],
+   "sha256": "065b56103badb1004f5f9c2259d6a3cf7c2f53be5778ae1c00d4d1b57889c779",
+   "bytes": 666811,
+   "tall": 2.8,
+   "vary": 0.05,
+   "jitter": 0,
+   "tags": [
+    "festival",
+    "landmark"
+   ],
+   "usd": 0,
+   "made": "2026-11-12"
+  },
+  "stalagmite-pair": {
+   "type": "cutout",
+   "file": "pieces/stalagmite-pair.png",
+   "px": [
+    378,
+    512
+   ],
+   "sha256": "5b05741f088f185dfa7e385f9e0a61a9fae4803e4ea93d66334a59deaa071e88",
+   "bytes": 257740,
+   "tall": 1.4,
+   "vary": 0.2,
+   "jitter": 0.15,
+   "tags": [
+    "rock",
+    "cave"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stalagmite-small": {
+   "type": "cutout",
+   "file": "pieces/stalagmite-small.png",
+   "px": [
+    933,
+    512
+   ],
+   "sha256": "01b577f98501ea4076af6231da8797aad44186f1b332b58bf843262cac46f4ce",
+   "bytes": 628419,
+   "tall": 0.6,
+   "vary": 0.2,
+   "jitter": 0.3,
+   "tags": [
+    "rock",
+    "cave"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stalagmite-tall": {
+   "type": "cutout",
+   "file": "pieces/stalagmite-tall.png",
+   "px": [
+    284,
+    512
+   ],
+   "sha256": "70f4a63fd6a79d0c6d1ec959c6f6e2f4a74f877b2540cbc5b59b3fcc0bcda9ce",
+   "bytes": 186786,
+   "tall": 1.8,
+   "vary": 0.2,
+   "jitter": 0.15,
+   "tags": [
+    "rock",
+    "cave"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stall-booth-blue": {
+   "type": "cutout",
+   "file": "pieces/stall-booth-blue.png",
+   "px": [
+    691,
+    790
+   ],
+   "sha256": "ba06a34e8871b7aa6420eb19e4a2f909e46df43c10deb9f63a72ca3ce2ef932c",
+   "bytes": 912770,
+   "tall": 2.3,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "covers": [
+    2,
+    3
+   ],
+   "tags": [
+    "market",
+    "festival"
+   ],
+   "usd": 0,
+   "made": "2026-11-12"
+  },
+  "stall-green": {
+   "type": "cutout",
+   "file": "pieces/stall-green.png",
+   "px": [
+    888,
+    756
+   ],
+   "sha256": "04241569fd749b229a34eb4b592d954d3f2d34520743a9d66e4d77ee6d71bfd6",
+   "bytes": 1080042,
+   "tall": 2.3,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "covers": [
+    3,
+    2
+   ],
+   "tags": [
+    "market",
+    "festival"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stall-striped": {
+   "type": "cutout",
+   "file": "pieces/stall-striped.png",
+   "px": [
+    469,
+    512
+   ],
+   "sha256": "7acbdd558932f4b2aecfa4046214a84cfc4b0132e3a00ba2ec8a620e1d783a4b",
+   "bytes": 403278,
+   "tall": 1.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "covers": [
+    2,
+    2
+   ],
+   "tags": [
+    "market",
+    "festival"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stall-tent-red": {
+   "type": "cutout",
+   "file": "pieces/stall-tent-red.png",
+   "px": [
+    839,
+    737
+   ],
+   "sha256": "dcec0184ffc5157a4eb1d80bcaa2972d698e6b837f052c3a17995f01fea6ddb1",
+   "bytes": 895000,
+   "tall": 2.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "covers": [
+    3,
+    3
+   ],
+   "tags": [
+    "market",
+    "festival"
+   ],
+   "usd": 0,
+   "made": "2026-11-12"
+  },
+  "statue-hero": {
+   "type": "cutout",
+   "file": "pieces/statue-hero.png",
+   "px": [
+    391,
+    1024
+   ],
+   "sha256": "2c871232e295e9dd13a181864e8d990ee78f899f8304b42a6b0991f22940536a",
+   "bytes": 660571,
+   "tall": 2.2,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stool-round": {
+   "type": "cutout",
+   "file": "pieces/stool-round.png",
+   "px": [
+    445,
+    512
+   ],
+   "sha256": "78786638bc18d88ffa4710ff195ce2761c23ff8b062968c37061d9537a97c34c",
+   "bytes": 282108,
+   "tall": 0.5,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stool-three": {
+   "type": "cutout",
+   "file": "pieces/stool-three.png",
+   "px": [
+    482,
+    512
+   ],
+   "sha256": "247ce6e794bba37d881a0b3cb89ac175aac0006669371a819193d5b3fcfc3955",
+   "bytes": 322827,
+   "tall": 0.45,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "stump-giant": {
+   "type": "cutout",
+   "file": "pieces/stump-giant.png",
+   "px": [
+    969,
+    893
+   ],
+   "sha256": "d662bb4ba7415f79d313ebd6374b6d21b803df811c35a8954a5d80e181aa3e5c",
+   "bytes": 1193874,
+   "tall": 6.5,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "table-cloth": {
+   "type": "cutout",
+   "file": "pieces/table-cloth.png",
+   "px": [
+    545,
+    512
+   ],
+   "sha256": "333b3fb545177fbe1a12aebced976960d54e00a66131d44db2a14e94cc7076d2",
+   "bytes": 364355,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "table-market": {
+   "type": "cutout",
+   "file": "pieces/table-market.png",
+   "px": [
+    710,
+    512
+   ],
+   "sha256": "d53e3f133d27bdc6d1a482cc923b3a58b4c51f4a7cc839b8bd24080d5270cb9e",
+   "bytes": 473604,
+   "tall": 0.9,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture",
+    "market"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "table-workbench": {
+   "type": "cutout",
+   "file": "pieces/table-workbench.png",
+   "px": [
+    707,
+    512
+   ],
+   "sha256": "f27f6ec531350e5bd12314816f26c395961b60be48206cbb735b629ae48af4a2",
+   "bytes": 538667,
+   "tall": 0.9,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "furniture"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "tree-apple": {
+   "type": "cutout",
+   "file": "pieces/tree-apple.png",
+   "px": [
+    667,
+    1007
+   ],
+   "tall": 2.5,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "667cc9a0fd5076e2d5ebc5bba49b41401b890de1316008f24b2e08a2acadbdc4",
+   "bytes": 861252
+  },
+  "tree-beech": {
+   "type": "cutout",
+   "file": "pieces/tree-beech.png",
+   "px": [
+    736,
+    941
+   ],
+   "sha256": "edd3d1aa5debc09a0a7c0bf1809cc0b46ff56ea14c9ea5510b0c5d0bbf0a887d",
+   "bytes": 992242,
+   "tall": 3.0,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-birch": {
+   "type": "cutout",
+   "file": "pieces/tree-birch.png",
+   "px": [
+    566,
+    1024
+   ],
+   "sha256": "2027ad0ad7dd829d9d3b2d3d852c635ade53f6ee0261c5f549ba98066ef9cc91",
+   "bytes": 580618,
+   "tall": 3.0,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-blossom": {
+   "type": "cutout",
+   "file": "pieces/tree-blossom.png",
+   "px": [
+    791,
+    972
+   ],
+   "sha256": "7cccaf7632dd72887a0dd984396726be0887f87373e80778a1e86fd203dd1666",
+   "bytes": 1149515,
+   "tall": 2.5,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "tree-dead": {
+   "type": "cutout",
+   "file": "pieces/tree-dead.png",
+   "px": [
+    762,
+    1024
+   ],
+   "sha256": "b1741b88e064ed40a95a9b9964f7c7c6f823bd5150013ee629c3d37a85905df2",
+   "bytes": 846334,
+   "tall": 2.6,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree",
+    "bog"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-fir": {
+   "type": "cutout",
+   "file": "pieces/tree-fir.png",
+   "px": [
+    490,
+    1024
+   ],
+   "sha256": "f7187b1c3e8841e37b83728d49175cf478714d04f0fe6bbe88c3f211f0ae2b66",
+   "bytes": 476751,
+   "tall": 4.0,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-gnarled": {
+   "type": "cutout",
+   "file": "pieces/tree-gnarled.png",
+   "px": [
+    817,
+    883
+   ],
+   "sha256": "487833fd53749ae7c58802d6976487aa483fe947b6ee7cac3b92a1f76c959c2c",
+   "bytes": 1190666,
+   "tall": 3.2,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-honey": {
+   "type": "cutout",
+   "file": "pieces/tree-honey.png",
+   "px": [
+    810,
+    1024
+   ],
+   "sha256": "46b3938ee6e090ef68bff35d82110a8d1fdc47bc7bd307f9af7b3c79c6ca6f0f",
+   "bytes": 1299913,
+   "tall": 5.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "tree",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-maple": {
+   "type": "cutout",
+   "file": "pieces/tree-maple.png",
+   "px": [
+    773,
+    1021
+   ],
+   "sha256": "7d0c990a66190f1916fd3f4cbffa4b6564f0989adfa25d67d9e8969f42e4b1a1",
+   "bytes": 1279559,
+   "tall": 3.0,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-mossy": {
+   "type": "cutout",
+   "file": "pieces/tree-mossy.png",
+   "px": [
+    819,
+    1024
+   ],
+   "sha256": "65162d49ba8b95314d6c0ab21be03a104ec174cf466f8e22a734b93d52cd0166",
+   "bytes": 1067675,
+   "tall": 3.3,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-oak": {
+   "type": "cutout",
+   "file": "pieces/tree-oak.png",
+   "px": [
+    853,
+    997
+   ],
+   "tall": 3.1,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "16b41fec6945f86b46ae62d0ca3e9bd4bea4e24eae4710e4fd9b219b13a7020e",
+   "bytes": 1219417
+  },
+  "tree-pine": {
+   "type": "cutout",
+   "file": "pieces/tree-pine.png",
+   "px": [
+    522,
+    1024
+   ],
+   "sha256": "78e9a44c9dbf07809b9e0278dcd07d2336a471a3e98395058a9880e16227915a",
+   "bytes": 548149,
+   "tall": 3.5,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-plum": {
+   "type": "cutout",
+   "file": "pieces/tree-plum.png",
+   "px": [
+    788,
+    994
+   ],
+   "sha256": "c140bcd2d9e74acd3d17878f26ef13d63b3112b378b735ade51feecac4b58f67",
+   "bytes": 1176062,
+   "tall": 2.4,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "tree-poplar": {
+   "type": "cutout",
+   "file": "pieces/tree-poplar.png",
+   "px": [
+    287,
+    1024
+   ],
+   "sha256": "84979eb75a8b21efabb9a18d166dff000aac33040ceb124648523b2c69c5e262",
+   "bytes": 369669,
+   "tall": 3.8,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "tree-silver": {
+   "type": "cutout",
+   "file": "pieces/tree-silver.png",
+   "px": [
+    595,
+    1024
+   ],
+   "sha256": "608f7ffb0b4883e3df73fd04c2854494e37e1cf1d5c7daa803c45053b2430e9a",
+   "bytes": 632636,
+   "tall": 3.4,
+   "vary": 0.15,
+   "jitter": 0.33,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.08,
+   "made": "2026-11-12"
+  },
+  "tree-willow": {
+   "type": "cutout",
+   "file": "pieces/tree-willow.png",
+   "px": [
+    847,
+    931
+   ],
+   "sha256": "f237dd001d4dfee5db3b9417675d78e381c52348afd46d722422efb51bfdea1f",
+   "bytes": 1334923,
+   "tall": 2.9,
+   "vary": 0.15,
+   "jitter": 0.3,
+   "tags": [
+    "tree"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "trough-water": {
+   "type": "cutout",
+   "file": "pieces/trough-water.png",
+   "px": [
+    997,
+    512
+   ],
+   "sha256": "91f742760bef350c0612d15a46e95a59d8bd1ac4b96d60540c569a61c5439835",
+   "bytes": 564188,
+   "tall": 0.6,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "yard"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-boards": {
+   "type": "wall",
+   "file": "pieces/wall-boards.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "52b6bcd0f831731c7b86660cecf29c42b03580fed2c660b07e57fb5061a75935",
+   "bytes": 223377,
+   "tags": [
+    "wood",
+    "mine"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-brick": {
+   "type": "wall",
+   "file": "pieces/wall-brick.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "a1e9e4c626fcf8704d669690cfe3119a2285b2164c729e9862efe802d6e07962",
+   "bytes": 244157,
+   "tags": [
+    "brick",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-candy": {
+   "type": "wall",
+   "file": "pieces/wall-candy.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "dafac35b994665e3364f3449cdf83f7812e312b5c6e01725a7b883c3a7a055aa",
+   "bytes": 153604,
+   "tags": [
+    "mill",
+    "village"
+   ],
+   "usd": 0,
+   "made": "2026-11-14"
+  },
+  "wall-canvas": {
+   "type": "wall",
+   "file": "pieces/wall-canvas.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "759a8dcf6896283481c4345bf4315541e2d510153c11878d8e10334f639cf188",
+   "bytes": 201759,
+   "tags": [
+    "canvas",
+    "tent"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-cliff": {
+   "type": "wall",
+   "file": "pieces/wall-cliff.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "da104f9f1023c3569f76073058a24f3715d66c94a266d34ebc2a2098b768ddb5",
+   "bytes": 289028,
+   "tags": [
+    "rock",
+    "cliff"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-fieldstone": {
+   "type": "wall",
+   "file": "pieces/wall-fieldstone.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "50de83589ae6b772cfa81a123d95341940dc7a768b804ef49fe0af61c3d3d49b",
+   "bytes": 322485,
+   "tags": [
+    "stone",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-plank": {
+   "type": "wall",
+   "file": "pieces/wall-plank.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "94990aaed827aa3e670ddc95fa96e0a2b6fc237fdba42e523da3aa6f8d373b43",
+   "bytes": 280221,
+   "tags": [
+    "wood",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-plaster": {
+   "type": "wall",
+   "file": "pieces/wall-plaster.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "717cae028868907f00967f1b6d6ece37285fc5c5c0c59cb350cf533bd00b2629",
+   "bytes": 219897,
+   "tags": [
+    "plaster",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-rock": {
+   "type": "wall",
+   "file": "pieces/wall-rock.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "09bbf061656042a149957ddf40609380fcbd31211bbec5fe58ab86edb3fc3928",
+   "bytes": 201130,
+   "tags": [
+    "rock",
+    "cave"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-stone": {
+   "type": "wall",
+   "file": "pieces/wall-stone.jpg",
+   "px": [
+    1129,
+    768
+   ],
+   "sha256": "45d5dd38852243ab7185ed9c5df0546beec5a89f383102f6ff81c04b80ff49ca",
+   "bytes": 255527,
+   "tags": [
+    "stone",
+    "tower",
+    "yard"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-timber": {
+   "type": "wall",
+   "file": "pieces/wall-timber.jpg",
+   "px": [
+    1326,
+    768
+   ],
+   "tags": [
+    "village",
+    "half-timbered"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "06530034555fdbedd4419b44389027ac697721f2d9a99a0fc771030448fd30df",
+   "bytes": 225601
+  },
+  "waterfall-cascade": {
+   "type": "cutout",
+   "file": "pieces/waterfall-cascade.png",
+   "px": [
+    808,
+    946
+   ],
+   "sha256": "272615675b31a4d3c7162cfaac0064f7d9551405be1bec369bec08c5738684ba",
+   "bytes": 1345118,
+   "tall": 2.0,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "water",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "well-winch": {
+   "type": "cutout",
+   "file": "pieces/well-winch.png",
+   "px": [
+    351,
+    512
+   ],
+   "sha256": "bc15c57a767ae652fa8acfb8b6413b9c8e58aa96a72641c95b63a0323de5858e",
+   "bytes": 295210,
+   "tall": 2.4,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wheelbarrow-pumpkins": {
+   "type": "cutout",
+   "file": "pieces/wheelbarrow-pumpkins.png",
+   "px": [
+    671,
+    512
+   ],
+   "sha256": "05389472ee1887d80e5bc8fc610231b153db6ec46439b9001c346fb9fe23c3aa",
+   "bytes": 509875,
+   "tall": 0.8,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "garden"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "winch-crank": {
+   "type": "cutout",
+   "file": "pieces/winch-crank.png",
+   "px": [
+    532,
+    512
+   ],
+   "sha256": "c1ec23d84c62cd4af2421f713d7967c058b999d62b67c6e3273bf119407a1806",
+   "bytes": 432793,
+   "tall": 1.3,
+   "vary": 0.0,
+   "jitter": 0.0,
+   "tags": [
+    "mine",
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "windmill-sails": {
+   "type": "cutout",
+   "file": "pieces/windmill-sails.png",
+   "px": [
+    640,
+    1024
+   ],
+   "sha256": "08d1bf919adee440749296c87fb8bd7c5f0bfed1d05ae9bf05fee43be92e7fc3",
+   "bytes": 878717,
+   "tall": 6.0,
+   "vary": 0,
+   "jitter": 0,
+   "tags": [
+    "landmark"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "window-arched": {
+   "type": "window",
+   "file": "pieces/window-arched.png",
+   "px": [
+    520,
+    512
+   ],
+   "sha256": "245a3c49cfc73b9a36524a331db1551e03cd65f30898f6f1352cd75aa0666f34",
+   "bytes": 435293,
+   "wide": 1.1,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "window-round": {
+   "type": "window",
+   "file": "pieces/window-round.png",
+   "px": [
+    510,
+    512
+   ],
+   "sha256": "d37a54f322bc90fa6dc7012fb0818b8c42dbb9afbf190f1905bdab05e89af1a0",
+   "bytes": 463720,
+   "wide": 0.8,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "window-shop": {
+   "type": "window",
+   "file": "pieces/window-shop.png",
+   "px": [
+    697,
+    512
+   ],
+   "sha256": "901a587772c2e3aee0e5a795b318209d7090abca6dc03fcafbc3b8765d80f321",
+   "bytes": 547220,
+   "wide": 1.3,
+   "tags": [
+    "shop",
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "window-shutter": {
+   "type": "window",
+   "file": "pieces/window-shutter.png",
+   "px": [
+    655,
+    512
+   ],
+   "wide": 1.1,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "from": "hd2d-poc",
+   "sha256": "395436ac032bbbeb012afbabee09bb34d7dbd1845ba312ab4ebc4ad64242d639",
+   "bytes": 544133
+  },
+  "window-small": {
+   "type": "window",
+   "file": "pieces/window-small.png",
+   "px": [
+    807,
+    512
+   ],
+   "sha256": "2ed725dbb3ffe2feef2f34f5c4dad0aa82c4b7475fbe948d62fc0f15dd029fcd",
+   "bytes": 552502,
+   "wide": 1.1,
+   "tags": [
+    "village"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "woodpile-logs": {
+   "type": "cutout",
+   "file": "pieces/woodpile-logs.png",
+   "px": [
+    971,
+    512
+   ],
+   "sha256": "7dff2aed50acb77d4f7c9f5556d1d669a1e12229485f2068f8633da098b50052",
+   "bytes": 852182,
+   "tall": 0.7,
+   "vary": 0.05,
+   "jitter": 0.08,
+   "tags": [
+    "dressing",
+    "lean"
+   ],
+   "usd": 0.04,
+   "made": "2026-11-12"
+  },
+  "wall-mill": {
+   "type": "wall",
+   "file": "pieces/wall-mill.jpg",
+   "px": [
+    768,
+    1536
+   ],
+   "sha256": "cae0b08b324c0508c8c006a56411931a55017657f7ce0ca9476e4f0e20544cf9",
+   "bytes": 206268,
+   "tags": [
+    "windmill",
+    "stripes",
+    "plinth"
+   ],
+   "usd": 0,
+   "made": "2026-11-15"
+  }
+ },
+ "grounds": {
+  "karnholt": {
+   "file": "grounds/karnholt.jpg",
+   "px": [
+    2400,
+    1792
+   ],
+   "sha256": "54c6e3ee2ddd016fdabcf34281b0f9b91534547121339c336f644e498a370cd2",
+   "bytes": 4361381,
+   "usd": 0.06,
+   "made": "2026-11-19"
+  },
+  "thimblewick": {
+   "file": "grounds/thimblewick-r10.jpg",
+   "px": [
+    8192,
+    6144
+   ],
+   "sha256": "f983d0b8527d24f03f7eb15f2c55fb53a2fb2bff2cff73368b949c8f782ffeac",
+   "bytes": 9849954,
+   "usd": 0.45,
+   "made": "2026-11-14"
+  },
+  "snoozeberry-peak": {
+   "file": "grounds/snoozeberry-peak.jpg",
+   "px": [
+    4800,
+    3600
+   ],
+   "sha256": "7463369fa405adb54ece826f509b2e5f5c2e5fb519ded2d69779dc473e6d0223",
+   "bytes": 1818534,
+   "usd": 0.15,
+   "made": "2026-11-12"
+  },
+  "underburrow": {
+   "file": "grounds/underburrow-r3.jpg",
+   "px": [
+    4800,
+    3600
+   ],
+   "sha256": "9f1824b21100085ba42742b02a55bac6285066299fa2819034df96f811e279c7",
+   "bytes": 2254702,
+   "usd": 0.3,
+   "made": "2026-11-12"
+  },
+  "glimmerwood": {
+   "file": "grounds/glimmerwood.jpg",
+   "px": [
+    4800,
+    3600
+   ],
+   "sha256": "4e4603b3b0937c7bee4b66a5d3778885f2438ff16f14c70f94c589265322ddb3",
+   "bytes": 3191275,
+   "usd": 0.3,
+   "made": "2026-11-12"
+  },
+  "churchyard": {
+   "file": "grounds/churchyard.jpg",
+   "px": [
+    2400,
+    1792
+   ],
+   "sha256": "6ae4e6fb53c1f257c64159b44d6d5acf5c35de490d596d1e4b6ca84002b89112",
+   "bytes": 4179641,
+   "usd": 0.06,
+   "made": "2026-11-19"
+  }
+ }
+}

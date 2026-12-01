@@ -1,0 +1,128 @@
+{
+ "id": "thimble-statue",
+ "about": "The statue of the village founder's thimble: a dimpled silver thimble on a carved stone plinth with a stepped base and a cornice.",
+ "hides": true,
+ "size": [
+  1.0,
+  1.0
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.86,
+    0.1,
+    0.86
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-stone",
+   "paintTall": 0.8,
+   "tint": "#a8a096"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.66,
+    0.72,
+    0.66
+   ],
+   "at": [
+    0,
+    0.1,
+    0
+   ],
+   "paint": "wall-stone",
+   "paintTall": 0.8,
+   "tint": "#bdb5aa"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.78,
+    0.08,
+    0.78
+   ],
+   "at": [
+    0,
+    0.82,
+    0
+   ],
+   "paint": "wall-stone",
+   "paintTall": 0.8,
+   "tint": "#a8a096"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.27,
+    0.05,
+    32
+   ],
+   "at": [
+    0,
+    0.9,
+    0
+   ],
+   "tint": "#8e939b",
+   "bright": 1.1
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.255,
+    0.4,
+    32,
+    0.215
+   ],
+   "at": [
+    0,
+    0.95,
+    0
+   ],
+   "paint": "wall-fieldstone",
+   "paintTall": 0.18,
+   "tint": "#d4d8df",
+   "bright": 1.25
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.215,
+    0.05,
+    32,
+    0.17
+   ],
+   "at": [
+    0,
+    1.35,
+    0
+   ],
+   "paint": "wall-fieldstone",
+   "paintTall": 0.18,
+   "tint": "#d4d8df",
+   "bright": 1.25
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.17,
+    0.03,
+    32,
+    0.08
+   ],
+   "at": [
+    0,
+    1.4,
+    0
+   ],
+   "paint": "wall-fieldstone",
+   "paintTall": 0.18,
+   "tint": "#d4d8df",
+   "bright": 1.25
+  }
+ ]
+}

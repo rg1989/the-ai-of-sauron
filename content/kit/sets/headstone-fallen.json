@@ -1,0 +1,24 @@
+{
+ "id": "headstone-fallen",
+ "about": "A headstone knocked flat beside an open grave, as if something had pushed it over from below.",
+ "size": [
+  0.8,
+  0.9
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/gravestone-debris.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.9,
+   "turn": 12,
+   "grey": 1,
+   "tint": "#7d7c78"
+  }
+ ]
+}

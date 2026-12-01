@@ -1,0 +1,22 @@
+{
+ "id": "pine-dark",
+ "about": "A tall, dark mountain pine.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "blocks": true,
+ "hides": true,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/pine.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.7,
+   "tint": "#4a5648"
+  }
+ ]
+}

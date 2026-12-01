@@ -1,0 +1,158 @@
+{
+ "id": "prize-marrow",
+ "about": "The prize marrow: a fat striped green marrow on a straw-lined crate on a low judging dais of planks, a red rosette pinned to the crate.",
+ "size": [
+  0.9,
+  0.6
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.95,
+    0.16,
+    0.75
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#7a5638"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.6,
+    0.3,
+    0.42
+   ],
+   "at": [
+    0,
+    0.16,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#a77c52"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.56,
+    0.03,
+    0.38
+   ],
+   "at": [
+    0,
+    0.46,
+    0
+   ],
+   "tint": "#d8c070"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.13,
+    0.36,
+    18
+   ],
+   "at": [
+    -0.18,
+    0.59,
+    0
+   ],
+   "turn": 90,
+   "lean": 90,
+   "tint": "#7fbf5a",
+   "paint": "roof-canvas",
+   "paintTall": 0.35
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.13,
+    0.1,
+    18,
+    0.06
+   ],
+   "at": [
+    0.18,
+    0.59,
+    0
+   ],
+   "turn": 90,
+   "lean": 90,
+   "tint": "#7fbf5a",
+   "paint": "roof-canvas",
+   "paintTall": 0.35
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.13,
+    0.08,
+    18,
+    0.05
+   ],
+   "at": [
+    -0.18,
+    0.59,
+    0
+   ],
+   "turn": -90,
+   "lean": 90,
+   "tint": "#7fbf5a",
+   "paint": "roof-canvas",
+   "paintTall": 0.35
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.018,
+    0.06,
+    6
+   ],
+   "at": [
+    0.28,
+    0.59,
+    0
+   ],
+   "turn": 90,
+   "lean": 90,
+   "tint": "#6a5030"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.075,
+    0.012,
+    14
+   ],
+   "at": [
+    0,
+    0.28,
+    0.21
+   ],
+   "lean": 90,
+   "tint": "#c42a2a"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.04,
+    0.014,
+    12
+   ],
+   "at": [
+    0,
+    0.28,
+    0.222
+   ],
+   "lean": 90,
+   "tint": "#f2d060"
+  }
+ ]
+}

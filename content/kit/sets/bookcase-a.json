@@ -1,0 +1,14 @@
+{
+ "id": "bookcase-a",
+ "about": "A tall bookcase full of books: four shelves of books and a stack at the bottom.",
+ "size": [1.46, 0.43],
+ "parts": [
+  {"model": "props/Bookcase_2.gltf", "at": [0, 0, 0]},
+  {"model": "props/BookGroup_Medium_1.gltf", "at": [0, 1.93, 0.06]},
+  {"model": "props/BookGroup_Medium_2.gltf", "at": [0, 1.54, 0.06]},
+  {"model": "props/BookGroup_Medium_3.gltf", "at": [0, 1.16, 0.06]},
+  {"model": "props/BookGroup_Medium_1.gltf", "at": [0.02, 0.78, 0.06], "turn": 180},
+  {"model": "props/Book_Stack_1.gltf", "at": [-0.35, 0.15, 0.04]},
+  {"model": "props/Book_Stack_2.gltf", "at": [0.3, 0.15, 0.04], "turn": 20}
+ ]
+}

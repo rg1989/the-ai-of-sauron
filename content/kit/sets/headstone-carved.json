@@ -1,0 +1,23 @@
+{
+ "id": "headstone-carved",
+ "about": "A broad headstone with carved shoulders at the head of a grave, green with old moss.",
+ "size": [
+  0.9,
+  0.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/gravestone-decorative.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.0,
+   "grey": 1,
+   "tint": "#87897f"
+  }
+ ]
+}

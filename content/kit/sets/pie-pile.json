@@ -1,0 +1,234 @@
+{
+ "id": "pie-pile",
+ "about": "The Pie Acquisitions Department: a hoard of stolen pies, seventeen of them, stacked on the floor and on two crates.",
+ "size": [
+  1.4,
+  0.9
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.42,
+    0.36,
+    0.42
+   ],
+   "at": [
+    -0.36,
+    0,
+    -0.12
+   ],
+   "turn": 8,
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a7048"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.4,
+    0.3,
+    0.4
+   ],
+   "at": [
+    0.3,
+    0,
+    -0.2
+   ],
+   "turn": -12,
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#a77c52"
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.36,
+    0.36,
+    -0.12
+   ],
+   "scale": 0.36,
+   "turn": 0
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.36,
+    0.519,
+    -0.12
+   ],
+   "scale": 0.36,
+   "turn": 37
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.36,
+    0.678,
+    -0.12
+   ],
+   "scale": 0.36,
+   "turn": 74
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.3,
+    0.3,
+    -0.2
+   ],
+   "scale": 0.36,
+   "turn": 20
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.3,
+    0.459,
+    -0.2
+   ],
+   "scale": 0.36,
+   "turn": 57
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.3,
+    0.618,
+    -0.2
+   ],
+   "scale": 0.36,
+   "turn": 94
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ],
+   "scale": 0.36,
+   "turn": 10
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.0,
+    0.159,
+    0.2
+   ],
+   "scale": 0.36,
+   "turn": 47
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.0,
+    0.318,
+    0.2
+   ],
+   "scale": 0.36,
+   "turn": 84
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.42,
+    0.0,
+    0.28
+   ],
+   "scale": 0.36,
+   "turn": 50
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.42,
+    0.159,
+    0.28
+   ],
+   "scale": 0.36,
+   "turn": 87
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.42,
+    0.0,
+    0.22
+   ],
+   "scale": 0.36,
+   "turn": 80
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.42,
+    0.159,
+    0.22
+   ],
+   "scale": 0.36,
+   "turn": 117
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.42,
+    0.318,
+    0.22
+   ],
+   "scale": 0.36,
+   "turn": 154
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.18,
+    0.0,
+    0.5
+   ],
+   "scale": 0.36,
+   "turn": 15
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.18,
+    0.159,
+    0.5
+   ],
+   "scale": 0.36,
+   "turn": 52
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.24,
+    0.0,
+    0.52
+   ],
+   "scale": 0.36,
+   "turn": 70
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.66,
+    0.0,
+    -0.12
+   ],
+   "scale": 0.36,
+   "turn": 33
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.66,
+    0.159,
+    -0.12
+   ],
+   "scale": 0.36,
+   "turn": 70
+  }
+ ]
+}

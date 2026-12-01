@@ -1,0 +1,19 @@
+{
+ "id": "scarecrow",
+ "about": "A friendly scarecrow on a post.",
+ "hides": false,
+ "size": [
+  0.8,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "props/Dummy.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  }
+ ]
+}

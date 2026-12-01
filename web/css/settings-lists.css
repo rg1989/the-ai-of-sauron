@@ -1,0 +1,124 @@
+/* The settings panel's DM and Voices lists (the providers and the engines, ui/settings/service.js) and its Keys tab
+   (ui/settings/keys.js). The panel itself, its tabs and rows: settings.css. */
+
+/* ---- the providers and engines (DM, Voices) */
+#settings .choices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+#settings .choice {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  text-align: left;
+  color: var(--text);
+}
+
+#settings .choice .choice-name {
+  font: 600 14px var(--display);
+  letter-spacing: 0.04em;
+}
+
+#settings .choice .choice-model {
+  color: var(--muted);
+  font: 14px var(--serif);
+}
+
+#settings .choice .choice-key {
+  color: var(--good);
+  font: 13px var(--mono, ui-monospace, monospace);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+#settings .choice .choice-tag {
+  margin-left: auto;
+  font: italic 14px var(--serif);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+#settings .choice.open {
+  border-color: var(--line-strong);
+  background: rgba(70, 52, 30, 0.6);
+}
+
+#settings .choice.in-use .choice-tag {
+  color: var(--gold-bright);
+}
+
+#settings .choice.off .choice-name {
+  color: var(--muted);
+}
+
+#settings .editor {
+  margin-top: 10px;
+  padding: 4px 14px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgba(30, 24, 18, 0.55);
+}
+
+/* ---- the keys */
+#settings .keys {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 6px 0;
+}
+
+#settings .keyrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#settings .keyrow .key {
+  min-width: 128px;
+  padding: 4px 12px;
+  font: 600 13px var(--display);
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+
+#settings .keyrow .key.listening {
+  border-color: var(--gold-bright);
+  color: var(--gold-pale);
+  animation: settings-listen 1s ease-in-out infinite alternate;
+}
+
+@keyframes settings-listen {
+  from {
+    box-shadow: 0 0 0 rgba(242, 194, 90, 0);
+  }
+  to {
+    box-shadow: 0 0 12px rgba(242, 194, 90, 0.45);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #settings .keyrow .key.listening {
+    animation: none;
+  }
+}
+
+#settings .keys-reset {
+  margin-top: 8px;
+  color: var(--text);
+}
+
+#settings .mouse {
+  margin: 4px 0 0;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+#settings .mouse li {
+  margin: 3px 0;
+}

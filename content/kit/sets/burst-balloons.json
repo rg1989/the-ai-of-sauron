@@ -1,0 +1,80 @@
+{
+ "id": "burst-balloons",
+ "about": "A heap of burst balloons in every colour, on a dented grey pot lid.",
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Pot_1_Lid.gltf",
+   "at": [
+    0.05,
+    0,
+    0.02
+   ],
+   "scale": 0.5,
+   "tint": "#9aa0a8"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    -0.12,
+    0.02,
+    0.1
+   ],
+   "lean": 0,
+   "turn": 0,
+   "scale": 0.75,
+   "tint": "#e0443e"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    0.14,
+    0.05,
+    -0.05
+   ],
+   "lean": 18,
+   "turn": 40,
+   "scale": 0.75,
+   "tint": "#f2c230"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "lean": -12,
+   "turn": 100,
+   "scale": 0.75,
+   "tint": "#3d8fe0"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    -0.15,
+    0.13,
+    -0.12
+   ],
+   "lean": 20,
+   "turn": 200,
+   "scale": 0.75,
+   "tint": "#7fc96b"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    0.12,
+    0.16,
+    0.13
+   ],
+   "lean": -16,
+   "turn": 280,
+   "scale": 0.75,
+   "tint": "#c06ad8"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "bakery",
+ "about": "A half-timbered shop under a deep golden thatch: a shop door with a bell, a bay window of goods and a hanging loaf sign by the door.",
+ "walls": {"piece": "wall-timber", "tall": 2.2},
+ "roof": {"kind": "gable", "piece": "roof-thatch", "gable": "gable-timber", "pitch": 42, "overhang": 0.42, "tile": 2.4, "tint": "#ffffff", "max": 4.2},
+ "door": "door-shop",
+ "window": "window-shop",
+ "dress": true,
+ "posts": "#4a2f1c",
+ "chimney": true,
+ "sign": "sign-loaf"
+}

@@ -1,0 +1,10 @@
+{
+ "alert": {"label": "Alert", "kind": "origin", "code": true, "text": "You add your proficiency bonus to initiative rolls."},
+ "magic-initiate": {"label": "Magic Initiate", "kind": "origin", "repeatable": true, "lists": ["cleric", "druid", "wizard"], "text": "Two cantrips and one level 1 spell of the Cleric, Druid or Wizard list (your background picks it), with Intelligence, Wisdom or Charisma. The level 1 spell is always prepared; you cast it once a Long Rest with no slot, or with your slots."},
+ "savage-attacker": {"label": "Savage Attacker", "kind": "origin", "code": true, "text": "Once per turn when you hit with a weapon, you roll its damage dice twice and use the higher roll."},
+ "skilled": {"label": "Skilled", "kind": "origin", "repeatable": true, "text": "You are trained in three more skills of your choice."},
+ "archery": {"label": "Archery", "kind": "style", "code": true, "text": "+2 to attack rolls with ranged weapons."},
+ "defense": {"label": "Defense", "kind": "style", "code": true, "text": "+1 to AC while you wear light, medium or heavy armour."},
+ "great-weapon-fighting": {"label": "Great Weapon Fighting", "kind": "style", "code": true, "text": "With a melee weapon held in two hands, a 1 or a 2 on a damage die counts as 3."},
+ "two-weapon-fighting": {"label": "Two-Weapon Fighting", "kind": "style", "code": true, "text": "Your extra attack with a second Light weapon adds your ability modifier to its damage."}
+}

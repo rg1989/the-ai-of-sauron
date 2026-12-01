@@ -1,0 +1,139 @@
+{
+ "id": "notice-board",
+ "about": "The Missing Pages board: a weathered wooden notice board on two posts under a little shingle roof, covered in pinned notices, with a lantern hung at its side.",
+ "hides": false,
+ "size": [
+  1.3,
+  0.4
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.62,
+    0.1
+   ],
+   "at": [
+    -0.56,
+    0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a6e48"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.62,
+    0.1
+   ],
+   "at": [
+    0.56,
+    0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a6e48"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.08,
+    0.78,
+    0.06
+   ],
+   "at": [
+    0,
+    0.56,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#b58660"
+  },
+  {
+   "shape": "plane",
+   "size": [
+    1.0,
+    0.72
+   ],
+   "at": [
+    0,
+    0.59,
+    0.032
+   ],
+   "picture": "notice-board",
+   "crop": [
+    0.22,
+    0.24,
+    0.83,
+    0.665
+   ]
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.18,
+    0.06,
+    0.09
+   ],
+   "at": [
+    0,
+    1.34,
+    0.0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8a6040"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.42,
+    0.04,
+    0.36
+   ],
+   "at": [
+    0,
+    1.45,
+    0.13
+   ],
+   "lean": 34,
+   "paint": "roof-shingle",
+   "paintTall": 0.9,
+   "tint": "#a8745a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.42,
+    0.04,
+    0.36
+   ],
+   "at": [
+    0,
+    1.45,
+    -0.13
+   ],
+   "lean": -34,
+   "paint": "roof-shingle",
+   "paintTall": 0.9,
+   "tint": "#a8745a"
+  },
+  {
+   "model": "kenney-graveyard-kit/lantern-candle.glb",
+   "at": [
+    0.7,
+    1.02,
+    0.08
+   ],
+   "scale": 0.9,
+   "tint": "#4a423b",
+   "grey": 1.0
+  }
+ ]
+}

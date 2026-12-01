@@ -1,0 +1,7 @@
+{
+ "tone": "Bright storybook comedy: kind, silly and full of wonder, with real stakes and a warm heart.",
+ "tracks": {
+  "thimblewick": {"kind": "music", "place": "village", "mood": "peaceful", "from": "village/peaceful"},
+  "underburrow": {"kind": "music", "place": "cave", "mood": "mysterious", "from": "cave/mysterious"}
+ }
+}

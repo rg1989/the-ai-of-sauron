@@ -1,0 +1,206 @@
+/* The HUD in play, over the board: party cards top left, the zone and (in a fight) the initiative strip top
+   centre, the story log button and the sound button top right, the story log drawer on the right. The HUD lets
+   clicks through to the board except on its own panels. */
+
+#hud {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#corner,
+#log,
+#composer,
+#turnbar,
+#heroCard {
+  pointer-events: auto;
+}
+
+/* ---- party cards, top left */
+#party {
+  position: absolute;
+  top: var(--gutter);
+  left: var(--gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.pcard {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: center;
+  column-gap: 10px;
+  width: 214px;
+  padding: 6px 12px 7px 6px;
+  border-radius: 30px 14px 14px 30px;
+  background: rgba(14, 11, 9, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.pcard .face {
+  grid-row: 1 / span 3;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #2a231d center 20% / cover no-repeat;
+  border: 2px solid rgba(217, 164, 65, 0.55);
+}
+
+.pcard b {
+  font: 600 15px var(--serif);
+  color: #f3e7d0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pcard .who {
+  font: 12px var(--sans);
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pcard .hp {
+  position: relative;
+  height: 5px;
+  margin-top: 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.pcard .hp i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 3px;
+  background: #6fbf5a;
+  transition: width 0.4s ease;
+}
+
+.pcard .hp i.mid {
+  background: #e3a33c;
+}
+
+.pcard .hp i.low {
+  background: #e0533f;
+}
+
+.pcard .holds {
+  grid-column: 2;
+  margin-top: 3px;
+  font: 12px var(--serif);
+  color: #cdbb9c;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pcard.mine {
+  border-color: var(--line-strong);
+}
+
+.pcard.mine .face {
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 12px rgba(242, 194, 90, 0.45);
+}
+
+.pcard.mine .who {
+  color: var(--gold-pale);
+}
+
+.pcard.away {
+  opacity: 0.6;
+}
+
+.pcard.down {
+  filter: grayscale(0.85);
+  opacity: 0.65;
+}
+
+/* ---- top centre: the zone, the initiative strip, the DM thinking mark */
+#top {
+  position: absolute;
+  top: var(--gutter);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: calc(100vw - 560px);
+  min-width: 300px;
+}
+
+#zone {
+  font: 600 17px var(--display);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #f1e3c4;
+  text-shadow:
+    0 2px 10px #000,
+    0 0 3px #000;
+  white-space: nowrap;
+}
+
+/* A dark panel behind the strip: on bright cobbles "ROUND 2" and the names were hard to read (play-2 finding 20). */
+#thinking {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font: italic 14px var(--serif);
+  color: #f0dfbc;
+  background: rgba(16, 13, 11, 0.78);
+  border: 1px solid var(--line);
+}
+
+#thinking .quill {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  box-shadow: 0 0 10px var(--gold-bright);
+  animation: think-pulse 1.4s ease-in-out infinite;
+}
+
+#thinking .dots::after {
+  content: "…";
+}
+
+@keyframes think-pulse {
+  50% {
+    opacity: 0.25;
+    transform: scale(0.7);
+  }
+}
+
+@media (max-width: 960px) {
+  #top {
+    max-width: calc(100vw - 380px);
+    min-width: 0;
+  }
+  .pcard {
+    width: 176px;
+  }
+}
+
+@media (max-width: 720px) {
+  #top {
+    max-width: calc(100vw - 120px);
+  }
+  #zone {
+    font-size: 14px;
+    letter-spacing: 0.14em;
+  }
+}

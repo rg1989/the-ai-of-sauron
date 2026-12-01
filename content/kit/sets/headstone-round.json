@@ -1,0 +1,23 @@
+{
+ "id": "headstone-round",
+ "about": "A weathered headstone with a round top at the head of a grave, its name half worn away by the snow.",
+ "size": [
+  0.9,
+  0.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/gravestone-round.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.0,
+   "grey": 1,
+   "tint": "#8f8d88"
+  }
+ ]
+}

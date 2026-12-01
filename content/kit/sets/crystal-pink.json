@@ -1,0 +1,11 @@
+{
+ "id": "crystal-pink",
+ "about": "A cluster of pink crystals that glows in the dark.",
+ "size": [0.8, 0.8],
+ "parts": [
+  {"model": "cropots-crystals/crystal_2.glb", "at": [0.003, -0.0, 0.032], "scale": 0.16, "tint": "#ff8fdc", "emit": 0.5, "bright": 0.55}
+ ],
+ "glows": [
+  {"at": [0, 0.7, 0], "colour": "#d9a6f2", "size": 1.7}
+ ]
+}

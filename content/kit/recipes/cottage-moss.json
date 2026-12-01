@@ -1,0 +1,11 @@
+{
+ "id": "cottage-moss",
+ "about": "A half-timbered cottage under old shingles gone green with moss.",
+ "walls": {"piece": "wall-timber", "tall": 2.1},
+ "roof": {"kind": "gable", "piece": "roof-shingle", "gable": "gable-timber", "pitch": 38, "overhang": 0.34, "tile": 1.8, "tint": "#a9cfa0", "max": 4},
+ "door": "door-green",
+ "window": "window-shutter",
+ "dress": true,
+ "posts": "#4a2f1c",
+ "chimney": true
+}

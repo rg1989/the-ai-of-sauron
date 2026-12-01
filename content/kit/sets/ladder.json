@@ -1,0 +1,154 @@
+{
+ "id": "ladder",
+ "about": "A long wooden ladder leaning up into the dark: the way up the old well.",
+ "hides": false,
+ "size": [
+  0.8,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.28,
+    0,
+    0
+   ],
+   "squash": [
+    0.7,
+    3.4,
+    0.7
+   ],
+   "lean": -10,
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.28,
+    0,
+    0
+   ],
+   "squash": [
+    0.7,
+    3.4,
+    0.7
+   ],
+   "lean": -10,
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    0.4,
+    -0.07
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    0.82,
+    -0.14
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    1.24,
+    -0.22
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    1.66,
+    -0.29
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    2.08,
+    -0.37
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    2.5,
+    -0.44
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    2.92,
+    -0.51
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.55,
+    0.6,
+    0.55
+   ],
+   "tint": "#9a6a3e"
+  }
+ ],
+ "blocks": false
+}

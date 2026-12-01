@@ -1,0 +1,15 @@
+{
+ "id": "cave",
+ "about": "Rock round the rooms of a cave: solid masses of painted rock faces, taller than a hero, under a top of dark rough rock (the walls' own painting laid flat, rock-sunk-look.js) that never reads as floor. At the map's edge the rock runs on into the dark. For a map's \"rock\".",
+ "walls": {
+  "piece": "wall-rock",
+  "tall": 2.2,
+  "paintTall": 1.1
+ },
+ "top": {
+  "piece": "wall-rock",
+  "tint": "#6a564a"
+ },
+ "rim": 4,
+ "roof": null
+}

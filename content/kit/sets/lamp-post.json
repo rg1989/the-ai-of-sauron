@@ -1,0 +1,33 @@
+{
+ "id": "lamp-post",
+ "about": "An iron street lamp with a glass lantern that glows at dusk and at night.",
+ "hides": false,
+ "size": [
+  0.4,
+  0.4
+ ],
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/lightpost-single.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.75,
+   "tint": "#5a5550",
+   "grey": 0.9
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    1.85,
+    0.45
+   ],
+   "colour": "#ffc46b",
+   "size": 1.6
+  }
+ ]
+}

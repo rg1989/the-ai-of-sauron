@@ -1,0 +1,123 @@
+{
+ "id": "knitting-heap",
+ "about": "A lumpy heap of knitting and balls of wool, with needles stuck in it.",
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Chest_Wood.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 0.42,
+   "bright": 0.8
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_2.gltf",
+   "at": [
+    -0.12,
+    0.22,
+    0.05
+   ],
+   "squash": [
+    0.5,
+    2.2,
+    0.55
+   ],
+   "tint": "#c0563f"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_2.gltf",
+   "at": [
+    0.14,
+    0.22,
+    -0.04
+   ],
+   "squash": [
+    0.5,
+    2.2,
+    0.55
+   ],
+   "tint": "#6b8fd0"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_2.gltf",
+   "at": [
+    0.0,
+    0.28,
+    0.12
+   ],
+   "squash": [
+    0.5,
+    2.2,
+    0.55
+   ],
+   "tint": "#e3c45a"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_2.gltf",
+   "at": [
+    -0.05,
+    0.34,
+    -0.1
+   ],
+   "squash": [
+    0.5,
+    2.2,
+    0.55
+   ],
+   "tint": "#8bbf6a"
+  },
+  {
+   "model": "quaternius-stylized-nature-megakit/Pebble_Round_1.gltf",
+   "at": [
+    0,
+    0.27,
+    0
+   ],
+   "scale": 1.05,
+   "squash": [
+    1,
+    1.6,
+    1
+   ],
+   "tint": "#c98fb8"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.05,
+    0.4,
+    0.0
+   ],
+   "lean": 60,
+   "turn": 30,
+   "squash": [
+    0.1,
+    0.36,
+    0.1
+   ],
+   "tint": "#c8c8d0"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.08,
+    0.4,
+    0.02
+   ],
+   "lean": 60,
+   "turn": 50,
+   "squash": [
+    0.1,
+    0.36,
+    0.1
+   ],
+   "tint": "#c8c8d0"
+  }
+ ]
+}

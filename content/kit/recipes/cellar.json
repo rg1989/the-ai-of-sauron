@@ -1,0 +1,11 @@
+{
+ "id": "cellar",
+ "about": "A room with stone walls and no roof, for a room in a cave: the walls are capped and the room shows from above.",
+ "walls": {"piece": "wall-stone", "tall": 2.0},
+ "roof": null,
+ "cap": "#b3a894",
+ "door": "door-round",
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

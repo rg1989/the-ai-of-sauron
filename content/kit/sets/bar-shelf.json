@@ -1,0 +1,31 @@
+{
+ "id": "bar-shelf",
+ "about": "The inn's cupboard behind the bar, and over it a shelf of dark bottles.",
+ "size": [
+  1.4,
+  0.4
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "props/Cabinet.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0,
+   "tint": "#7a6a5a"
+  },
+  {
+   "model": "props/Shelf_Small_Bottles.gltf",
+   "at": [
+    0,
+    1.35,
+    -0.05
+   ],
+   "scale": 1.1
+  }
+ ]
+}

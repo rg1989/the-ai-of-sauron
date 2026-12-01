@@ -1,0 +1,300 @@
+{
+ "id": "toll-gate",
+ "about": "A stout wooden barrier gate across the bridge: two capped posts, a leaf of upright boards with a brace, and a TOLL board hung from a crossbar over it, readable from afar.",
+ "hides": false,
+ "size": [
+  0.4,
+  1.7
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.2,
+    1.4,
+    0.2
+   ],
+   "at": [
+    0,
+    0,
+    -0.8
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#7a5536"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.2,
+    1.4,
+    0.2
+   ],
+   "at": [
+    0,
+    0,
+    0.8
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#7a5536"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.15,
+    0.14,
+    4
+   ],
+   "at": [
+    0,
+    1.4,
+    -0.8
+   ],
+   "turn": 45,
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#5a3c26"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.15,
+    0.14,
+    4
+   ],
+   "at": [
+    0,
+    1.4,
+    0.8
+   ],
+   "turn": 45,
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#5a3c26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.11,
+    1.42
+   ],
+   "at": [
+    0,
+    0.86,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#a87a50"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.08,
+    0.11,
+    1.42
+   ],
+   "at": [
+    0,
+    0.24,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#a87a50"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.1,
+    1.5
+   ],
+   "at": [
+    0.05,
+    0.3,
+    0.02
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#94683f",
+   "lean": -24
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    -0.6
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8c6240"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    -0.4
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a6e48"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    -0.2
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8c6240"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    0.0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a6e48"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    0.2
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8c6240"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    0.4
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#9a6e48"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.05,
+    0.78,
+    0.15
+   ],
+   "at": [
+    -0.01,
+    0.18,
+    0.6
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8c6240"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    0.1,
+    1.8
+   ],
+   "at": [
+    0,
+    1.22,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#6a4a30"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.04,
+    0.4,
+    1.0
+   ],
+   "at": [
+    0,
+    1.0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#3a281a"
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.92,
+    0.34
+   ],
+   "at": [
+    0.03,
+    1.03,
+    0
+   ],
+   "turn": 90,
+   "picture": "sign-toll",
+   "bright": 1.5
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.92,
+    0.34
+   ],
+   "at": [
+    -0.03,
+    1.03,
+    0
+   ],
+   "turn": -90,
+   "picture": "sign-toll",
+   "bright": 1.5
+  }
+ ]
+}

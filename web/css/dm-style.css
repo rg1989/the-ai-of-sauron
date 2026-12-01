@@ -1,0 +1,58 @@
+/* The DM's style sliders (ui/dm-style.js): one row a slider, its name, the range of its steps and the chosen step's
+   name, in a grid so the ranges line up. In the lobby the "DM style" fold under the difficulty (closed until the
+   host opens it, so the footer above Begin stays short); in Settings > Game, open, under the difficulty. */
+
+.dm-style {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dm-style summary {
+  cursor: pointer;
+  font: 600 14px var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.dm-style .sliders {
+  display: grid;
+  grid-template-columns: max-content minmax(140px, 240px) 7.5em;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
+}
+
+.dm-style .slider {
+  display: contents;
+}
+
+.dm-style .name {
+  font: 600 13px var(--display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+  text-align: right;
+}
+
+.dm-style input[type="range"] {
+  width: 100%;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
+
+.dm-style input[type="range"]:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.dm-style .step {
+  font: italic 14px var(--serif);
+  color: var(--gold-pale);
+}
+
+.dm-style.in-settings {
+  align-items: flex-start;
+  margin-top: 14px;
+}

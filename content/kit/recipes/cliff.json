@@ -1,0 +1,6 @@
+{
+ "id": "cliff",
+ "about": "A cliff that rises from the ground: tall painted faces under a flat top that wears the ground painting. For a map's \"rock\".",
+ "walls": {"piece": "wall-cliff", "tall": 1.6},
+ "roof": null
+}

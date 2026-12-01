@@ -1,0 +1,41 @@
+/* The paused mark over the board (docs/SPEC.md 5b, Pause; ui/paused.js): a plain glass box high on the board,
+   under the zone name and the round strip, so the figures in the middle stay in sight: "Paused: Roman opened the menu", and on the host's screen "Resume for everyone" under it. It catches no
+   click but its button's, so the camera still moves under it. Under the game menu and the settings. */
+
+#paused {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 120px;
+  pointer-events: none;
+  z-index: 8;
+}
+
+#paused[hidden] {
+  display: none;
+}
+
+#paused .paused-box {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 28px;
+  max-width: min(520px, 86vw);
+  text-align: center;
+}
+
+#paused .paused-text {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: var(--gold-pale);
+}
+
+#paused button {
+  padding: 8px 18px;
+}

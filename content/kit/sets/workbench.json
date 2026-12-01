@@ -1,0 +1,48 @@
+{
+ "id": "workbench",
+ "about": "A work table with scrolls, books and a candle on it.",
+ "size": [
+  1.2,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "props/Workbench.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 0.55
+  },
+  {
+   "model": "props/Scroll_1.gltf",
+   "at": [
+    -0.3,
+    0.5,
+    0.05
+   ],
+   "turn": 25,
+   "scale": 1.4
+  },
+  {
+   "model": "props/Book_Stack_1.gltf",
+   "at": [
+    0.25,
+    0.5,
+    -0.05
+   ],
+   "turn": -15,
+   "scale": 0.9
+  },
+  {
+   "model": "props/Candle_1.gltf",
+   "at": [
+    0.02,
+    0.5,
+    0.12
+   ],
+   "scale": 1.3
+  }
+ ]
+}

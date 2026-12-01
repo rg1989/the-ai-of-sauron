@@ -1,0 +1,13 @@
+{
+ "damage_types": ["acid", "bludgeoning", "cold", "fire", "force", "lightning", "necrotic", "piercing", "poison", "psychic", "radiant", "slashing", "thunder"],
+ "masteries": {
+  "cleave": {"label": "Cleave", "code": true, "text": "After a melee hit, once per turn, you attack a second creature within 5 ft of the first and within your reach. That damage has no ability modifier."},
+  "graze": {"label": "Graze", "code": true, "text": "When you miss, the target still takes damage equal to your ability modifier."},
+  "nick": {"label": "Nick", "code": true, "text": "Once per turn, your extra attack with a second Light weapon is part of the Attack action, not a bonus action."},
+  "push": {"label": "Push", "code": true, "text": "When you hit a Large or smaller creature, you can push it up to 10 ft straight away from you."},
+  "sap": {"label": "Sap", "code": true, "text": "When you hit, the target has disadvantage on its next attack roll before the start of your next turn."},
+  "slow": {"label": "Slow", "code": true, "text": "When you hit and deal damage, the target's speed drops by 10 ft until the start of your next turn."},
+  "topple": {"label": "Topple", "code": true, "text": "When you hit, the target makes a Constitution save (DC 8 + your ability modifier + proficiency bonus) or falls prone."},
+  "vex": {"label": "Vex", "code": true, "text": "When you hit and deal damage, you have advantage on your next attack roll against that creature before the end of your next turn."}
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "grave-cross-wood",
+ "about": "A plain wooden cross at the head of a poor grave, grey with weather.",
+ "size": [
+  0.9,
+  0.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/cross-wood.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.7,
+   "grey": 1,
+   "tint": "#9a8f80"
+  }
+ ]
+}

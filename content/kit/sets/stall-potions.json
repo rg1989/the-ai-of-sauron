@@ -1,0 +1,98 @@
+{
+ "id": "stall-potions",
+ "about": "A potion seller's cart: bottles and flasks in a row on the counter, a vase, and a cauldron beside it.",
+ "hides": false,
+ "cut": true,
+ "size": [
+  4.2,
+  1.5
+ ],
+ "parts": [
+  {
+   "model": "props/Stall_Cart_Empty.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "without": [
+    "MI_Trim_Metal"
+   ]
+  },
+  {
+   "model": "props/Potion_2.gltf",
+   "at": [
+    -0.62,
+    0.84,
+    0.12
+   ]
+  },
+  {
+   "model": "props/Potion_4.gltf",
+   "at": [
+    -0.42,
+    0.84,
+    0.2
+   ]
+  },
+  {
+   "model": "props/Potion_1.gltf",
+   "at": [
+    -0.24,
+    0.84,
+    0.12
+   ]
+  },
+  {
+   "model": "props/SmallBottles_1.gltf",
+   "at": [
+    0.05,
+    0.84,
+    0.2
+   ]
+  },
+  {
+   "model": "props/Potion_2.gltf",
+   "at": [
+    0.3,
+    0.84,
+    0.1
+   ],
+   "turn": 90
+  },
+  {
+   "model": "props/Potion_4.gltf",
+   "at": [
+    0.5,
+    0.84,
+    0.22
+   ],
+   "turn": 40
+  },
+  {
+   "model": "props/Vase_4.gltf",
+   "at": [
+    0.55,
+    1.12,
+    -0.2
+   ]
+  },
+  {
+   "model": "props/SmallBottles_1.gltf",
+   "at": [
+    -0.3,
+    1.12,
+    -0.2
+   ]
+  },
+  {
+   "model": "props/Cauldron.gltf",
+   "at": [
+    1.55,
+    0,
+    0.1
+   ],
+   "tint": "#3c3a3a"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "hat-cage",
+ "about": "A birdcage on a stool, labelled HAT.",
+ "size": [
+  0.6,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "props/Stool.gltf",
+   "at": [
+    0,
+    0,
+    -0.18
+   ],
+   "scale": 0.8
+  },
+  {
+   "model": "props/Cage_Small.gltf",
+   "at": [
+    0,
+    0.47,
+    -0.18
+   ],
+   "scale": 0.42
+  }
+ ]
+}

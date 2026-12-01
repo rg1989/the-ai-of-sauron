@@ -1,0 +1,23 @@
+{
+ "id": "varga-tomb",
+ "about": "A stone tomb of the Varga dead, its lid carved with a name nobody in Karnholt has read aloud in a hundred years.",
+ "size": [
+  0.95,
+  1.8
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/crypt.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.6,
+   "grey": 1,
+   "tint": "#7c8086"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "veg-bed-corn",
+ "about": "A garden bed of young corn in a row of dug earth.",
+ "hides": false,
+ "blocks": false,
+ "size": [
+  3,
+  0.62
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    -1.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    0.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    1.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageB.glb",
+   "at": [
+    -1.2,
+    0.04,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageC.glb",
+   "at": [
+    -0.8,
+    0.04,
+    0
+   ],
+   "turn": 67
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageB.glb",
+   "at": [
+    -0.4,
+    0.04,
+    0
+   ],
+   "turn": 134
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageB.glb",
+   "at": [
+    0.0,
+    0.04,
+    0
+   ],
+   "turn": 201
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageC.glb",
+   "at": [
+    0.4,
+    0.04,
+    0
+   ],
+   "turn": 268
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageB.glb",
+   "at": [
+    0.8,
+    0.04,
+    0
+   ],
+   "turn": 335
+  },
+  {
+   "model": "kenney-nature-kit/crops_cornStageB.glb",
+   "at": [
+    1.2,
+    0.04,
+    0
+   ],
+   "turn": 42
+  }
+ ]
+}

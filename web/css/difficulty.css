@@ -1,0 +1,99 @@
+/* The table's difficulty (ui/difficulty.js): a labelled row of level buttons for the host (the chosen one gold, like
+   Take and Begin), one line for everybody else, and the chosen level's about line under it. In the lobby it stands
+   under the hero cards, in the sticky footer above Begin, so it shows at every window size (at 1024x768 it was
+   under the footer until the host scrolled); in play at the foot of the story drawer, above New game. */
+
+.difficulty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.difficulty .row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.difficulty .label,
+.difficulty .line {
+  font: 600 14px var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+.difficulty .levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.difficulty .levels button {
+  min-width: 84px;
+  padding: 5px 12px;
+  font: 600 13px var(--display);
+  letter-spacing: 0.06em;
+}
+
+.difficulty .levels button.plain {
+  color: var(--text);
+}
+
+.difficulty .levels button.chosen {
+  cursor: default;
+}
+
+.difficulty .about {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.difficulty .about:empty {
+  display: none;
+}
+
+/* In the story drawer: the label over the buttons, all to the left; New game stays at the right under it. */
+#log footer .difficulty.in-log {
+  align-items: flex-start;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+#log footer .difficulty.in-log .row {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+#log footer .difficulty.in-log .levels button {
+  min-width: 0;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+#log footer .difficulty.in-log .about {
+  text-align: left;
+  font-size: 13px;
+}
+
+/* A short window (1280x720, 1024x768): the row in the sticky footer stays one line high with its about line, so
+   the footer takes little of the cards' room. */
+@media (max-height: 820px) {
+  #lobby .difficulty {
+    gap: 2px;
+  }
+
+  #lobby .difficulty .levels button {
+    padding: 3px 10px;
+  }
+
+  #lobby .difficulty .about {
+    font-size: 13px;
+  }
+}

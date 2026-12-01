@@ -1,0 +1,19 @@
+{
+ "id": "bed-single",
+ "about": "One wide bed with a quilt, its head to the west.",
+ "size": [
+  2.41,
+  1.88
+ ],
+ "parts": [
+  {
+   "model": "props/Bed_Twin2.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "turn": 90
+  }
+ ]
+}

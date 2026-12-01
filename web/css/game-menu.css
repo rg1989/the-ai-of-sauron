@@ -1,0 +1,135 @@
+/* The game menu (docs/SPEC.md 5b): a framed box of entries in the middle, over a dimmed page. Its art is painted
+   (tools/cut_menu_art.py, web/img/menu/): a bronze frame with a band of runes, drawn as the box's border image,
+   and an emblem at the right of each entry. The frame's picture is 1120 px wide with corner pieces of 300 px, so
+   every measure of the box is a share of its width (--gm-w) and the frame keeps its shape on a narrow screen. */
+#gamemenu {
+  position: fixed;
+  inset: 0;
+  z-index: 18;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 4, 3, 0.62);
+}
+
+.gm-box {
+  --gm-w: min(400px, calc(100vw - 2 * var(--gutter))); /* lean (owner, 2026-11-22: "make it smaller") */
+  --gm-board: calc(100% - var(--gm-w) * 0.1);
+  box-sizing: border-box;
+  width: var(--gm-w);
+  padding: calc(var(--gm-w) * 0.13) calc(var(--gm-w) * 0.12) calc(var(--gm-w) * 0.13);
+  border: 1px solid transparent;
+  /* the dark board inside the frame: the box's own background, painted under the frame and ending under its band */
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(217, 164, 65, 0.1), transparent 60%) center / var(--gm-board)
+      var(--gm-board) no-repeat,
+    linear-gradient(180deg, #1d1711, #120e0a) center / var(--gm-board) var(--gm-board) no-repeat;
+  border-image: url("/img/menu/frame.webp") 300 / calc(var(--gm-w) * 0.2) / 0 round;
+  filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.7));
+}
+
+.gm-box h2 {
+  margin: 0 0 12px;
+  text-align: center;
+  font: 600 24px var(--display);
+  letter-spacing: 0.12em;
+  color: var(--gold-bright);
+}
+
+.gm-box .mainmenu {
+  width: 100%;
+}
+
+/* An entry: its words at the left, its emblem at the right, a warm glow behind the emblem. */
+.gm-box .mm {
+  position: relative;
+  padding: 7px 56px 7px 14px;
+  background: radial-gradient(70px 60px at calc(100% - 40px) 50%, rgba(217, 164, 65, 0.16), transparent 70%),
+    linear-gradient(90deg, rgba(34, 27, 19, 0.92), rgba(24, 19, 14, 0.92));
+  backdrop-filter: none;
+}
+
+.gm-box .mm::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  background: center / contain no-repeat;
+  opacity: 0.82;
+  transform: translateY(-50%);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.6));
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+.gm-box .mm:hover::after,
+.gm-box .mm.on::after {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.gm-box .mm[data-entry="resume"]::after {
+  background-image: url("/img/menu/resume.png");
+}
+
+.gm-box .mm[data-entry="rest-short"]::after {
+  background-image: url("/img/menu/rest-short.png");
+}
+
+.gm-box .mm[data-entry="rest-long"]::after {
+  background-image: url("/img/menu/rest-long.png");
+}
+
+.gm-box .mm[data-entry="settings"]::after {
+  background-image: url("/img/menu/settings.png");
+}
+
+.gm-box .mm[data-entry="keys"]::after {
+  background-image: url("/img/menu/keys.png");
+}
+
+.gm-box .mm[data-entry="sound"]::after {
+  background-image: url("/img/menu/sound.png");
+}
+
+.gm-box .mm[data-entry="main"]::after {
+  background-image: url("/img/menu/main.png");
+}
+
+/* Save and Load: the wreath round a game-icons.net glyph (tools/menu_emblem.py), no paid painting. */
+.gm-box .mm[data-entry="save"]::after {
+  background-image: url("/img/menu/save.png");
+}
+
+.gm-box .mm[data-entry="load"]::after {
+  background-image: url("/img/menu/load.png");
+}
+
+/* No sub lines: everybody knows what Resume and Save mean (owner, 2026-11-22). */
+.gm-box .mm small {
+  display: none;
+}
+
+.gm-box .mm b {
+  font-size: 16px;
+}
+
+/* A low screen: the entries stand closer, so the framed box always fits. */
+@media (max-height: 860px) {
+  .gm-box .mainmenu {
+    gap: 5px;
+  }
+
+  .gm-box .mm {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .gm-box .mm::after {
+    width: 30px;
+    height: 30px;
+  }
+}

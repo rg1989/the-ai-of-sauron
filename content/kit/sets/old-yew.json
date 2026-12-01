@@ -1,0 +1,102 @@
+{
+ "id": "old-yew",
+ "about": "The old yew of the churchyard: a broad, black-green tree older than the church, its branches sweeping the snow.",
+ "size": [
+  4.0,
+  4.0
+ ],
+ "blocks": true,
+ "hides": true,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/trunk-long.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.2,
+   "grey": 1,
+   "tint": "#4a3f36"
+  },
+  {
+   "model": "kenney-graveyard-kit/pine-crooked.glb",
+   "at": [
+    0.0,
+    0.4,
+    0.0
+   ],
+   "scale": 2.9,
+   "squash": [
+    1.2,
+    0.95,
+    1.2
+   ],
+   "tint": "#2f3d33"
+  },
+  {
+   "model": "kenney-graveyard-kit/pine.glb",
+   "at": [
+    -0.7,
+    0.3,
+    0.3
+   ],
+   "scale": 2.2,
+   "turn": 40,
+   "squash": [
+    1.2,
+    0.8,
+    1.2
+   ],
+   "tint": "#2b382f"
+  },
+  {
+   "model": "kenney-graveyard-kit/pine-crooked.glb",
+   "at": [
+    0.7,
+    0.3,
+    -0.3
+   ],
+   "scale": 2.2,
+   "turn": 200,
+   "squash": [
+    1.2,
+    0.8,
+    1.2
+   ],
+   "tint": "#33423a"
+  },
+  {
+   "model": "kenney-graveyard-kit/pine.glb",
+   "at": [
+    0.2,
+    0.3,
+    0.7
+   ],
+   "scale": 2.1,
+   "turn": 120,
+   "squash": [
+    1.2,
+    0.8,
+    1.2
+   ],
+   "tint": "#2d3a31"
+  },
+  {
+   "model": "kenney-graveyard-kit/pine-crooked.glb",
+   "at": [
+    -0.3,
+    0.3,
+    -0.7
+   ],
+   "scale": 2.1,
+   "turn": 300,
+   "squash": [
+    1.2,
+    0.8,
+    1.2
+   ],
+   "tint": "#304036"
+  }
+ ]
+}

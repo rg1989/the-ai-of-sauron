@@ -1,0 +1,32 @@
+{
+ "id": "candle-stand",
+ "about": "A tall iron stand of church candles, burning low.",
+ "size": [
+  0.6,
+  0.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "glows": [
+  {
+   "at": [
+    0,
+    1.35,
+    0
+   ],
+   "colour": "#ffc46b",
+   "size": 0.9
+  }
+ ],
+ "parts": [
+  {
+   "model": "props/CandleStick_Stand.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0
+  }
+ ]
+}

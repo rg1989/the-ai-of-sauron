@@ -1,0 +1,95 @@
+/* The spellbook, the third hero window (web/js/ui/heroes/spellbook-view.js): the casting line, then a shelf per
+   kind of spell (Cantrips, each level with its slot diamonds, Not prepared), each spell the action panel's tile
+   (the tile itself: panel-tiles.css, scoped to .sb-book) with its name under it. A dim spell keeps its tile greyed
+   and says why on hover; a tag under the name says "not prepared" or "not in play yet". */
+
+.hw-box[data-view="spellbook"] {
+  width: min(980px, 100%);
+}
+
+.sb-book {
+  --tile: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sb-head {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.25);
+}
+
+.sb-head .sh-conc {
+  margin: 0;
+}
+
+.sb-hint {
+  margin: 0;
+  font: italic 14px var(--serif);
+  color: var(--muted);
+}
+
+/* ---- a shelf */
+.sb-shelf {
+  padding: 8px 14px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(217, 164, 65, 0.2);
+  background: linear-gradient(180deg, rgba(48, 36, 24, 0.45), rgba(20, 15, 10, 0.35));
+}
+
+.sb-shelf h5 {
+  align-items: center;
+  margin: 2px 0 10px;
+}
+
+.sb-shelf h5 .pips {
+  margin-left: 4px;
+}
+
+.sb-unprepared {
+  border-style: dashed;
+  background: rgba(20, 15, 10, 0.3);
+}
+
+.sb-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 12px 8px;
+}
+
+/* ---- a spell: its tile, its name, the tag of a dim one */
+.sb-spell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  text-align: center;
+}
+
+.sb-name {
+  max-width: 100%;
+  font: 600 13px/1.2 var(--serif);
+  color: #eadfcd;
+  overflow-wrap: anywhere;
+}
+
+.sb-spell.off .sb-name {
+  color: #8f816c;
+}
+
+.sb-tag {
+  margin-top: -3px;
+  font: italic 11.5px/1.2 var(--serif);
+  color: #a8946f;
+}
+
+.sb-book .tile.ro {
+  cursor: help;
+}
+
+.sb-shelf .sh-castask {
+  margin: 10px 0 0;
+}

@@ -1,0 +1,95 @@
+{
+ "id": "veg-bed-short",
+ "about": "A short garden bed of carrots: the crops sit in the soil, leafy tops showing, at a size beside a hero.",
+ "blocks": false,
+ "size": [
+  2,
+  0.62
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    -0.5,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    0.5,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageA.glb",
+   "at": [
+    -0.25,
+    0.04,
+    0
+   ],
+   "turn": 67
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageA.glb",
+   "at": [
+    0.75,
+    0.04,
+    0
+   ],
+   "turn": 201
+  },
+  {
+   "model": "kenney-nature-kit/crop_carrot.glb",
+   "at": [
+    -0.8,
+    -0.07,
+    -0.11
+   ],
+   "turn": 0,
+   "scale": 0.55
+  },
+  {
+   "model": "kenney-nature-kit/crop_carrot.glb",
+   "at": [
+    -0.63,
+    -0.07,
+    0.11
+   ],
+   "turn": 97,
+   "scale": 0.55
+  },
+  {
+   "model": "kenney-nature-kit/crop_carrot.glb",
+   "at": [
+    0.2,
+    -0.07,
+    -0.11
+   ],
+   "turn": 134,
+   "scale": 0.55
+  },
+  {
+   "model": "kenney-nature-kit/crop_carrot.glb",
+   "at": [
+    0.37,
+    -0.07,
+    0.11
+   ],
+   "turn": 231,
+   "scale": 0.55
+  }
+ ]
+}

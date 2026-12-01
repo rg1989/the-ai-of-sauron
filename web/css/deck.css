@@ -1,0 +1,299 @@
+/* The deck, bottom centre, one column so nothing overlaps: the subtitle (who speaks and what), the DM's ready
+   replies, the composer's line (a refusal's reason, the mic), the composer (text box, mic, Send) and the action
+   panel under it (#turnbar: panel-frame.css). The line sits above the box: the deck grows upward from the bottom,
+   so its coming and going never moves the box or the mic under a held pointer. */
+
+#deck {
+  position: absolute;
+  left: 50%;
+  bottom: var(--edge); /* the same line as the hero card and the minimap (css/hero-card.css) */
+  transform: translateX(-50%);
+  width: calc(100vw - 2 * (var(--side) + 2 * var(--edge))); /* between the hero card and the minimap */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+/* ---- subtitles */
+#subtitle {
+  position: relative;
+  box-sizing: border-box;
+  width: min(880px, 100%);
+  padding: 0 24px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+  pointer-events: none;
+}
+
+#subtitle.on {
+  opacity: 1;
+  transform: none;
+}
+
+#subtitle .who {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 1px 12px;
+  border-radius: 999px;
+  font: 600 14px var(--display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--who, var(--gold-bright));
+  background: rgba(10, 8, 6, 0.55);
+  text-shadow: 0 1px 6px #000;
+}
+
+#subtitle .who:empty {
+  display: none;
+}
+
+/* The words crawl (ui/subtitles.js; owner, 2026-11-22: "scroll like a film's opening, the old fading away"): a box of
+   three lines' height, the newest sentence at the bottom, the old pushed up and fading out under the top's mask. */
+#subtitle .text {
+  --line: 1.38em;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: calc(3 * var(--line));
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 45%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 45%);
+  font: clamp(20px, 1.45vw, 30px) / 1.38 var(--serif);
+  color: #fffaf0;
+  text-shadow:
+    0 2px 10px #000,
+    0 0 3px #000,
+    0 0 1px #000;
+}
+
+#subtitle .text .chunk {
+  display: block;
+  flex: none;
+  animation: chunk-rise 0.6s ease both;
+}
+
+@keyframes chunk-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.6em);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+#subtitle.narrator .text {
+  font-style: italic;
+}
+
+#subtitle.player .text {
+  font-family: var(--sans);
+  color: #dfeaff;
+  font-size: clamp(18px, 1.3vw, 26px);
+}
+
+/* ---- the backlog (ui/log.js `peek`; owner, 2026-11-23: "show the already disappeared text ... semi-transparent,
+   but still readable, and I could scroll through it ... like 20% opacity"). At rest an unseen strip over the
+   subtitle's words; under the pointer it grows upward, the newest line at the bottom (column-reverse starts the
+   scroll there), and the live subtitle steps aside. The Skip button stays on top of the strip. */
+#speech {
+  position: relative;
+  width: min(880px, 100%);
+}
+
+#backlog {
+  --backlog-opacity: 0.2;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 110px;
+  display: flex;
+  flex-direction: column-reverse;
+  overflow-y: auto;
+  opacity: 0;
+  pointer-events: auto;
+  scrollbar-width: thin;
+  transition:
+    opacity 0.2s ease,
+    height 0.2s ease;
+}
+
+#backlog:hover {
+  height: 42vh;
+  opacity: var(--backlog-opacity);
+}
+
+#backlog:hover ~ #subtitle {
+  visibility: hidden;
+}
+
+#backlogList {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  font: clamp(17px, 1.2vw, 24px) / 1.38 var(--serif);
+  color: #fffaf0;
+  text-shadow:
+    0 2px 10px #000,
+    0 0 3px #000;
+}
+
+#backlogList .by {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+#backlogList li.narrator {
+  font-style: italic;
+}
+
+#backlogList li.player .said {
+  font-family: var(--sans);
+  color: #dfeaff;
+}
+
+/* ---- the composer */
+#composer {
+  width: min(760px, 100%);
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 7px 8px 7px 10px;
+  border-radius: 18px;
+  background: rgba(16, 13, 11, 0.82);
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+}
+
+#composer:focus-within {
+  border-color: rgba(242, 194, 90, 0.55);
+}
+
+#heroPick {
+  align-self: center;
+  max-width: 150px;
+  padding: 7px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #221b15;
+  color: var(--gold-pale);
+  font: 600 14px var(--serif);
+}
+
+#draft {
+  flex: 1;
+  min-height: 40px;
+  max-height: 9em;
+  padding: 9px 6px;
+  resize: none;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: 17px/1.35 var(--serif);
+  field-sizing: content;
+  user-select: text;
+}
+
+#draft::placeholder {
+  color: #8f8172;
+  font-style: italic;
+}
+
+#draft.closed::placeholder {
+  color: #c9a46a;
+}
+
+#composer #send {
+  height: 40px;
+  padding: 0 18px;
+}
+
+#mic.rec {
+  background: #b8382c;
+  border-color: #e06a5a;
+  color: #fff;
+  box-shadow: 0 0 14px rgba(224, 106, 90, 0.7);
+}
+
+#composerNote {
+  min-height: 0;
+  font: 14px var(--sans);
+  color: #f0b9a8;
+  text-shadow: 0 1px 4px #000;
+  text-align: center;
+}
+
+#composerNote.calm {
+  color: #d6cab5;
+}
+
+#composerNote:empty {
+  display: none;
+}
+
+body.watching #composer {
+  opacity: 0.6;
+}
+
+/* Skip what is being told: centred under the words, always in the same place (their box keeps its height), and
+   breathing a little so it is seen (owner, 2026-11-22). The subtitle itself lets clicks through. */
+#subtitle #skipAll {
+  position: relative; /* centred under the words, always in the same place: the box keeps its height */
+  display: block;
+  margin: 10px auto 0;
+  pointer-events: auto;
+  padding: 6px 18px;
+  border: 1.5px solid var(--gold-bright, #e8c46a);
+  border-radius: 999px;
+  background: rgba(20, 14, 8, 0.85);
+  color: var(--gold-bright, #e8c46a);
+  font: 700 14px var(--display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  animation: skip-breathe 1.8s ease-in-out infinite;
+}
+
+#subtitle #skipAll:hover,
+#subtitle #skipAll:focus-visible {
+  background: rgba(60, 42, 16, 0.95);
+  animation: none;
+  box-shadow: 0 0 14px rgba(232, 196, 106, 0.7);
+}
+
+#subtitle:not(.on) #skipAll {
+  pointer-events: none;
+}
+
+@keyframes skip-breathe {
+  0%,
+  100% {
+    box-shadow: 0 0 0 rgba(232, 196, 106, 0);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 14px rgba(232, 196, 106, 0.55);
+    transform: scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #subtitle #skipAll {
+    animation: none;
+  }
+}

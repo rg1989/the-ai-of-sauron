@@ -1,0 +1,41 @@
+/* A mature act (docs/notes/mature.md): the story card's line that says so, the heat row under the difficulty, and
+   the interlude card that covers the board while its lines play (the party cards, the lines and the controls stay
+   over it). The lobby asks no agreement (the owner, 2026-11-22: "assume we're all adults"). */
+
+.story-card p.rating {
+  color: #f0b9a6;
+  font-style: italic;
+}
+
+/* ---- the heat row sits under the difficulty in the lobby's footer and in Settings > Game */
+.difficulty.heat {
+  margin-top: 4px;
+}
+
+/* ---- the interlude card: below the HUD's own parts (it is #hud's first child), over the board */
+#interlude {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  pointer-events: none;
+  animation: fade-in 0.6s ease both;
+}
+
+#interlude .il-back {
+  position: absolute;
+  inset: -3%;
+  background: #0b0908 center / cover no-repeat;
+  animation: drift 24s ease-out both;
+}
+
+#interlude::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.55));
+}
+
+/* while it shows, the zone's label has nothing to say */
+body.interlude #zone {
+  visibility: hidden;
+}

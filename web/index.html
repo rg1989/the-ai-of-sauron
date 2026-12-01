@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The AI of Sauron</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/lobby.css" />
+    <link rel="stylesheet" href="/css/hud.css" />
+    <link rel="stylesheet" href="/css/initiative.css" />
+    <link rel="stylesheet" href="/css/hud-corner.css" />
+    <link rel="stylesheet" href="/css/compass.css" />
+    <link rel="stylesheet" href="/css/hero-card.css" />
+    <link rel="stylesheet" href="/css/hud-dress.css" />
+    <link rel="stylesheet" href="/css/cutscene.css" />
+    <link rel="stylesheet" href="/css/saves.css" />
+    <link rel="stylesheet" href="/css/log.css" />
+    <link rel="stylesheet" href="/css/difficulty.css" />
+    <link rel="stylesheet" href="/css/dm-style.css" />
+    <link rel="stylesheet" href="/css/thinking.css" />
+    <link rel="stylesheet" href="/css/mature.css" />
+    <link rel="stylesheet" href="/css/deck.css" />
+    <link rel="stylesheet" href="/css/overlays.css" />
+    <link rel="stylesheet" href="/css/paused.css" />
+    <link rel="stylesheet" href="/css/hover.css" />
+    <link rel="stylesheet" href="/css/title.css" />
+    <link rel="stylesheet" href="/css/menus.css" />
+    <link rel="stylesheet" href="/css/game-menu.css" />
+    <link rel="stylesheet" href="/css/settings.css" />
+    <link rel="stylesheet" href="/css/settings-lists.css" />
+    <link rel="stylesheet" href="/css/settings-usage.css" />
+    <link rel="stylesheet" href="/css/heroes.css" />
+    <link rel="stylesheet" href="/css/heroes-cards.css" />
+    <link rel="stylesheet" href="/css/heroes-sheet.css" />
+    <link rel="stylesheet" href="/css/heroes-gear.css" />
+    <link rel="stylesheet" href="/css/heroes-spells.css" />
+    <link rel="stylesheet" href="/css/heroes-spellbook.css" />
+    <link rel="stylesheet" href="/css/heroes-inventory.css" />
+    <link rel="stylesheet" href="/css/heroes-turn.css" />
+    <link rel="stylesheet" href="/css/heroes-level.css" />
+    <link rel="stylesheet" href="/css/heroes-rest.css" />
+    <link rel="stylesheet" href="/css/panel-frame.css" />
+    <link rel="stylesheet" href="/css/panel-hero.css" />
+    <link rel="stylesheet" href="/css/panel-tiles.css" />
+    <link rel="stylesheet" href="/css/panel-econ.css" />
+    <link rel="stylesheet" href="/css/panel-tip.css" />
+    <link rel="stylesheet" href="/css/context-menu.css" />
+  </head>
+  <body data-phase="boot">
+    <canvas id="board" aria-label="The board"></canvas>
+    <div id="vignette"></div>
+    <div id="menubg" hidden>
+      <div class="kb" id="kbA"></div>
+      <div class="kb" id="kbB"></div>
+      <div class="shade"></div>
+      <canvas id="embers" aria-hidden="true"></canvas>
+    </div>
+
+    <section id="menus" hidden>
+      <div id="titleScreen" class="menu-screen" hidden>
+        <div class="brand">
+          <div class="kicker">Trained on every tale ever told</div>
+          <h1><small>The</small>AI of Sauron</h1>
+          <div class="ornament"></div>
+          <p class="tag">…and it still forgets your character's name.</p>
+        </div>
+        <nav id="titleMenu" class="mainmenu" aria-label="Main menu"></nav>
+        <p class="menu-foot">Up and Down to choose, Enter to go, Esc to go back</p>
+      </div>
+
+      <div id="storiesScreen" class="menu-screen" hidden>
+        <header class="screen-head">
+          <button id="storiesBack" type="button" class="plain" data-sfx="close">Back</button>
+          <div>
+            <div id="storiesKicker" class="kicker"></div>
+            <h2>Choose your story</h2>
+            <p>Pick a story to play.</p>
+          </div>
+        </header>
+        <div id="storyCards" class="story-grid"></div>
+      </div>
+
+      <div id="savesScreen" class="menu-screen" hidden>
+        <header class="screen-head">
+          <button id="savesBack" type="button" class="plain" data-sfx="close">Back</button>
+          <div>
+            <div class="kicker">Load Game</div>
+            <h2>Your saved games</h2>
+            <p>By character, the newest first.</p>
+          </div>
+        </header>
+        <input
+          id="savesSearch"
+          class="saves-search"
+          type="search"
+          placeholder="Search by story, character, place or date"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <div id="savesList" class="saves-list"></div>
+      </div>
+
+      <div id="nameScreen" class="menu-screen" hidden>
+        <header class="screen-head">
+          <button id="nameBack" type="button" class="plain" data-sfx="close">Back</button>
+          <div>
+            <div class="kicker">Multiplayer</div>
+            <h2>Your name</h2>
+            <p>Your friends see it on their screens.</p>
+          </div>
+        </header>
+        <form id="nameForm" class="name-ask" autocomplete="off">
+          <input id="nameAsk" maxlength="24" spellcheck="false" aria-label="Your name" />
+          <button type="submit" class="gold">Go on</button>
+        </form>
+        <p id="nameNote" class="note" role="status"></p>
+      </div>
+
+      <div id="waitingScreen" class="menu-screen" hidden>
+        <div class="brand">
+          <div class="kicker">Trained on every tale ever told</div>
+          <h1><small>The</small>AI of Sauron</h1>
+          <div class="ornament"></div>
+        </div>
+        <p id="waitingLine" class="waiting-line"></p>
+        <p class="note">The game opens here when the host has chosen one.</p>
+        <button id="waitingSettings" type="button" class="plain">Settings</button>
+      </div>
+    </section>
+
+    <section id="lobby" hidden>
+      <header class="lobby-head">
+        <button id="lobbyBack" type="button" class="plain lobby-back" data-sfx="close" hidden>Back</button>
+        <div id="lobbyStory" class="kicker"></div>
+        <h1>Gather your party</h1>
+        <p class="sub">Take a hero. The host begins when everyone is ready.</p>
+        <button
+          id="lobbyMenu"
+          type="button"
+          class="icon lobby-menu"
+          title="Menu (Esc)"
+          aria-label="Menu"
+          data-sfx="none"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </header>
+      <div id="lobbyInvite" class="invite glass" hidden></div>
+      <div class="lobby-me">
+        <label for="myName">Your name</label>
+        <input id="myName" maxlength="24" autocomplete="off" spellcheck="false" />
+        <span id="players" class="players"></span>
+      </div>
+      <div id="heroes" class="heroes"></div>
+      <footer class="lobby-foot">
+        <div id="lobbyDifficulty" class="difficulty" hidden></div>
+        <details id="lobbyStyle" class="dm-style" hidden><summary>DM style</summary></details>
+        <p id="lobbyWait" class="note wait"></p>
+        <p id="lobbyNote" class="note" role="status"></p>
+        <button id="begin" class="gold" data-sfx="begin" hidden>Begin</button>
+      </footer>
+    </section>
+
+    <section id="hud" hidden>
+      <div id="heroCard" hidden></div>
+      <div id="minimap" aria-label="Map of the zone" hidden>
+        <canvas width="400" height="400"></canvas>
+        <div id="compass" aria-hidden="true" title="North">
+          <div class="rose">
+            <span class="n">N</span><span class="e">E</span><span class="s">S</span><span class="w">W</span>
+          </div>
+        </div>
+      </div>
+      <div id="interlude" aria-hidden="true" hidden><div class="il-back"></div></div>
+      <div id="cutscene" aria-hidden="true">
+        <div class="bar top"><span class="cs-title"></span></div>
+        <div class="bar bottom"></div>
+      </div>
+
+      <div id="party" class="panel-free"></div>
+
+      <div id="top">
+        <div id="zone" data-keep-clear></div>
+        <div id="initiative" data-keep-clear hidden></div>
+        <div id="thinking" data-keep-clear hidden>
+          <span class="quill"></span><span class="words">The DM is thinking</span><span class="dots"></span>
+        </div>
+        <div id="restNote" data-keep-clear role="status" hidden></div>
+      </div>
+
+      <div id="watchers" hidden></div>
+
+      <div id="corner">
+        <button
+          id="logBtn"
+          class="icon gi"
+          data-icon="story"
+          data-tip="The story so far"
+          aria-label="The story so far"
+        >
+          <i class="cglyph" aria-hidden="true"></i>
+        </button>
+        <button id="muteBtn" class="icon gi" data-icon="sound" data-tip="Sound" aria-label="Sound">
+          <i class="cglyph" aria-hidden="true"></i><i class="strike" aria-hidden="true"></i>
+        </button>
+        <button
+          id="menuBtn"
+          class="icon gi"
+          data-icon="menu"
+          data-tip="Menu (Esc)"
+          aria-label="Menu"
+          data-sfx="none"
+        >
+          <i class="cglyph" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <aside id="log" aria-label="The story so far">
+        <header>
+          <span>The story so far</span
+          ><button id="logClose" class="icon sm" aria-label="Close" data-sfx="close">×</button>
+        </header>
+        <ol id="logList"></ol>
+      </aside>
+
+      <div id="deck">
+        <div id="speech">
+          <div id="backlog" aria-label="Lines already told"><ol id="backlogList"></ol></div>
+          <div id="typing" aria-live="polite" hidden>
+            <span class="who"></span><span class="dots" aria-label="is thinking"><i></i><i></i><i></i></span>
+          </div>
+          <div id="subtitle" aria-live="polite">
+            <div class="who" data-keep-clear="text"></div>
+            <div class="text" data-keep-clear="text"></div>
+            <button id="skipAll" type="button" title="Skip what is being told (Shift+N; N skips one line)">
+              Skip
+            </button>
+          </div>
+        </div>
+        <div id="replies" hidden></div>
+        <div id="composerNote" role="status"></div>
+        <form id="composer" autocomplete="off">
+          <select id="heroPick" title="Who speaks" hidden></select>
+          <textarea id="draft" rows="1" placeholder="What do you do?" spellcheck="true"></textarea>
+          <button
+            id="mic"
+            type="button"
+            class="icon"
+            title="Hold to talk (or hold V)"
+            aria-label="Hold to talk"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="3" width="6" height="11" rx="3" />
+              <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+            </svg>
+          </button>
+          <button id="send" type="submit" class="gold">Send</button>
+        </form>
+        <div id="panelbox">
+          <div id="turnbar" hidden></div>
+        </div>
+      </div>
+
+      <div id="rollcard" hidden></div>
+      <div id="paused" role="status" hidden></div>
+      <div id="titlecard" hidden>
+        <div class="tc-back"></div>
+        <div class="tc-title"></div>
+      </div>
+    </section>
+
+    <div id="hoverTip" hidden>
+      <img class="act" alt="" width="24" height="24" hidden />
+      <span class="words"
+        ><b class="name"></b><span class="hint"></span><span class="feels" hidden></span
+        ><span class="marks" hidden></span><span class="watch" hidden></span
+      ></span>
+    </div>
+    <div id="gamemenu" hidden>
+      <nav class="gm-box" aria-label="Menu">
+        <h2>Menu</h2>
+        <div id="gameMenuList" class="mainmenu"></div>
+      </nav>
+    </div>
+    <div id="heroWindow" hidden></div>
+    <div id="contextMenu" role="menu" aria-label="What to do here" hidden></div>
+    <div id="levelUp" hidden></div>
+    <div id="settings" hidden></div>
+    <div id="fault" role="alert" hidden></div>
+    <div id="toasts"></div>
+    <div id="offline" role="alertdialog" aria-label="Connection lost" hidden></div>
+    <div id="confirm" hidden></div>
+    <button id="soundGate" hidden>Click to start the sound</button>
+    <audio id="voice" preload="auto"></audio>
+    <audio id="music" preload="auto"></audio>
+    <script id="load-fault">
+      // A play page whose module script (or one it imports) fails to load says so in words and offers Reload; it
+      // loads itself again once (LESSONS R6). It is inline so it runs when every module fails. main.js sets
+      // window.dmLoaded (through window.dmLoad) once its modules ran; a page not loaded after WAIT ms says so too.
+      // Only a script that did not load or an uncaught error counts: a stylesheet or an image that fails (the
+      // fonts, offline) is no fault. When main.js runs after all, the box goes and no reload comes. The board's
+      // watchdog (js/ui/board-watch.js) keeps the same once-in-two-minutes mark, so the two never reload in a loop.
+      (function () {
+        var GAP = 120000;
+        var WAIT = 30000;
+        var KEY = "board-reloaded";
+        var told = false;
+        var reload = null;
+        function kept() {
+          try {
+            return sessionStorage;
+          } catch (e) {
+            return null;
+          }
+        }
+        function fault(why) {
+          if (told || window.dmLoaded) return;
+          told = true;
+          var store = kept();
+          var again = Date.now() - Number((store && store.getItem(KEY)) || 0) > GAP;
+          var box = document.getElementById("fault");
+          var button = document.createElement("button");
+          button.textContent = "Reload";
+          button.className = "gold";
+          button.onclick = function () {
+            location.reload();
+          };
+          box.textContent = "The game did not load (" + why + "). ";
+          if (again) box.appendChild(document.createTextNode("Loading it again... "));
+          box.appendChild(button);
+          box.hidden = false;
+          console.error("page: the game did not load: " + why);
+          if (!again) return;
+          if (store) store.setItem(KEY, String(Date.now()));
+          reload = setTimeout(function () {
+            if (!window.dmLoaded) location.reload();
+          }, 2500);
+        }
+        window.dmLoad = function () {
+          window.dmLoaded = true;
+          if (!told) return;
+          clearTimeout(reload);
+          document.getElementById("fault").hidden = true;
+        };
+        window.addEventListener(
+          "error",
+          function (event) {
+            var t = event.target;
+            if (t && t.tagName === "SCRIPT")
+              return fault("a script did not load: " + (t.src || "the page's own script"));
+            if (t && t.tagName) return; // a stylesheet, an image or a sound that did not load
+            if (!window.dmLoaded) fault(event.message || "a script failed");
+          },
+          true,
+        );
+        setTimeout(function () {
+          fault("it took too long");
+        }, WAIT);
+      })();
+    </script>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,179 @@
+{
+ "id": "hearth-kettle",
+ "about": "A stone fireplace built into the chimney breast, in the same painted stone as the walls: a fire burning in its dark mouth, a kettle on a hook over it, a plank mantel above; its stone hearth floor reaches out over both hearth squares, and its back stands flush on the chimney breast.",
+ "hides": false,
+ "size": [
+  1.6,
+  1.4
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.7,
+    0.06,
+    1.2
+   ],
+   "at": [
+    0,
+    0,
+    0.22
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6,
+   "tint": "#a49c94"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.6,
+    2.1,
+    0.22
+   ],
+   "at": [
+    0,
+    0,
+    -0.4
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.98,
+    0.52
+   ],
+   "at": [
+    -0.62,
+    0.08,
+    -0.08
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.36,
+    0.98,
+    0.52
+   ],
+   "at": [
+    0.62,
+    0.08,
+    -0.08
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.6,
+    0.3,
+    0.56
+   ],
+   "at": [
+    0,
+    1.04,
+    -0.08
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.78,
+    0.07,
+    0.66
+   ],
+   "at": [
+    0,
+    1.34,
+    -0.05
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8a6040"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.3,
+    0.7,
+    0.34
+   ],
+   "at": [
+    0,
+    1.41,
+    -0.3
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.6
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.96,
+    0.04
+   ],
+   "at": [
+    0,
+    0.08,
+    -0.28
+   ],
+   "tint": "#1a100c"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.9,
+    0.04,
+    0.3
+   ],
+   "at": [
+    0,
+    0.08,
+    -0.16
+   ],
+   "tint": "#2a1810"
+  },
+  {
+   "model": "quaternius-lowpoly-village/Bonfire_Lit.glb",
+   "at": [
+    0,
+    0.1,
+    -0.1
+   ],
+   "scale": 0.85
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.012,
+    0.42,
+    6
+   ],
+   "at": [
+    0,
+    0.62,
+    -0.12
+   ],
+   "tint": "#2a2a2a"
+  },
+  {
+   "model": "props/Cauldron.gltf",
+   "at": [
+    0,
+    0.42,
+    -0.1
+   ],
+   "scale": 0.24,
+   "tint": "#3c3a3a"
+  }
+ ]
+}

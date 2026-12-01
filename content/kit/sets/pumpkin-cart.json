@@ -1,0 +1,58 @@
+{
+ "id": "pumpkin-cart",
+ "about": "A hand cart heaped with prize pumpkins.",
+ "size": [
+  1.0,
+  1.5
+ ],
+ "parts": [
+  {
+   "model": "town/cart.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.15
+  },
+  {
+   "model": "kenney-nature-kit/crop_pumpkin.glb",
+   "at": [
+    -0.16,
+    0.45,
+    -0.25
+   ],
+   "scale": 0.95
+  },
+  {
+   "model": "kenney-nature-kit/crop_pumpkin.glb",
+   "at": [
+    0.17,
+    0.45,
+    -0.2
+   ],
+   "scale": 0.85,
+   "turn": 40
+  },
+  {
+   "model": "kenney-nature-kit/crop_pumpkin.glb",
+   "at": [
+    0.0,
+    0.45,
+    0.22
+   ],
+   "scale": 1.05,
+   "turn": 110
+  },
+  {
+   "model": "kenney-nature-kit/crop_pumpkin.glb",
+   "at": [
+    0.02,
+    0.72,
+    -0.08
+   ],
+   "scale": 0.8,
+   "turn": 200
+  }
+ ]
+}

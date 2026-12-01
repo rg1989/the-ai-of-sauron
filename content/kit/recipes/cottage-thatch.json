@@ -1,0 +1,11 @@
+{
+ "id": "cottage-thatch",
+ "about": "A white plaster cottage with red timbers under a deep golden thatch, a green door and round windows.",
+ "walls": {"piece": "wall-plaster", "tall": 2.1},
+ "roof": {"kind": "gable", "piece": "roof-thatch", "gable": "gable-plaster", "pitch": 44, "overhang": 0.42, "tile": 2.4, "tint": "#ffffff", "max": 4.2},
+ "door": "door-green",
+ "window": "window-round",
+ "dress": true,
+ "posts": "#6e1f1a",
+ "chimney": true
+}

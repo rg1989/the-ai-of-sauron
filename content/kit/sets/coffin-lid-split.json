@@ -1,0 +1,24 @@
+{
+ "id": "coffin-lid-split",
+ "about": "The boards of a coffin lid, split and thrown up out of an open grave.",
+ "size": [
+  0.7,
+  0.7
+ ],
+ "blocks": false,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/debris-wood.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.5,
+   "turn": 25,
+   "grey": 1,
+   "tint": "#5a4a3c"
+  }
+ ]
+}

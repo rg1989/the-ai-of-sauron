@@ -1,0 +1,162 @@
+{
+ "id": "bakery-oven",
+ "about": "A big bread oven of warm painted brick: a square base, a rounded dome with a chimney, and a dark arched mouth glowing from the fire low inside it.",
+ "hides": false,
+ "size": [
+  1.6,
+  1.0
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    1.5,
+    0.62,
+    1.0
+   ],
+   "at": [
+    0,
+    0,
+    -0.1
+   ],
+   "paint": "wall-brick",
+   "paintTall": 1.7
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.6,
+    0.07,
+    1.1
+   ],
+   "at": [
+    0,
+    0.62,
+    -0.1
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.0,
+   "tint": "#b8aea4"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.62,
+    0.42,
+    22,
+    0.36
+   ],
+   "at": [
+    0,
+    0.69,
+    -0.12
+   ],
+   "paint": "wall-brick",
+   "paintTall": 1.7
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.36,
+    0.22,
+    22
+   ],
+   "at": [
+    0,
+    1.11,
+    -0.12
+   ],
+   "paint": "wall-brick",
+   "paintTall": 1.7
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.1,
+    0.55,
+    10,
+    0.09
+   ],
+   "at": [
+    0.18,
+    1.05,
+    -0.34
+   ],
+   "paint": "wall-brick",
+   "paintTall": 1.7,
+   "tint": "#a8786a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.62,
+    0.5,
+    0.06
+   ],
+   "at": [
+    0,
+    0.08,
+    0.385
+   ],
+   "tint": "#4a1c0a",
+   "emit": 0.9
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.31,
+    0.06,
+    16
+   ],
+   "at": [
+    0,
+    0.58,
+    0.39
+   ],
+   "lean": 90,
+   "tint": "#4a1c0a",
+   "emit": 0.9
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.84,
+    0.1,
+    0.12
+   ],
+   "at": [
+    0,
+    0.66,
+    0.42
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.0,
+   "tint": "#c9beb2"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.7,
+    0.06,
+    0.18
+   ],
+   "at": [
+    0,
+    0.02,
+    0.44
+   ],
+   "paint": "wall-stone",
+   "paintTall": 2.0,
+   "tint": "#a89e94"
+  },
+  {
+   "model": "quaternius-lowpoly-village/Bonfire_Lit.glb",
+   "at": [
+    0,
+    0.05,
+    0.12
+   ],
+   "scale": 0.55
+  }
+ ]
+}

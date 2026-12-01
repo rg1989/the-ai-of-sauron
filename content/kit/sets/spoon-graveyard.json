@@ -1,0 +1,101 @@
+{
+ "id": "spoon-graveyard",
+ "about": "Buckets and buckets of lost spoons.",
+ "size": [
+  1.3,
+  1.2
+ ],
+ "parts": [
+  {
+   "model": "props/Bucket_Metal.gltf",
+   "at": [
+    -0.3,
+    0,
+    0.1
+   ],
+   "scale": 0.9
+  },
+  {
+   "model": "props/Bucket_Metal.gltf",
+   "at": [
+    0.32,
+    0,
+    -0.12
+   ],
+   "scale": 0.8,
+   "turn": 40
+  },
+  {
+   "model": "props/Bucket_Wooden_1.gltf",
+   "at": [
+    0.05,
+    0,
+    0.42
+   ],
+   "scale": 0.9
+  },
+  {
+   "model": "props/Table_Spoon.gltf",
+   "at": [
+    -0.3,
+    0.36,
+    0.1
+   ],
+   "lean": 70,
+   "scale": 1.8
+  },
+  {
+   "model": "props/Table_Spoon.gltf",
+   "at": [
+    -0.22,
+    0.36,
+    0.16
+   ],
+   "lean": 60,
+   "turn": 70,
+   "scale": 1.8
+  },
+  {
+   "model": "props/Table_Spoon.gltf",
+   "at": [
+    0.32,
+    0.32,
+    -0.12
+   ],
+   "lean": 75,
+   "turn": 20,
+   "scale": 1.8
+  },
+  {
+   "model": "props/Table_Fork.gltf",
+   "at": [
+    0.38,
+    0.32,
+    -0.06
+   ],
+   "lean": 65,
+   "turn": 120,
+   "scale": 1.8
+  },
+  {
+   "model": "props/Table_Spoon.gltf",
+   "at": [
+    0.55,
+    0.02,
+    0.4
+   ],
+   "turn": 30,
+   "scale": 1.8
+  },
+  {
+   "model": "props/Table_Spoon.gltf",
+   "at": [
+    -0.6,
+    0.02,
+    -0.3
+   ],
+   "turn": -50,
+   "scale": 1.8
+  }
+ ]
+}

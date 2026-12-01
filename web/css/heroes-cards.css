@@ -1,0 +1,101 @@
+/* The hero windows' hover card and item menu (web/js/ui/heroes/cards.js, item-menu.js); the window: heroes.css. */
+
+/* the hover card and the item menu (cards.js, item-menu.js) */
+.hw-card {
+  position: fixed;
+  z-index: 2;
+  width: 270px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  pointer-events: none;
+  background: #100c09;
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.hw-card b {
+  display: block;
+  font: 600 17px var(--serif);
+  color: #f6d78f;
+}
+
+.hw-card small {
+  display: block;
+  margin-bottom: 4px;
+  font: 13px var(--serif);
+  color: #bfae96;
+}
+
+.hw-card p {
+  margin: 3px 0 0;
+  font: 14px/1.4 var(--serif);
+  color: #e9dcc3;
+}
+
+.hw-card p.note {
+  margin-top: 7px;
+  font-style: italic;
+  color: #c9a98a;
+}
+
+.hw-menu {
+  position: fixed;
+  z-index: 3;
+  width: 220px;
+  padding: 6px;
+  border-radius: 12px;
+  background: rgba(16, 12, 9, 0.98);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.hw-menu h5 {
+  margin: 4px 8px 6px;
+  color: var(--gold);
+}
+
+.hw-menu button {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  text-align: left;
+}
+
+.hw-menu button.equip,
+.hw-menu button.stow {
+  color: var(--gold-pale);
+  font-weight: 600;
+}
+
+.hw-marks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.hw-marks:empty {
+  display: none;
+}
+
+.hw-marks .mark {
+  margin-top: 4px;
+  padding: 0 7px;
+  border-radius: 6px;
+  font: 600 11px/18px var(--sans);
+  cursor: help;
+  color: #fff1c9;
+  background: rgba(212, 175, 55, 0.22);
+  border: 1px solid rgba(242, 194, 90, 0.55);
+}
+
+.hw-marks .mark.bad {
+  color: #ffd6cf;
+  background: rgba(190, 60, 50, 0.25);
+  border-color: rgba(230, 110, 95, 0.6);
+}
+
+.hw-marks .mark.conc {
+  color: #e3d8ff;
+  background: rgba(140, 110, 220, 0.22);
+  border-color: rgba(185, 150, 255, 0.6);
+}

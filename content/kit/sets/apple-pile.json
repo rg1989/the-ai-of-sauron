@@ -1,0 +1,28 @@
+{
+ "id": "apple-pile",
+ "about": "Windfall apples gathered in crates.",
+ "size": [
+  0.9,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/FarmCrate_Apple.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "turn": 15
+  },
+  {
+   "model": "props/FarmCrate_Apple.gltf",
+   "at": [
+    0.12,
+    0.23,
+    0.04
+   ],
+   "turn": -22
+  }
+ ]
+}

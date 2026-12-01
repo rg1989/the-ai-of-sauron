@@ -1,0 +1,220 @@
+/* The action panel's tiles (web/js/ui/panel-tiles.js): the tiles in their groups with the group's name under
+   each, a thin divider between groups (what is left this turn above them: panel-econ.css). A tile: a 48 px bronze-framed square, the game-icons.net glyph tinted through a mask, the cost
+   mark in a corner, the uses left in a badge; greyed when spent, a gold ring when chosen. */
+
+/* ---- the groups */
+#turnbar .groups {
+  display: flex;
+  align-items: flex-start;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px 8px 3px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 164, 65, 0.4) transparent;
+}
+
+/* the groups share the panel's width: each grows, its tiles centred in it */
+#turnbar .grp {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 0 11px;
+  border-left: 1px solid rgba(217, 164, 65, 0.24);
+}
+
+#turnbar .grp:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+#turnbar .tiles {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, var(--tile));
+  grid-auto-columns: var(--tile);
+  gap: 5px;
+}
+
+#turnbar .foot {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+#turnbar .foot .head {
+  font: 600 10.5px var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c9ae80;
+}
+
+#turnbar .foot .sub {
+  font: italic 11px var(--serif);
+  color: var(--muted);
+}
+
+#turnbar .foot .slots {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+#turnbar .foot .slots small {
+  font: 11px var(--serif);
+  color: var(--gold-pale);
+}
+
+#turnbar .lvl {
+  height: 18px;
+  padding: 0 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(242, 194, 90, 0.45);
+  background: transparent;
+  color: #e9dcc4;
+  font: 11px var(--serif);
+  cursor: pointer;
+}
+
+#turnbar .lvl.chosen {
+  background: var(--gold-pale);
+  color: #1d150c;
+  font-weight: 600;
+}
+
+/* ---- a tile (the spellbook's tiles too: web/css/heroes-spellbook.css, .sb-book) */
+:is(#turnbar, .sb-book) .tile {
+  position: relative;
+  width: var(--tile);
+  height: var(--tile);
+  padding: 0;
+  border-radius: 9px;
+  border: 1px solid #7a5a2e;
+  background: radial-gradient(circle at 50% 38%, #2f241a 0, #16100b 78%);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.75),
+    inset 0 0 12px rgba(0, 0, 0, 0.8),
+    0 2px 6px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition:
+    border-color 0.12s,
+    box-shadow 0.12s;
+}
+
+:is(#turnbar, .sb-book) .glyph {
+  position: absolute;
+  inset: 7px;
+  background: var(--tint);
+  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  transition: transform 0.12s;
+}
+
+:is(#turnbar, .sb-book) .tile:hover,
+:is(#turnbar, .sb-book) .tile:focus-visible {
+  outline: none;
+  border-color: var(--gold-bright);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.6),
+    0 0 12px rgba(242, 194, 90, 0.5);
+}
+
+:is(#turnbar, .sb-book) .tile:hover .glyph {
+  transform: scale(1.08);
+}
+
+:is(#turnbar, .sb-book) .tile.chosen {
+  border-color: var(--gold-bright);
+  box-shadow:
+    0 0 0 2px var(--gold-bright),
+    0 0 7px 2px rgba(242, 194, 90, 0.55);
+}
+
+:is(#turnbar, .sb-book) .tile.chosen.spent {
+  box-shadow: 0 0 0 2px rgba(242, 194, 90, 0.35);
+}
+
+:is(#turnbar, .sb-book) .tile.spent {
+  cursor: default;
+  border-color: #3b3128;
+  background: #120e0a;
+}
+
+:is(#turnbar, .sb-book) .tile.spent .glyph {
+  background: #6a6157;
+  opacity: 0.55;
+}
+
+:is(#turnbar, .sb-book) .tile.spent:hover {
+  border-color: #6a5a48;
+  box-shadow: none;
+}
+
+/* the Sneak toggle outside a fight (docs/sight-and-sneak.md section 5): lit a quiet sea green while on, its own look
+   (the gold ring is the chosen entry's) */
+#turnbar .tile.sneak.on {
+  border-color: #8fe3c0;
+  background: radial-gradient(circle at 50% 42%, #164234 0, #0b1712 80%);
+  box-shadow:
+    0 0 0 2px rgba(143, 227, 192, 0.75),
+    0 0 12px 3px rgba(110, 225, 175, 0.45);
+}
+
+#turnbar .tile.sneak.on .glyph {
+  background: #c8f7e0;
+}
+
+#turnbar .tile.info {
+  cursor: help;
+  border-style: dashed;
+}
+
+/* the cost mark: a disc for the action, a triangle for the bonus action, a star for free */
+:is(#turnbar, .sb-book) .tile .cost {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 8px;
+  height: 8px;
+}
+
+:is(#turnbar, .sb-book) .c-action {
+  border-radius: 50%;
+  background: #4fd06a;
+  box-shadow: 0 0 4px rgba(79, 208, 106, 0.9);
+}
+
+:is(#turnbar, .sb-book) .c-bonus {
+  width: 9px;
+  background: #f08a3a;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+:is(#turnbar, .sb-book) .c-free {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  clip-path: polygon(50% 0, 62% 36%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 36%);
+}
+
+:is(#turnbar, .sb-book) .tile.spent .cost {
+  opacity: 0.35;
+  box-shadow: none;
+}
+
+:is(#turnbar, .sb-book) .badge {
+  position: absolute;
+  right: 1px;
+  bottom: 1px;
+  min-width: 16px;
+  height: 15px;
+  padding: 0 3px;
+  border-radius: 8px;
+  border: 1px solid rgba(217, 164, 65, 0.7);
+  background: #0e0b08;
+  font: 700 10px/13px var(--sans);
+  text-align: center;
+  color: #f4e6c8;
+}

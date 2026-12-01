@@ -1,0 +1,12 @@
+{
+ "id": "shop",
+ "about": "A shop: white plaster and red timbers under warm wooden shingles, a shop door with a bell, a bay window of goods and a hanging sign by the door.",
+ "walls": {"piece": "wall-plaster", "tall": 2.2},
+ "roof": {"kind": "gable", "piece": "roof-shingle", "gable": "gable-plaster", "pitch": 36, "overhang": 0.34, "tile": 1.8, "tint": "#ffffff", "max": 4},
+ "door": "door-shop",
+ "window": "window-shop",
+ "dress": true,
+ "posts": "#6e1f1a",
+ "chimney": true,
+ "sign": "sign-loaf"
+}

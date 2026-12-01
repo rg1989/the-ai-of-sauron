@@ -1,0 +1,772 @@
+{
+ "id": "churchyard",
+ "name": "The churchyard",
+ "place": "churchyard",
+ "tags": [
+  "churchyard",
+  "graves",
+  "night",
+  "varga mausoleum",
+  "crypt",
+  "yew"
+ ],
+ "width": 48,
+ "height": 36,
+ "light": 7,
+ "ambience": "winter-wind",
+ "music": {
+  "place": "churchyard",
+  "explore": "grief",
+  "danger": "dread",
+  "fight": "combat"
+ },
+ "tint": "night",
+ "about": "The churchyard of Karnholt on a winter night: frozen earth and thin snow, rows of old graves, and a gravel path from the lych-gate east past three open graves, the earth thrown out of them, not in. A black yew stands in the south-west corner and the gravedigger's tool shed in the south-east; in the north-east corner the Varga mausoleum, a tomb-house of grey stone with a steep slate roof, is shut and locked, and the lord's wolves lie among the graves before it.",
+ "places": [
+  {
+   "name": "The lych-gate",
+   "at": "B19",
+   "about": "The roofed gate of the churchyard on its west side, the way back to the lane of Karnholt."
+  },
+  {
+   "name": "The open graves",
+   "at": "V18",
+   "about": "Three graves open on either side of the path, the earth thrown out of them, not in: Henrik's and two more."
+  },
+  {
+   "name": "The Varga mausoleum",
+   "at": "AN16",
+   "about": "The tomb-house of the Varga family in the north-east corner: high blind walls of grey stone, a steep slate roof and one arched door, locked."
+  },
+  {
+   "name": "The Varga crypt",
+   "at": "AO7",
+   "music": {
+    "place": "crypt",
+    "explore": "dread",
+    "fight": "combat",
+    "boss": "bride"
+   },
+   "ambience": "crypt",
+   "about": "The inside of the Varga mausoleum: a cold stone room of old tombs, candle stubs burning on the floor, and in the middle an open coffin of black wood on a plinth."
+  },
+  {
+   "name": "The old yew",
+   "at": "M30",
+   "about": "A broad black yew in the south-west corner, older than the church, in a ring of bare earth the snow never reaches."
+  },
+  {
+   "name": "Old Marta's tool shed",
+   "at": "AP30",
+   "about": "A shed of dark boards in the south-east corner where the gravedigger keeps her spades and a coffin waiting for a name."
+  },
+  {
+   "name": "The north path",
+   "at": "Z4",
+   "about": "A gravel path that leaves the churchyard to the north and climbs toward the castle crag, drifted shut with snow."
+  }
+ ],
+ "rows": [
+  ".......................,,,,.....################",
+  ".......................,,,,.....#::::::::::::::#",
+  ".......................,,,,.....#::::::::::::::#",
+  ".......................,,,,.....#::::::::::::::#",
+  ".......................,,,,.....#::::::::::::::#",
+  ".......................,,,,.....#::::::::::::::#",
+  "........................,,,.....#::::::::::::::#",
+  "........................,,,,....#::::::::::::::#",
+  "........................,,,,....#::::::::::::::#",
+  "........................,,,,,...#::::::::::::::#",
+  ".........................,,,,,..######::::######",
+  "...................pp....,,,,,.......#::::#.....",
+  "...................pp.....,,,,,......#::::#.....",
+  "...................pp.......,,,,,,...#::::#.....",
+  "...................pp.......,,,,,,,,.##++##.....",
+  "...................rrr.....,,,,,,,,,,...........",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.....",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.....",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.....",
+  ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.....",
+  "................................................",
+  ".................pprrrpprr......................",
+  ".................pprrrpprr......................",
+  ".................pprrrpprr......................",
+  ".................pprrrpprr......................",
+  "................................................",
+  "......................................###+####..",
+  "......................................#____xx#..",
+  "......................................#______#..",
+  "......................................#______#..",
+  "......................................#______#..",
+  "......................................#o_____#..",
+  "......................................#______#..",
+  "......................................########..",
+  "................................................",
+  "................................................"
+ ],
+ "legend": {
+  ".": "grass",
+  ",": "dirt",
+  ":": "floor-stone",
+  "_": "floor-wood",
+  "#": "wall",
+  "+": "door",
+  "p": "pit",
+  "r": "rubble",
+  "x": "crate",
+  "o": "barrel"
+ },
+ "doors": {
+  "AN15": {
+   "name": "the door of the Varga mausoleum",
+   "lock": {
+    "key": "crypt-key"
+   },
+   "kept_by": [
+    "pell"
+   ]
+  },
+  "AP27": {
+   "name": "the door of Marta's tool shed"
+  }
+ },
+ "exits": {
+  "A18": {
+   "to": "The lych-gate, back to the lane of Karnholt",
+   "zone": "karnholt",
+   "arrive": "AV18"
+  },
+  "A19": {
+   "to": "The lych-gate, back to the lane of Karnholt",
+   "zone": "karnholt",
+   "arrive": "AV19"
+  },
+  "A20": {
+   "to": "The lych-gate, back to the lane of Karnholt",
+   "zone": "karnholt",
+   "arrive": "AV20"
+  },
+  "X1": {
+   "to": "The north path, up toward the castle crag",
+   "zone": "castle-varga",
+   "closed": "The north path is drifted shut with snow, waist deep, between the churchyard wall and the crag."
+  },
+  "Y1": {
+   "to": "The north path, up toward the castle crag",
+   "zone": "castle-varga",
+   "closed": "The north path is drifted shut with snow, waist deep, between the churchyard wall and the crag."
+  },
+  "Z1": {
+   "to": "The north path, up toward the castle crag",
+   "zone": "castle-varga",
+   "closed": "The north path is drifted shut with snow, waist deep, between the churchyard wall and the crag."
+  },
+  "AA1": {
+   "to": "The north path, up toward the castle crag",
+   "zone": "castle-varga",
+   "closed": "The north path is drifted shut with snow, waist deep, between the churchyard wall and the crag."
+  }
+ },
+ "spawns": {
+  "hero": [
+   [
+    2,
+    17
+   ],
+   [
+    2,
+    18
+   ],
+   [
+    3,
+    17
+   ],
+   [
+    3,
+    18
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    3,
+    19
+   ]
+  ]
+ },
+ "objects": {
+  "U11": {
+   "name": "An open grave north of the path",
+   "uses": [
+    "Look into the grave",
+    "Read the fallen headstone"
+   ],
+   "finds": [
+    {
+     "use": "Look into the grave",
+     "text": "Empty to the bottom. The coffin lid lies in pieces beside it, split from below, and in the frozen earth of the side are the marks of bare fingers, small ones.",
+     "fact": "The grave north of the path was dug from below, by small bare hands.",
+     "leads": "two-more-graves"
+    },
+    {
+     "use": "Read the fallen headstone",
+     "text": "ANSELM, SON OF THE WEAVER. Under it, cut later and deeper by another hand, the stone still pale in the cuts: HE DID NOT RUN.",
+     "fact": "The open grave north of the path is Anselm's, the weaver's son; someone has cut HE DID NOT RUN under his name.",
+     "leads": "two-more-graves"
+    }
+   ]
+  },
+  "S21": {
+   "name": "An open grave south of the path",
+   "uses": [
+    "Look into the grave",
+    "Read the fallen headstone"
+   ],
+   "finds": [
+    {
+     "use": "Look into the grave",
+     "text": "Empty, and the earth thrown out of it, not in. A scrap of a miller's burial shirt is caught on the edge.",
+     "fact": "The open grave nearest the gate was Henrik the miller's."
+    },
+    {
+     "use": "Read the fallen headstone",
+     "text": "HENRIK, MILLER OF KARNHOLT. Nothing else."
+    }
+   ]
+  },
+  "X21": {
+   "name": "The deep grave",
+   "uses": [
+    "Look into the grave",
+    "Read the fallen headstone"
+   ],
+   "finds": [
+    {
+     "use": "Look into the grave",
+     "text": "A long, deep grave, dug for a big man. The coffin lid is not lifted but chopped through from inside, the cuts square and heavy, the work of an axe.",
+     "fact": "Whoever lay in the deep grave chopped his way out of his coffin with an axe.",
+     "leads": "two-more-graves"
+    },
+    {
+     "use": "Read the fallen headstone",
+     "text": "BARTOS, WOODCUTTER. And under it, smaller, as if the mason had been told to: HE KNOCKED.",
+     "fact": "The deep grave is Bartos the woodcutter's.",
+     "leads": "two-more-graves"
+    }
+   ]
+  },
+  "AN15": {
+   "name": "The door of the Varga mausoleum",
+   "uses": [
+    "Read the name over the door",
+    "Try the door"
+   ],
+   "finds": [
+    {
+     "use": "Read the name over the door",
+     "text": "VARGA, cut deep and old over the arch. Below it, in newer, finer letters that the snow has not yet softened: AND HIS BRIDE.",
+     "fact": "Over the mausoleum door, newer letters say: AND HIS BRIDE.",
+     "leads": "varga-crypt"
+    },
+    {
+     "use": "Try the door",
+     "text": "Locked. The lock is as big as a fist and oiled bright, though nobody in Karnholt has buried a Varga in a hundred years. The key to it would be as long as a hand.",
+     "fact": "The Varga mausoleum is locked, and its lock has been oiled lately.",
+     "leads": "varga-key"
+    }
+   ]
+  },
+  "AN5": {
+   "name": "The open coffin",
+   "uses": [
+    "Look into the coffin"
+   ],
+   "finds": [
+    {
+     "use": "Look into the coffin",
+     "text": "A coffin of black wood lined with crimson silk gone brown at the edges, a hand's depth of earth at the bottom of it, and on the earth one long black hair.",
+     "fact": "Someone sleeps by day in the open coffin of the Varga crypt: a woman with long black hair.",
+     "leads": "guest-at-the-inn"
+    }
+   ]
+  },
+  "G30": {
+   "name": "The old yew",
+   "uses": [
+    "Look under the branches",
+    "Listen"
+   ],
+   "finds": [
+    {
+     "use": "Look under the branches",
+     "text": "Under the yew the snow has never reached the ground. The earth is bare and dark and pressed flat in rings, as dogs sleep, and grey hair is caught in the bark.",
+     "fact": "Big animals sleep under the old yew of the churchyard, grey-haired, like wolves.",
+     "leads": "varga-crypt"
+    }
+   ]
+  },
+  "AN29": {
+   "name": "Old Marta's coffin",
+   "uses": [
+    "Look at the coffin"
+   ],
+   "finds": [
+    {
+     "use": "Look at the coffin",
+     "text": "New boards, planed smooth and well fitted, the lid laid ready. Pencilled on the inside of the lid, and rubbed out, and pencilled again: ILONA.",
+     "fact": "Old Marta has a coffin ready, and has pencilled Ilona's name inside the lid.",
+     "leads": "pale-daughter"
+    }
+   ]
+  }
+ },
+ "diorama": {
+  "lighting": {
+   "preset": "night",
+   "sun": {
+    "colour": "#a4b0c4",
+    "strength": 1.0
+   },
+   "sky": {
+    "top": "#3c4456",
+    "bottom": "#191b21",
+    "strength": 0.95
+   },
+   "ground": [
+    0.44,
+    0.48,
+    0.6
+   ],
+   "cutout": [
+    0.5,
+    0.55,
+    0.68
+   ],
+   "shade": [
+    0.66,
+    0.68,
+    0.76
+   ],
+   "haze": "#12151c",
+   "figureFill": [
+    0.2,
+    0.2,
+    0.23
+   ]
+  },
+  "beyond": "plain",
+  "buildings": [
+   {
+    "id": "varga-mausoleum",
+    "recipe": "varga-mausoleum",
+    "box": [
+     32,
+     0,
+     16,
+     15
+    ]
+   },
+   {
+    "id": "tool-shed",
+    "recipe": "karnholt-hut",
+    "box": [
+     38,
+     26,
+     8,
+     8
+    ]
+   }
+  ],
+  "tiles3d": {
+   "barrel": [
+    {
+     "model": "props/Barrel.gltf",
+     "tint": "#5a6070"
+    }
+   ],
+   "crate": [
+    {
+     "model": "props/Crate_Wooden.gltf",
+     "scale": 0.6,
+     "spin": 25,
+     "tint": "#5a6070"
+    }
+   ]
+  },
+  "models": [
+   {
+    "set": "lych-gate",
+    "at": [
+     0.5,
+     18.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     4.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     9.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     14.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     22.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     27.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     0.5,
+     32.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "headstone-cross",
+    "at": [
+     3.8,
+     2.4
+    ],
+    "turn": 0
+   },
+   {
+    "set": "grave-cross-wood",
+    "at": [
+     7.2,
+     2.4
+    ],
+    "turn": 4
+   },
+   {
+    "set": "headstone-carved",
+    "at": [
+     10.7,
+     2.4
+    ],
+    "turn": -3
+   },
+   {
+    "set": "headstone-round",
+    "at": [
+     14.1,
+     2.4
+    ],
+    "turn": 2
+   },
+   {
+    "set": "headstone-bevel",
+    "at": [
+     17.35,
+     2.4
+    ],
+    "turn": -5
+   },
+   {
+    "set": "headstone-cross",
+    "at": [
+     21.05,
+     2.4
+    ],
+    "turn": 3
+   },
+   {
+    "set": "grave-cross-wood",
+    "at": [
+     3.95,
+     11.4
+    ],
+    "turn": 0
+   },
+   {
+    "set": "headstone-carved",
+    "at": [
+     7.3,
+     11.4
+    ],
+    "turn": 4
+   },
+   {
+    "set": "headstone-round",
+    "at": [
+     10.7,
+     11.4
+    ],
+    "turn": -3
+   },
+   {
+    "set": "headstone-bevel",
+    "at": [
+     14.2,
+     11.4
+    ],
+    "turn": 2
+   },
+   {
+    "set": "headstone-cross",
+    "at": [
+     17.55,
+     11.4
+    ],
+    "turn": -5
+   },
+   {
+    "set": "grave-cross-wood",
+    "at": [
+     23.55,
+     11.4
+    ],
+    "turn": 3
+   },
+   {
+    "set": "headstone-carved",
+    "at": [
+     14.7,
+     21.3
+    ],
+    "turn": 0
+   },
+   {
+    "set": "headstone-round",
+    "at": [
+     28.1,
+     21.1
+    ],
+    "turn": 4
+   },
+   {
+    "set": "headstone-bevel",
+    "at": [
+     32.55,
+     21.2
+    ],
+    "turn": -3
+   },
+   {
+    "set": "headstone-cross",
+    "at": [
+     18.25,
+     30.2
+    ],
+    "turn": 2
+   },
+   {
+    "set": "grave-cross-wood",
+    "at": [
+     23.15,
+     30.2
+    ],
+    "turn": -5
+   },
+   {
+    "set": "headstone-carved",
+    "at": [
+     28.05,
+     30.3
+    ],
+    "turn": 3
+   },
+   {
+    "set": "headstone-round",
+    "at": [
+     32.75,
+     30.3
+    ],
+    "turn": 0
+   },
+   {
+    "set": "headstone-fallen",
+    "at": [
+     20.0,
+     10.45
+    ]
+   },
+   {
+    "set": "headstone-fallen",
+    "at": [
+     18.0,
+     20.45
+    ],
+    "turn": -20
+   },
+   {
+    "set": "headstone-fallen",
+    "at": [
+     23.0,
+     20.45
+    ],
+    "turn": 15
+   },
+   {
+    "set": "coffin-lid-split",
+    "at": [
+     20.4,
+     15.5
+    ]
+   },
+   {
+    "set": "coffin-lid-split",
+    "at": [
+     20.3,
+     23.0
+    ],
+    "turn": 70
+   },
+   {
+    "set": "coffin-lid-split",
+    "at": [
+     24.9,
+     22.2
+    ],
+    "turn": -30
+   },
+   {
+    "set": "old-yew",
+    "at": [
+     6.8,
+     29.8
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     2.5,
+     15.4
+    ],
+    "turn": 180
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     43.5,
+     15.4
+    ],
+    "turn": 180
+   },
+   {
+    "set": "varga-tomb",
+    "at": [
+     34.4,
+     3.0
+    ]
+   },
+   {
+    "set": "varga-tomb",
+    "at": [
+     34.4,
+     7.0
+    ]
+   },
+   {
+    "set": "varga-tomb",
+    "at": [
+     45.6,
+     3.0
+    ]
+   },
+   {
+    "set": "varga-tomb",
+    "at": [
+     45.6,
+     7.0
+    ]
+   },
+   {
+    "set": "sabine-coffin",
+    "at": [
+     40.0,
+     4.0
+    ]
+   },
+   {
+    "set": "crypt-candles",
+    "at": [
+     37.5,
+     2.5
+    ]
+   },
+   {
+    "set": "crypt-candles",
+    "at": [
+     42.5,
+     2.5
+    ]
+   },
+   {
+    "set": "crypt-candles",
+    "at": [
+     37.5,
+     7.5
+    ]
+   },
+   {
+    "set": "crypt-candles",
+    "at": [
+     42.5,
+     7.5
+    ]
+   },
+   {
+    "set": "crypt-urn",
+    "at": [
+     38.5,
+     13.5
+    ]
+   },
+   {
+    "set": "crypt-urn",
+    "at": [
+     41.5,
+     13.5
+    ]
+   },
+   {
+    "set": "grave-tools",
+    "at": [
+     44.2,
+     30.0
+    ],
+    "turn": -90,
+    "against": true
+   },
+   {
+    "set": "coffin-waiting",
+    "at": [
+     40.0,
+     28.5
+    ],
+    "turn": 90
+   }
+  ],
+  "items": []
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "id": "bed-blanket",
+ "about": "A rumpled wool blanket thrown over the bed, folds and all.",
+ "hides": false,
+ "blocks": false,
+ "size": [
+  1.2,
+  1.0
+ ],
+ "parts": [
+  {
+   "shape": "cone",
+   "size": [
+    0.62,
+    0.16,
+    28
+   ],
+   "crumple": 4.7,
+   "at": [
+    0,
+    0.5,
+    0
+   ],
+   "squash": [
+    1.2,
+    1,
+    1.5
+   ],
+   "tint": "#4a3550"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.3,
+    0.14,
+    28
+   ],
+   "crumple": 2.1,
+   "at": [
+    0.15,
+    0.56,
+    -0.35
+   ],
+   "squash": [
+    1.2,
+    1,
+    1
+   ],
+   "tint": "#55405c"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "karnholt-belfry",
+ "about": "The bell tower: a square tower of the church's grey stone with a steep pointed roof of slates.",
+ "walls": {
+  "piece": "wall-stone",
+  "tall": 4.4,
+  "tint": "#9aa2aa"
+ },
+ "roof": {
+  "kind": "hip",
+  "piece": "roof-slate",
+  "pitch": 60,
+  "overhang": 0.3,
+  "tile": 1.9,
+  "tint": "#7e8e64",
+  "max": 8
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

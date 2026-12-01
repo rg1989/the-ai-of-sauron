@@ -1,0 +1,606 @@
+{
+ "runaway-bestiary/folio": {
+  "file": "art/models/runaway-bestiary/folio.glb",
+  "front": 280,
+  "size": "small",
+  "tall": 0.75,
+  "moves": "fly",
+  "clips": [],
+  "bones": {},
+  "looks": "a big brown leather book with brass corners and loose, gold-edged pages, worried eyebrows and big round eyes on the cover, a red ribbon bookmark curled like a grand moustache, and little paper arms"
+ },
+ "runaway-bestiary/professor-barnaby-quillfeather": {
+  "file": "art/models/runaway-bestiary/professor-barnaby-quillfeather.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 0.9,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a tiny old gnome wizard with a white beard down to his knees, little round spectacles on a chain and a nose like a radish, a tall floppy blue hat with feathers in its band, a patched blue-and-green robe, a hankie pressed to his nose and an old notebook under one arm"
+ },
+ "runaway-bestiary/mayor-hollyhock-butterbun": {
+  "file": "art/models/runaway-bestiary/mayor-hollyhock-butterbun.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 0.9,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a round, rosy halfling with a crown of daisies and marigolds in her curls, a chain of office made of tiny trophies, an embroidered green coat, a striped skirt and buckled shoes, and a huge pair of ceremonial scissors in one hand"
+ },
+ "runaway-bestiary/granny-bramblewick": {
+  "file": "art/models/runaway-bestiary/granny-bramblewick.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.9,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a bent old woman with little spectacles under a straw beekeeper's hat and veil, a patched shawl, a lumpy layered skirt and an apron with balls of wool in its pockets, knitting a striped scarf on two needles"
+ },
+ "runaway-bestiary/maple-crumbsworth": {
+  "file": "art/models/runaway-bestiary/maple-crumbsworth.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.05,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a tall, floury baker in a white cap, a long white apron and a patched dress, sleeves rolled to the elbow, one hand on her hip and a rolling pin resting on her shoulder in the other"
+ },
+ "runaway-bestiary/nib": {
+  "file": "art/models/runaway-bestiary/nib.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a small rust-red kobold with big ears and little horns, round green-glass goggles made from two bottle bottoms over his eyes, a yellow-and-blue patched waistcoat with one big shiny button on it, a clipboard hanging from his belt beside a fork and a spoon, and a quill tucked behind one ear"
+ },
+ "runaway-bestiary/gorp": {
+  "file": "art/models/runaway-bestiary/gorp.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "hide": [
+   {
+    "from": [0.26, 0.398, 0.58],
+    "to": [0.267, 0.224, 0.596],
+    "radius": 0.2,
+    "what": "the pie baked onto his right palm: he holds a pie prop there instead, which a hit can drop (measured from the mesh: tin and crust above the fingertips)"
+   }
+  ],
+  "looks": "a cheerful rust-red kobold in a patched apron, a wicker basket of pies strapped on his back, a spoon and a ladle hanging from his belt"
+ },
+ "runaway-bestiary/grand-pie": {
+  "file": "art/models/runaway-bestiary/grand-pie.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 0.75,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a magnificent lattice pie heaped with berries on a white cake stand, with a grin full of sharp teeth and a long pink tongue"
+ },
+ "runaway-bestiary/sprocket": {
+  "file": "art/models/runaway-bestiary/sprocket.rigged.glb",
+  "front": 270,
+  "size": "tiny",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a cat-sized copper-red little dragon with big golden eyes, bat wings and a stinging tail, a small satchel on a strap, clutching a shiny brass pocket watch"
+ },
+ "runaway-bestiary/forewoman-gilda-copperkettle": {
+  "file": "art/models/runaway-bestiary/forewoman-gilda-copperkettle.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.8,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a square dwarf in a miner's helmet with a lamp, her braided red beard tucked into her belt, a leather apron with a pocket of papers, a ring of keys at her belt, leaning on a pickaxe"
+ },
+ "runaway-bestiary/snikk": {
+  "file": "art/models/runaway-bestiary/snikk.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a small green-scaled kobold with big ears, an upside-down teacup on his head like a crown, a waistcoat knitted from a striped sock, ragged shorts and boots, a rolled contract in one hand and a little bell and keys on his belt"
+ },
+ "runaway-bestiary/fizzwick": {
+  "file": "art/models/runaway-bestiary/fizzwick.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a twitchy rust-red kobold in a short teal coat and a ragged kilt, a small abacus hanging from her belt"
+ },
+ "runaway-bestiary/nubbin": {
+  "file": "art/models/runaway-bestiary/nubbin.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 0.85,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "the smallest rust-red kobold, in a big patched green hat with a peak, far too big for him, and an orange intern's vest with a name badge"
+ },
+ "runaway-bestiary/wobbler": {
+  "file": "art/models/runaway-bestiary/wobbler.glb",
+  "front": 270,
+  "size": "large",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a big cube of pale green see-through jelly with a happy face, a crank, a bottle-cap crown, a boot, a teapot, a love letter and a very surprised fish floating inside it"
+ },
+ "runaway-bestiary/huffington": {
+  "file": "art/models/runaway-bestiary/huffington.rigged.glb",
+  "front": 255,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "fly",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a chubby little man made of white steam with a huge curled moustache of vapour, small bat wings and a teal tailcoat with brass buttons and cuffs, floating in the air"
+ },
+ "creatures/giant-badger": {
+  "file": "art/models/creatures/giant-badger.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 0.75,
+  "moves": "walk",
+  "clips": ["walk"],
+  "bones": {"head": "tripo::Head_1", "back": "tripo::Spine_2"},
+  "looks": "a badger as big as a wolf, with a black-and-white striped face, a stocky grey body and big digging claws"
+ },
+ "creatures/kobold": {
+  "file": "art/models/creatures/kobold.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a small rust-red kobold in a ragged green tunic, a dagger at his belt and a sling dangling from one hand"
+ },
+ "creatures/mimic": {
+  "file": "art/models/creatures/mimic.glb",
+  "front": 285,
+  "size": "medium",
+  "tall": 0.8,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a wooden treasure chest with brass corners, its lid open like a mouth full of teeth, eyes inside and a long pink tongue"
+ },
+ "creatures/pseudodragon": {
+  "file": "art/models/creatures/pseudodragon.glb",
+  "front": 285,
+  "size": "tiny",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a cat-sized copper dragon with big golden eyes, bat wings and a curling tail with a sting"
+ },
+ "creatures/gelatinous-cube": {
+  "file": "art/models/creatures/gelatinous-cube.glb",
+  "front": 300,
+  "size": "large",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "looks": "a big cube of murky green jelly with a sword, a boot, a skull, bones and gold coins floating inside it"
+ },
+ "creatures/steam-mephit": {
+  "file": "art/models/creatures/steam-mephit.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "fly",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a chubby, scowling imp of white steam and boiling water with puffy cloud wings and droplets all over"
+ },
+ "runaway-bestiary/dottie-ironmuffin": {
+  "file": "art/models/runaway-bestiary/dottie-ironmuffin.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.8,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "offsets": {"right": [0.15, 0.48, 0.14], "left": [0.19, 0.47, 0.15]},
+  "looks": "a sturdy dwarf woman with braided red hair, in steel plate over chain mail, an iron pie in one hand and a smith's hammer at her belt"
+ },
+ "runaway-bestiary/tansy-tumbletoe": {
+  "file": "art/models/runaway-bestiary/tansy-tumbletoe.rigged.glb",
+  "front": 245,
+  "size": "small",
+  "tall": 0.82,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a small halfling woman with curly red hair and pointed ears, in dark leather with straps and pouches, a lockpick in one hand and a padlock in the other, keys and thank-you notes at her belt"
+ },
+ "runaway-bestiary/ozzie-puddlegum": {
+  "file": "art/models/runaway-bestiary/ozzie-puddlegum.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 0.82,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "offsets": {"right": [-0.17, 0.5, 0.05], "left": [0.03, 0.6, 0.15]},
+  "looks": "a young gnome with messy brown hair and round spectacles, in a blue robe with silver stars, a toad on his shoulder, a fat book hugged to his chest and a scroll at his belt"
+ },
+ "runaway-bestiary/sister-marigold-sunbeam": {
+  "file": "art/models/runaway-bestiary/sister-marigold-sunbeam.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "offsets": {"right": [-0.26, 0.72, 0.08], "left": [0.28, 0.4, 0.05]},
+  "looks": "a smiling woman in a white-and-gold robe and hood stitched with suns and wheat, a golden sash, and a basket of bread and wheat on one arm"
+ },
+ "runaway-bestiary/roman": {
+  "file": "art/models/runaway-bestiary/roman.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "hide": [
+   {
+    "from": [0.021, 0.977, -0.371],
+    "to": [-0.308, -0.527, 0.371],
+    "radius": 0.038,
+    "end": 0.12,
+    "end_radius": 0.075,
+    "what": "the staff on his back: he holds his quarterstaff in his hand (web/js/board3d/gear/)"
+   }
+  ],
+  "looks": "a tall, slim half-elf with long dark hair and thin gold-rimmed spectacles, a long forest-green coat embroidered with gold, sleeves rolled over tattooed forearms, a dark shirt with little white palm trees and a spellbook at his hip"
+ },
+ "runaway-bestiary/nina": {
+  "file": "art/models/runaway-bestiary/nina.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.95,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack", "hit", "fall"],
+  "bones": {"right": "R_Hand", "left": "L_Hand", "head": "Head", "back": "Spine02"},
+  "looks": "a slender elf with long wavy honey-brown hair, a long deep-green gown with small gold flowers, a short rose-and-gold cape, and a lute slung on her back"
+ },
+ "runaway-bestiary/krug-fernhollow": {
+  "file": "art/models/runaway-bestiary/krug-fernhollow.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 1.08,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack"],
+  "bones": {
+   "right": "CC_Base_R_Hand_072",
+   "left": "CC_Base_L_Hand_055",
+   "head": "CC_Base_Head_039",
+   "back": "CC_Base_Spine02_036"
+  },
+  "looks": "a big, broad half-orc with grey-green skin, short black hair and two small tusks, a green tunic under a brown leather jerkin with one shoulder guard, a belt of pouches with a pink potion bottle and a rolled map, and a wooden club strapped across his back"
+ },
+ "runaway-bestiary/vex-brimbuckle": {
+  "file": "art/models/runaway-bestiary/vex-brimbuckle.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack"],
+  "bones": {
+   "right": "CC_Base_R_Hand_072",
+   "left": "CC_Base_L_Hand_055",
+   "head": "CC_Base_Head_039",
+   "back": "CC_Base_Spine02_036"
+  },
+  "looks": "a red-skinned tiefling with big curled grey ram's horns, spiky black hair, a pointed black beard and glowing golden eyes, in a long wine-red coat with ragged tails, a dark leather mantle, crossed straps, a wide buckled belt and leather bracers"
+ },
+ "runaway-bestiary/rue-cinderwhistle": {
+  "file": "art/models/runaway-bestiary/rue-cinderwhistle.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack"],
+  "bones": {
+   "right": "CC_Base_R_Hand_072",
+   "left": "CC_Base_L_Hand_055",
+   "head": "CC_Base_Head_039",
+   "back": "CC_Base_Spine02_036"
+  },
+  "looks": "a red-skinned tiefling woman with big curled grey ram's horns, long straight black hair, glowing golden eyes and a long red tail, in a long wine-red coat with ragged tails, a dark leather mantle, crossed straps, a wide buckled belt and leather bracers"
+ },
+ "runaway-bestiary/pyrrick-kettlescale": {
+  "file": "art/models/runaway-bestiary/pyrrick-kettlescale.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 1.08,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack"],
+  "bones": {
+   "right": "CC_Base_R_Hand_072",
+   "left": "CC_Base_L_Hand_055",
+   "head": "CC_Base_Head_039",
+   "back": "CC_Base_Spine02_036"
+  },
+  "looks": "a dragonborn with a grey-green scaly dragon's head, swept-back horns, a finned crest and golden eyes, in ember-orange plate armour with dark red trim, a white hankie tucked in his belt and a long scaly tail"
+ },
+ "runaway-bestiary/nettle-quickpocket": {
+  "file": "art/models/runaway-bestiary/nettle-quickpocket.rigged.glb",
+  "front": 0,
+  "size": "small",
+  "tall": 0.82,
+  "moves": "walk",
+  "clips": ["idle", "walk", "attack"],
+  "bones": {
+   "right": "CC_Base_R_Hand_072",
+   "left": "CC_Base_L_Hand_055",
+   "head": "CC_Base_Head_039",
+   "back": "CC_Base_Spine02_036"
+  },
+  "looks": "a small green goblin woman with long pointed ears, two thick braids and a brown hood, in a ragged leather tunic with a small knife at her belt, leather bracers and wrapped boots"
+ },
+ "karnholt-vale/lord": {
+  "file": "art/models/karnholt-vale/lord.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.1,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a tall, lean, pale man of about forty with dark hair combed back and a cold, calm face, in a fitted black coat patterned with deep red brocade that ends at the middle of the thigh, a dark buttoned waistcoat, a white neckcloth, black breeches and tall black riding boots"
+ },
+ "karnholt-vale/ilona": {
+  "file": "art/models/karnholt-vale/ilona.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a slim, pale young woman with long light-brown hair in a thick braid over one shoulder, in a white linen blouse with full sleeves pushed up to the elbows, a laced dark green bodice, a dark green-grey skirt to just below the knee, dark stockings and short brown leather boots"
+ },
+ "karnholt-vale/risen-dead": {
+  "file": "art/models/karnholt-vale/risen-dead.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a gaunt dead man with grey, sunken skin and thin, wild grey hair, barefoot, in a torn, earth-stained pale linen shirt that hangs to the hip and ragged dark breeches torn off below the knee"
+ },
+ "karnholt-vale/tobias": {
+  "file": "art/models/karnholt-vale/tobias.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a broad, grey-haired man of about sixty with a short grey beard and a stern, lined face, in an open dark brown wool coat that ends at the hip, a dark red waistcoat, a heavy iron chain over his chest, grey breeches and worn black boots to the calf"
+ },
+ "karnholt-vale/abram": {
+  "file": "art/models/karnholt-vale/abram.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a lean, weathered old man with white stubble and a hard face under a battered, wide-brimmed dark hat, in a short brown leather jerkin over a grey shirt with rolled sleeves, a wide belt with pouches and three sharpened wooden stakes hanging from it, dark breeches and tall worn boots"
+ },
+ "karnholt-vale/risen-pale": {
+  "of": "karnholt-vale/risen-dead",
+  "tall": 0.92,
+  "tint": "#d4e0ee",
+  "looks": "a small, gaunt dead man with cold blue-grey skin and thin, wild hair, barefoot, in a torn grey linen shirt that hangs to the hip and ragged dark breeches torn off below the knee"
+ },
+ "karnholt-vale/grave-brute": {
+  "of": "karnholt-vale/risen-dead",
+  "tall": 1.3,
+  "tint": "#806a56",
+  "looks": "a huge dead man, far taller than a living one, dark with grave earth from his wild hair to his bare feet, gaunt-faced, in a torn, earth-brown linen shirt that hangs to the hip and ragged dark breeches torn off below the knee"
+ },
+ "karnholt-vale/emeric": {
+  "file": "art/models/karnholt-vale/emeric.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a thin, hollow-eyed man of about forty-five with untidy dark hair going grey and stubble, in a long black cassock with a white neckcloth at the collar, a small wooden cross on a cord on his chest, dark breeches and worn black boots"
+ },
+ "karnholt-vale/marta": {
+  "file": "art/models/karnholt-vale/marta.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.9,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a small, wiry old woman with a weathered brown face and white hair under a dark headscarf tied at the back, in a patched grey wool coat that ends at the hip, a long brown leather apron, fingerless wool mitts, dark trousers and heavy muddy boots"
+ },
+ "karnholt-vale/pell": {
+  "file": "art/models/karnholt-vale/pell.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a thin young man with lank, pale blond hair and a nervous half smile, in a shabby brown coat too short for him, a ragged grey scarf round his neck, a grubby shirt tied with a cord, patched grey breeches torn below the knee, mismatched stockings, one pale and one dark, and worn black shoes"
+ },
+ "karnholt-vale/dorka": {
+  "file": "art/models/karnholt-vale/dorka.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a strong, broad-shouldered woman of about thirty-five with warm brown hair pinned up in a bun and flushed cheeks, in a cream blouse with sleeves rolled to the elbow, a laced rust-red bodice, a worn cream apron, a long dark green-grey skirt to the calf, grey stockings and brown shoes"
+ },
+ "karnholt-vale/sabine": {
+  "file": "art/models/karnholt-vale/sabine.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a beautiful, very pale woman of about thirty with long black hair worn loose and dark red lips, in a fitted crimson riding coat trimmed with dark braid that ends at the middle of the thigh, white lace at her throat and cuffs, a black ribbon choker, black breeches and tall black boots"
+ },
+ "karnholt-vale/luca": {
+  "file": "art/models/karnholt-vale/luca.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.05,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack"
+  ],
+  "bones": {
+   "right": "mixamorig:RightHand",
+   "left": "mixamorig:LeftHand",
+   "head": "mixamorig:Head",
+   "back": "mixamorig:Spine2"
+  },
+  "looks": "a tall young officer with short brown hair and a clean-shaven, earnest face, in a dark blue uniform coat with white facings and rows of brass buttons that ends at the hip, a pale cross-belt over one shoulder, pale grey breeches and black boots to the knee"
+ },
+ "karnholt-vale/wolf": {
+  "file": "art/models/karnholt-vale/wolf.rigged.glb",
+  "front": 0,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "walk"
+  ],
+  "bones": {
+   "head": "tripo::Head_1",
+   "back": "tripo::Spine_2"
+  },
+  "looks": "a lean grey mountain wolf with a thick ruff, a pale belly and old scars on its flank"
+ },
+ "karnholt-vale/pack-leader": {
+  "of": "karnholt-vale/wolf",
+  "size": "medium",
+  "tall": 1.25,
+  "tint": "#8a8690",
+  "looks": "a big dark grey-brown wolf, larger and heavier than the others, with old scars on its flank"
+ }
+}

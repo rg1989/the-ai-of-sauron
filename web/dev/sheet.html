@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hero windows (dev)</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/hud.css" />
+    <link rel="stylesheet" href="/css/hud-corner.css" />
+    <link rel="stylesheet" href="/css/overlays.css" />
+    <link rel="stylesheet" href="/css/heroes.css" />
+    <link rel="stylesheet" href="/css/heroes-cards.css" />
+    <link rel="stylesheet" href="/css/heroes-rest.css" />
+    <link rel="stylesheet" href="/css/heroes-sheet.css" />
+    <link rel="stylesheet" href="/css/heroes-gear.css" />
+    <link rel="stylesheet" href="/css/heroes-spells.css" />
+    <link rel="stylesheet" href="/css/heroes-inventory.css" />
+    <style>
+      body {
+        background: radial-gradient(ellipse at 40% 40%, #3a3a2a, #12100c 70%);
+      }
+    </style>
+  </head>
+  <body data-phase="play" data-view="play">
+    <!--
+      The character sheet and the inventory (docs/heroes.md section 6) on the hero fixtures (web/dev/fixtures/heroes.js),
+      with a fake gear server (sheet-server.js). This screen is Ana, the host: Roman and Dottie are hers, she covers
+      Nettle, Nina is Sam's (no controls). Query: hero (roman, dottie-ironmuffin, nettle-quickpocket, nina), view
+      (sheet, inventory), fight=1 (body armour refused), state=real (a snapshot the server wrote, see
+      docs/notes/hero-windows.md). C and I work as in the game; a party card opens a sheet.
+      window.sheetDev: {windows, state, server, open(hero, view), ready}
+    -->
+    <section id="hud">
+      <div id="party" class="panel-free"></div>
+    </section>
+    <div id="heroWindow" hidden></div>
+    <div id="toasts"></div>
+    <script type="module">
+      import { heroState, ME } from "./fixtures/heroes.js";
+      import { makeSheetServer } from "./sheet-server.js";
+      import { makeHeroWindows } from "../js/ui/heroes/hero-window.js";
+      import { wirePartyClicks } from "../js/ui/heroes/party-click.js";
+      import { renderParty } from "../js/ui/party.js";
+      import { partyCards, portraitOf } from "../js/ui/seats.js";
+      import { toast } from "../js/ui/toast.js";
+
+      const query = new URLSearchParams(location.search);
+      // ?state=real: a snapshot the server wrote (fixtures/real-snapshot.json, docs/notes/hero-windows.md); every
+      // seat but the second becomes mine
+      async function realState() {
+        const real = await (await fetch("./fixtures/real-snapshot.json", { cache: "no-store" })).json();
+        real.host = ME;
+        real.seats.forEach((s, i) => (s.played_by = i === 1 ? "sam" : ME));
+        return real;
+      }
+      const state = query.get("state") === "real" ? await realState() : heroState();
+      const party = document.getElementById("party");
+      const paintParty = () => renderParty(party, partyCards(state, ME), (id) => id.replace(/-/g, " "));
+      const server = makeSheetServer(state, (next) => {
+        paintParty();
+        windows.render(next);
+      });
+      server.fight = query.get("fight") === "1";
+      const windows = makeHeroWindows({
+        root: document.getElementById("heroWindow"),
+        latest: () => state,
+        meId: () => ME,
+        post: server.post,
+        toast,
+        portraitOf,
+        canOpen: () => true,
+        heroForKeys: () => "roman",
+      });
+      wirePartyClicks(party, (hero) => windows.open(hero, "sheet"));
+      paintParty();
+      if (query.get("hero")) windows.open(query.get("hero"), query.get("view") || "sheet");
+      window.sheetDev = { windows, state, server, open: windows.open, ready: true };
+    </script>
+  </body>
+</html>

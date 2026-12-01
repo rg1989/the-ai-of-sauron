@@ -1,0 +1,11 @@
+{
+ "id": "shed",
+ "about": "A plank shed with a low shingle roof: a winch house, a tool store.",
+ "walls": {"piece": "wall-plank", "tall": 1.9},
+ "roof": {"kind": "hip", "piece": "roof-shingle", "pitch": 30, "overhang": 0.25, "tile": 1.6, "tint": "#ffffff", "max": 2.4},
+ "door": "door-round",
+ "window": "window-shutter",
+ "dress": false,
+ "posts": "#4a2f1c",
+ "chimney": false
+}

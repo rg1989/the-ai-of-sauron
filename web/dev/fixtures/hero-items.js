@@ -1,0 +1,198 @@
+// The items of the hero fixtures (web/dev/sheet.html, tests/js/heroes-*.test.mjs), in the shape of docs/heroes.md
+// section 2: {item, skin, name, kind, icon, lines, weight, slots}. The numbers are the SRD 5.2.1's; each skin is
+// the item's default skin in content/catalog/items.json.
+//
+//   item(id, slots?) -> a fresh copy of that item, `slots` where this hero may put it now (default: its own)
+
+const HANDS = ["right", "left"];
+
+const ITEMS = {
+  "quarterstaff": {
+    skin: "staff-wizard",
+    name: "Quarterstaff",
+    kind: "weapon",
+    icon: "it-staff",
+    lines: ["1d6 bludgeoning", "Simple melee weapon", "Versatile (1d8) · Topple"],
+    weight: 4,
+    slots: HANDS,
+  },
+  "dagger": {
+    skin: "dagger-steel",
+    name: "Dagger",
+    kind: "weapon",
+    icon: "it-dagger",
+    lines: ["1d4 piercing", "Simple melee weapon", "Finesse · Light · Thrown (4/12) · Nick"],
+    weight: 1,
+    slots: HANDS,
+  },
+  "longsword": {
+    skin: "longsword-paladin",
+    name: "Longsword",
+    kind: "weapon",
+    icon: "sword",
+    lines: ["1d8 slashing", "Martial melee weapon", "Versatile (1d10) · Sap"],
+    weight: 3,
+    slots: HANDS,
+  },
+  "shortsword": {
+    skin: "shortsword-rogue",
+    name: "Shortsword",
+    kind: "weapon",
+    icon: "sword",
+    lines: ["1d6 piercing", "Martial melee weapon", "Finesse · Light · Vex"],
+    weight: 2,
+    slots: HANDS,
+  },
+  "javelin": {
+    skin: "javelin-light",
+    name: "Javelin",
+    kind: "weapon",
+    icon: "bow",
+    lines: ["1d6 piercing", "Simple melee weapon", "Thrown (6/24) · Slow"],
+    weight: 2,
+    slots: HANDS,
+  },
+  "shortbow": {
+    skin: "shortbow-rogue",
+    name: "Shortbow",
+    kind: "weapon",
+    icon: "bow",
+    lines: ["1d6 piercing", "Simple ranged weapon", "Ammunition (16/64) · Two-Handed · Vex"],
+    weight: 2,
+    slots: ["right"],
+  },
+  "shield": {
+    skin: "shield-paladin",
+    name: "Shield",
+    kind: "shield",
+    icon: "it-shield",
+    lines: ["+2 AC", "Shield", "Takes an action to don or doff"],
+    weight: 6,
+    slots: ["left"],
+  },
+  "chain-mail": {
+    skin: "on-model",
+    name: "Chain Mail",
+    kind: "armour",
+    icon: "it-plate",
+    lines: ["AC 16", "Heavy armour · Strength 13", "Disadvantage on Stealth"],
+    weight: 55,
+    slots: ["body"],
+  },
+  "chain-shirt": {
+    skin: "on-model",
+    name: "Chain Shirt",
+    kind: "armour",
+    icon: "it-plate",
+    lines: ["AC 13 + Dex (max 2)", "Medium armour"],
+    weight: 20,
+    slots: ["body"],
+  },
+  "leather-armor": {
+    skin: "on-model",
+    name: "Leather Armour",
+    kind: "armour",
+    icon: "it-leather",
+    lines: ["AC 11 + Dex", "Light armour"],
+    weight: 10,
+    slots: ["body"],
+  },
+  "spellbook": {
+    skin: null,
+    name: "Spellbook",
+    kind: "thing",
+    icon: "spellbook",
+    lines: ["The wizard's spells, written in a leather-bound book"],
+    weight: 3,
+    slots: [],
+  },
+  "potion-of-healing": {
+    skin: null,
+    name: "Potion of Healing",
+    kind: "thing",
+    icon: "potion",
+    lines: ["Drink it: regain 2d4 + 2 hit points", "A bonus action"],
+    weight: 0.5,
+    slots: ["right", "left"],
+  },
+  "thieves-tools": {
+    skin: null,
+    name: "Thieves' Tools",
+    kind: "thing",
+    icon: null,
+    lines: ["Picks and files for locks and traps"],
+    weight: 1,
+    slots: [],
+  },
+  "rope": {
+    skin: null,
+    name: "Rope",
+    kind: "thing",
+    icon: "skill-athletics",
+    lines: ["50 feet of hempen rope"],
+    weight: 5,
+    slots: ["right", "left"],
+  },
+  "rations": {
+    skin: null,
+    name: "Rations",
+    kind: "thing",
+    icon: "skill-survival",
+    lines: ["Dry food for a day"],
+    weight: 2,
+    slots: [],
+  },
+  "torch": {
+    skin: null,
+    name: "Torch",
+    kind: "thing",
+    icon: "skill-survival",
+    lines: ["Burns for an hour: bright light 4 squares around"],
+    weight: 1,
+    slots: ["right", "left"],
+  },
+  "lute": {
+    skin: null,
+    name: "Lute",
+    kind: "thing",
+    icon: "skill-performance",
+    lines: ["A musical instrument, and a bard's spellcasting focus"],
+    weight: 2,
+    slots: ["right", "left"],
+  },
+  "holy-symbol": {
+    skin: null,
+    name: "Holy Symbol",
+    kind: "thing",
+    icon: "it-holy",
+    lines: ["An amulet with the sun of Lathander"],
+    weight: 1,
+    slots: [],
+  },
+  "shiny-button": {
+    skin: "button-brass",
+    name: "Shiny Button",
+    kind: "thing",
+    icon: null,
+    lines: ["A brass button that catches the light"],
+    weight: 0,
+    slots: ["right", "left"],
+  },
+  "pie": {
+    skin: "pie-berry",
+    name: "Berry Pie",
+    kind: "thing",
+    icon: null,
+    lines: ["Still warm"],
+    weight: 1,
+    slots: ["right", "left"],
+  },
+};
+
+export function item(id, slots = null) {
+  const found = ITEMS[id];
+  if (!found) throw new Error(`no fixture item "${id}"`);
+  const copy = JSON.parse(JSON.stringify({ item: id, ...found }));
+  if (slots) copy.slots = slots;
+  return copy;
+}

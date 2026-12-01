@@ -1,0 +1,23 @@
+{
+ "id": "crypt-urn",
+ "about": "A stone urn of old ashes on the crypt floor.",
+ "size": [
+  0.45,
+  0.45
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/urn-round.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.8,
+   "grey": 1,
+   "tint": "#6f6e6b"
+  }
+ ]
+}

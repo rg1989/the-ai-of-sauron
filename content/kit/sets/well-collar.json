@@ -1,0 +1,13 @@
+{
+ "id": "well-collar",
+ "about": "The round shaft of well stones over the ladder (set well-ladder): it comes down out of the cave's rock to the ladder's top and ends in a low lip flush with the rock's top, where the daylight shows. It leans on the rock: where the rock sinks out of the camera's way it is pressed down with it (rock-sunk.js).",
+ "size": [0.6, 0.6],
+ "blocks": false,
+ "hides": false,
+ "withRock": true,
+ "parts": [
+  {"shape": "ring", "size": [0.44, 0.33, 0.2, 28], "at": [0, 1.56, -0.828], "paint": "wall-stone", "paintTall": 1.2, "tint": "#cfc8bc"},
+  {"shape": "ring", "size": [0.47, 0.31, 0.03, 28], "at": [0, 1.76, -0.828], "paint": "wall-stone", "paintTall": 1.2, "tint": "#e2dccf"}
+ ],
+ "leansOn": [0, -0.828]
+}

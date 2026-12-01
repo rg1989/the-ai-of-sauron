@@ -1,0 +1,243 @@
+/* The level-up card (web/js/ui/heroes/levelup.js; the old game's .lvl-card) over everything but the toasts, the
+   generic picker (picker.js) it and the sheet share, the sheet's rest at its top (sheet-rest.js) and the head's
+   Level up button. */
+
+#levelUp {
+  position: fixed;
+  inset: 0;
+  z-index: 19;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--gutter);
+  pointer-events: none;
+}
+
+#levelUp[hidden] {
+  display: none;
+}
+
+.lv-card {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(620px, 100%);
+  max-height: calc(100vh - 2 * var(--gutter));
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 164, 65, 0.45) transparent;
+  padding: 20px 26px 0;
+  border-radius: 18px;
+  text-align: center;
+  color: var(--text);
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 214, 110, 0.22), transparent 60%),
+    linear-gradient(180deg, rgba(34, 26, 16, 0.98), rgba(14, 11, 8, 0.98));
+  border: 1px solid var(--gold-bright);
+  box-shadow:
+    0 0 0 1px rgba(242, 194, 90, 0.35),
+    0 0 60px rgba(242, 194, 90, 0.35),
+    0 30px 90px rgba(0, 0, 0, 0.8);
+  animation: lv-in 0.45s cubic-bezier(0.2, 1.3, 0.4, 1) both;
+}
+
+@keyframes lv-in {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(18px);
+  }
+}
+
+.lv-kicker {
+  font: 600 13px var(--display);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold-pale);
+}
+
+.lv-num {
+  font: 700 64px/1 var(--display);
+  color: var(--gold-bright);
+  text-shadow: 0 0 26px rgba(242, 194, 90, 0.65);
+}
+
+.lv-card h3 {
+  margin: 2px 0 8px;
+  font: 600 22px var(--display);
+  color: #f6ead2;
+}
+
+.lv-gains {
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+  font: 16px/1.45 var(--serif);
+  color: #e3d5bb;
+}
+
+.lv-gains li::before {
+  content: "✦ ";
+  color: var(--gold);
+}
+
+.lv-who {
+  margin: 6px 0 10px;
+  font: italic 15px var(--serif);
+  color: var(--muted);
+}
+
+.lv-picks {
+  width: 100%;
+  text-align: left;
+}
+
+.lv-msg {
+  flex: 1;
+  margin: 0;
+  align-self: center;
+  text-align: left;
+  font: italic 15px var(--serif);
+  color: #ffb3a0;
+}
+
+.lv-msg:empty {
+  display: none;
+}
+
+/* the buttons stay in sight at the card's foot while a long list of picks scrolls */
+.lv-buttons {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  width: calc(100% + 52px);
+  margin: 12px -26px 0;
+  padding: 10px 26px 16px;
+  background: linear-gradient(180deg, rgba(14, 11, 8, 0.85), rgba(14, 11, 8, 0.98) 40%);
+  border-top: 1px solid rgba(217, 164, 65, 0.2);
+}
+
+.lv-go {
+  margin: 4px 0 18px;
+}
+
+/* ---- the picker */
+.pk-pick {
+  margin-top: 12px;
+}
+
+.pk-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.25);
+  padding-bottom: 4px;
+}
+
+.pk-head h5 {
+  margin: 0;
+  font: 600 15px var(--display);
+  letter-spacing: 0.06em;
+  color: var(--gold-pale);
+}
+
+.pk-progress {
+  font: italic 14px var(--serif);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.pk-head.done .pk-progress {
+  color: var(--good);
+}
+
+.pk-text {
+  margin: 6px 0 8px;
+  font: 14px/1.35 var(--serif);
+  color: #c9b796;
+}
+
+.pk-opts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 8px;
+}
+
+.pk-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  text-align: left;
+  border: 1px solid rgba(217, 164, 65, 0.3);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.pk-opt b {
+  font: 600 15px var(--serif);
+  color: #f1e3c4;
+}
+
+.pk-opt small {
+  font: 13px/1.3 var(--serif);
+  color: #bfae90;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pk-opt:hover {
+  border-color: var(--line-strong);
+}
+
+.pk-opt.on {
+  border-color: var(--gold-bright);
+  background: rgba(242, 194, 90, 0.16);
+  box-shadow: inset 0 0 0 1px rgba(242, 194, 90, 0.5);
+}
+
+.pk-rows {
+  display: grid;
+  gap: 4px;
+}
+
+.pk-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto 3ch auto;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font: 15px var(--serif);
+}
+
+.pk-row.on {
+  background: rgba(242, 194, 90, 0.12);
+}
+
+.pk-row small {
+  color: var(--muted);
+}
+
+.pk-step {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  font-size: 18px;
+}
+
+.pk-step:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pk-n {
+  text-align: center;
+  font: 600 16px var(--display);
+  color: var(--gold-pale);
+}

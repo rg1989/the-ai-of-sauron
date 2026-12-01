@@ -1,0 +1,11 @@
+{
+ "id": "palisade",
+ "about": "A wall of rough planks with a flat top and no roof: a partition in a mine, a fence, a hoarding.",
+ "walls": {"piece": "wall-plank", "tall": 1.0},
+ "roof": null,
+ "cap": "#6b4a2c",
+ "door": null,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

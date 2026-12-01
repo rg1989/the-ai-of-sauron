@@ -1,0 +1,81 @@
+{
+ "id": "stall-books",
+ "about": "A bookseller's and potter's cart: rows and stacks of books on the counter, big pots and a crate beside it.",
+ "hides": false,
+ "cut": true,
+ "size": [
+  4.4,
+  1.6
+ ],
+ "parts": [
+  {
+   "model": "props/Stall_Cart_Empty.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "without": [
+    "MI_Trim_Metal"
+   ]
+  },
+  {
+   "model": "props/BookGroup_Medium_1.gltf",
+   "at": [
+    -0.25,
+    0.84,
+    0.1
+   ]
+  },
+  {
+   "model": "props/Book_Stack_1.gltf",
+   "at": [
+    0.6,
+    0.84,
+    0.15
+   ],
+   "turn": 25
+  },
+  {
+   "model": "props/Book_Stack_2.gltf",
+   "at": [
+    0.2,
+    1.12,
+    -0.2
+   ]
+  },
+  {
+   "model": "props/BookGroup_Small_1.gltf",
+   "at": [
+    -0.45,
+    1.12,
+    -0.2
+   ]
+  },
+  {
+   "model": "props/Vase_2.gltf",
+   "at": [
+    1.45,
+    0,
+    0.25
+   ]
+  },
+  {
+   "model": "props/Vase_4.gltf",
+   "at": [
+    1.9,
+    0,
+    -0.1
+   ]
+  },
+  {
+   "model": "props/Crate_Wooden.gltf",
+   "at": [
+    1.6,
+    0,
+    -0.55
+   ],
+   "scale": 0.6
+  }
+ ]
+}

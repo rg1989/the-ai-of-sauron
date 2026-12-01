@@ -1,0 +1,13 @@
+{
+ "id": "crystal-giant",
+ "about": "A crystal taller than a hero, humming softly.",
+ "hides": true,
+ "size": [1.2, 1.2],
+ "parts": [
+  {"model": "cropots-crystals/crystal_26.glb", "at": [-0.044, 0.0, 0.025], "scale": 0.42, "tint": "#a9dcff", "emit": 0.5, "bright": 0.55},
+  {"model": "cropots-crystals/crystal_25.glb", "at": [0.554, 0.407, 0.296], "scale": 0.12, "tint": "#c9b6ff", "emit": 0.5, "bright": 0.55}
+ ],
+ "glows": [
+  {"at": [0, 0.95, 0], "colour": "#8fd0ff", "size": 3.2}
+ ]
+}

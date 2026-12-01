@@ -1,0 +1,224 @@
+{
+ "barbarian": {
+  "label": "Barbarian",
+  "text": "Raging warrior who shrugs off blows.",
+  "hd": 12,
+  "prio": "str con dex wis cha int",
+  "saves": ["str", "con"],
+  "skills": {"count": 2, "from": ["animal_handling", "athletics", "intimidation", "nature", "perception", "survival"]},
+  "armor": ["light", "medium", "shield"],
+  "weapons": ["simple", "martial"],
+  "tools": [],
+  "mastery": {"count": 2, "from": "melee"},
+  "kit": ["greataxe", "handaxes", "explorer's pack"],
+  "cantrips": [],
+  "default": {"background": "soldier", "skills": ["perception", "survival"], "mastery": ["greataxe", "handaxe"]},
+  "levels": {"1": [
+   {"id": "rage", "label": "Rage", "code": true, "action": "bonus", "uses": {"n": 2, "long": "all", "short": 1}, "damage": 2, "text": "Bonus action, not in heavy armour: +2 damage on Strength attacks, resistance to bludgeoning, piercing and slashing damage, and advantage on Strength checks and saves. It lasts while you keep attacking, 10 minutes at most."},
+   {"id": "unarmored-defense", "label": "Unarmored Defense", "code": true, "text": "With no armour, your AC is 10 + your Dexterity and Constitution modifiers. A shield still counts."},
+   {"id": "weapon-mastery", "label": "Weapon Mastery", "text": "You use the mastery property of two kinds of melee weapon that you choose. Topple and Cleave are not in play yet."}]}
+ },
+ "bard": {
+  "spellcasting": {"ability": "cha", "cantrips": {"1": 2, "4": 3}, "prepared": {"1": 4, "2": 5, "3": 6, "4": 7}, "slots": {"1": {"1": 2}, "2": {"1": 3}, "3": {"1": 4, "2": 2}, "4": {"1": 4, "2": 3}}, "changes": "level"},
+  "label": "Bard",
+  "text": "Silver-tongued performer whose words carry magic.",
+  "hd": 8,
+  "prio": "cha dex con wis int str",
+  "saves": ["dex", "cha"],
+  "skills": {"count": 3, "from": null},
+  "armor": ["light"],
+  "weapons": ["simple"],
+  "tools": ["lute", "flute", "drum"],
+  "kit": ["leather armor", "daggers", "lute", "entertainer's pack"],
+  "cantrips": [{"name": "vicious mockery", "dmg": "1d4", "ability": "cha", "spell": true}],
+  "default": {"background": "acolyte", "skills": ["performance", "persuasion", "deception"]},
+  "levels": {"1": [
+   {"id": "bardic-inspiration", "label": "Bardic Inspiration", "code": true, "action": "bonus", "uses": {"n": "cha", "long": "all"}, "die": 6, "text": "Bonus action: another creature within 60 ft that can see or hear you gets a d6. It adds the die to one failed d20 test within the hour."},
+   {"id": "spellcasting", "label": "Spellcasting", "text": "Charisma spells: cantrips, spell slots and prepared spells by the Bard table. At each Bard level you may swap one prepared spell (not in play yet: the picks only add)."}],
+   "2": [
+   {"id": "expertise", "label": "Expertise", "pick": {"id": "expertise", "count": 2, "from": "trained"}, "text": "Two skills you are trained in add your proficiency bonus twice."},
+   {"id": "jack-of-all-trades", "label": "Jack of All Trades", "text": "Half your proficiency bonus (rounded down) on any skill check with a skill you are not trained in."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "college-of-lore", "label": "College of Lore", "text": "A bard who gathers every song, story and secret.", "levels": {"3": [
+   {"id": "bonus-proficiencies", "label": "Bonus Proficiencies", "pick": {"id": "skills", "count": 3, "from": "untrained"}, "text": "You are trained in three skills of your choice."},
+   {"id": "cutting-words", "label": "Cutting Words", "text": "Reaction: when a creature you see within 60 ft rolls damage, or succeeds on an ability check or attack roll, spend a Bardic Inspiration die and take its roll away."}]}}
+ },
+ "cleric": {
+  "spellcasting": {"ability": "wis", "cantrips": {"1": 3, "4": 4}, "prepared": {"1": 4, "2": 5, "3": 6, "4": 7}, "slots": {"1": {"1": 2}, "2": {"1": 3}, "3": {"1": 4, "2": 2}, "4": {"1": 4, "2": 3}}, "changes": "long"},
+  "label": "Cleric",
+  "text": "Healer and warrior of a god.",
+  "hd": 8,
+  "prio": "wis con str cha dex int",
+  "saves": ["wis", "cha"],
+  "skills": {"count": 2, "from": ["history", "insight", "medicine", "persuasion", "religion"]},
+  "armor": ["light", "medium", "shield"],
+  "weapons": ["simple"],
+  "tools": [],
+  "choices": {"order": ["protector", "thaumaturge"]},
+  "orders": {"protector": {"label": "Protector", "armor": ["heavy"], "weapons": ["martial"], "text": "You are trained with martial weapons and heavy armour."}, "thaumaturge": {"label": "Thaumaturge", "code": true, "cantrips": 1, "text": "You add your Wisdom modifier (+1 at least) to Arcana and Religion checks, and you know one more Cleric cantrip."}},
+  "kit": ["chain shirt", "shield", "mace", "holy symbol", "priest's pack"],
+  "cantrips": [{"name": "sacred flame", "dmg": "1d8", "ability": "wis", "spell": true}],
+  "default": {"background": "acolyte", "skills": ["medicine", "persuasion"], "order": "protector"},
+  "levels": {"1": [
+   {"id": "spellcasting", "label": "Spellcasting", "text": "Wisdom spells: cantrips, spell slots and prepared spells by the Cleric table. After a Long Rest you may change your prepared spells."},
+   {"id": "divine-order", "label": "Divine Order", "text": "You are a Protector (arms and armour) or a Thaumaturge (lore and magic)."}],
+   "2": [
+   {"id": "channel-divinity", "label": "Channel Divinity", "uses": {"n": 2, "long": "all", "short": 1}, "text": "Two uses, one back on a Short Rest, all on a Long Rest. Divine Spark (action): a creature within 30 ft regains 1d8 + your Wisdom modifier hit points, or makes a Constitution save against that much radiant or necrotic damage (half on a save). Turn Undead (action): undead within 30 ft make a Wisdom save or flee."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "life-domain", "label": "Life Domain", "text": "A cleric of the power that heals and keeps alive.", "levels": {"3": [
+   {"id": "disciple-of-life", "label": "Disciple of Life", "text": "A spell with a slot that restores hit points restores 2 + the slot's level more."},
+   {"id": "life-domain-spells", "label": "Life Domain Spells", "spells": ["aid", "bless", "cure-wounds", "lesser-restoration"], "text": "Aid, Bless, Cure Wounds and Lesser Restoration are always prepared."},
+   {"id": "preserve-life", "label": "Preserve Life", "text": "Channel Divinity (action): share up to 5 x your cleric level hit points among Bloodied creatures within 30 ft, none above half its maximum."}]}}
+ },
+ "fighter": {
+  "label": "Fighter",
+  "text": "Armoured master of weapons who holds the line.",
+  "hd": 10,
+  "prio": "str con dex wis cha int",
+  "saves": ["str", "con"],
+  "skills": {"count": 2, "from": ["acrobatics", "animal_handling", "athletics", "history", "insight", "intimidation", "persuasion", "perception", "survival"]},
+  "armor": ["light", "medium", "heavy", "shield"],
+  "weapons": ["simple", "martial"],
+  "tools": [],
+  "mastery": {"count": 3, "from": "any"},
+  "choices": {"style": ["archery", "defense", "great-weapon-fighting", "two-weapon-fighting"]},
+  "kit": ["chain mail", "greatsword", "flail", "javelins", "dungeoneer's pack"],
+  "cantrips": [],
+  "default": {"background": "soldier", "skills": ["perception", "survival"], "mastery": ["greatsword", "flail", "javelin"], "style": "defense"},
+  "levels": {"1": [
+   {"id": "fighting-style", "label": "Fighting Style", "text": "You gain one Fighting Style feat of your choice."},
+   {"id": "second-wind", "label": "Second Wind", "code": true, "action": "bonus", "uses": {"n": {"1": 2, "4": 3}, "long": "all", "short": 1}, "heal": "1d10", "text": "Bonus action: you regain 1d10 + your fighter level hit points."},
+   {"id": "weapon-mastery", "label": "Weapon Mastery", "text": "You use the mastery property of three kinds of weapon that you choose. Topple and Cleave are not in play yet."}],
+   "2": [
+   {"id": "action-surge", "label": "Action Surge", "action": "free", "uses": {"n": 1, "long": "all", "short": "all"}, "text": "On your turn you take one more action (not the Magic action). One use, back on a Short or Long Rest."},
+   {"id": "tactical-mind", "label": "Tactical Mind", "text": "When you fail an ability check, you may spend a use of Second Wind to roll 1d10 and add it. If you still fail, the use is not spent."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"},
+   {"id": "weapon-mastery", "grow": true, "pick": {"id": "mastery", "count": 1}, "text": "Weapon Mastery: the mastery of one more kind of weapon (four in all). Topple and Cleave are not in play yet."},
+   {"id": "second-wind", "grow": true, "text": "Second Wind: three uses."}]},
+  "subclass": {"id": "champion", "label": "Champion", "text": "A fighter who hones raw strength to deadly perfection.", "levels": {"3": [
+   {"id": "improved-critical", "label": "Improved Critical", "crit": 19, "text": "Your weapon attacks and Unarmed Strikes score a Critical Hit on a roll of 19 or 20."},
+   {"id": "remarkable-athlete", "label": "Remarkable Athlete", "text": "Advantage on Initiative and on Strength (Athletics) checks. After a Critical Hit you may move half your speed without Opportunity Attacks."}]}}
+ },
+ "paladin": {
+  "spellcasting": {"ability": "cha", "cantrips": {"1": 0}, "prepared": {"1": 2, "2": 3, "3": 4, "4": 5}, "slots": {"1": {"1": 2}, "2": {"1": 2}, "3": {"1": 3}, "4": {"1": 3}}, "changes": "one"},
+  "label": "Paladin",
+  "text": "Holy knight bound by an oath.",
+  "hd": 10,
+  "prio": "str cha con wis dex int",
+  "saves": ["wis", "cha"],
+  "skills": {"count": 2, "from": ["athletics", "insight", "intimidation", "medicine", "persuasion", "religion"]},
+  "armor": ["light", "medium", "heavy", "shield"],
+  "weapons": ["simple", "martial"],
+  "tools": [],
+  "mastery": {"count": 2, "from": "trained"},
+  "kit": ["chain mail", "shield", "longsword", "javelins", "holy symbol", "priest's pack"],
+  "cantrips": [],
+  "default": {"background": "soldier", "skills": ["persuasion", "medicine"], "mastery": ["longsword", "javelin"]},
+  "levels": {"1": [
+   {"id": "lay-on-hands", "label": "Lay on Hands", "code": true, "action": "bonus", "uses": {"n": {"per_level": 5}, "long": "all"}, "text": "Bonus action: you touch a creature and heal it from a pool of 5 hit points per paladin level. 5 points end the Poisoned condition instead."},
+   {"id": "spellcasting", "label": "Spellcasting", "text": "Charisma spells: spell slots and prepared spells by the Paladin table. After a Long Rest you may swap one prepared spell."},
+   {"id": "weapon-mastery", "label": "Weapon Mastery", "text": "You use the mastery property of two kinds of weapon that you choose. Topple and Cleave are not in play yet."}],
+   "2": [
+   {"id": "fighting-style", "label": "Fighting Style", "pick": {"id": "style", "count": 1}, "text": "You take a Fighting Style feat of your choice."},
+   {"id": "paladins-smite", "label": "Paladin's Smite", "spells": ["divine-smite"], "free": {"divine-smite": 1}, "text": "You always have Divine Smite prepared, and once a Long Rest you cast it without a spell slot."}],
+   "3": [
+   {"id": "channel-divinity", "label": "Channel Divinity", "uses": {"n": 2, "long": "all", "short": 1}, "text": "Two uses, one back on a Short Rest, all on a Long Rest. Divine Sense (bonus action): for 10 minutes you know where celestials, fiends and undead within 60 ft are."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "oath-of-devotion", "label": "Oath of Devotion", "text": "A paladin of honesty, courage and mercy.", "levels": {"3": [
+   {"id": "oath-of-devotion-spells", "label": "Oath of Devotion Spells", "spells": ["protection-from-evil-and-good", "shield-of-faith"], "text": "Protection from Evil and Good and Shield of Faith are always prepared."},
+   {"id": "sacred-weapon", "label": "Sacred Weapon", "text": "When you take the Attack action, spend Channel Divinity: for 10 minutes a melee weapon adds your Charisma modifier to attack rolls and sheds light."}]}},
+  "choices": {"style": ["archery", "defense", "great-weapon-fighting", "two-weapon-fighting"]}
+ },
+ "ranger": {
+  "spellcasting": {"ability": "wis", "cantrips": {"1": 0}, "prepared": {"1": 2, "2": 3, "3": 4, "4": 5}, "slots": {"1": {"1": 2}, "2": {"1": 2}, "3": {"1": 3}, "4": {"1": 3}}, "changes": "one"},
+  "label": "Ranger",
+  "text": "Hunter and tracker, deadly with a bow.",
+  "hd": 10,
+  "prio": "dex wis con str int cha",
+  "saves": ["str", "dex"],
+  "skills": {"count": 3, "from": ["animal_handling", "athletics", "insight", "investigation", "nature", "perception", "stealth", "survival"]},
+  "armor": ["light", "medium", "shield"],
+  "weapons": ["simple", "martial"],
+  "tools": [],
+  "mastery": {"count": 2, "from": "trained"},
+  "kit": ["studded leather armor", "scimitar", "longbow", "arrows", "shortsword", "druidic focus", "explorer's pack"],
+  "cantrips": [],
+  "default": {"background": "soldier", "skills": ["perception", "survival", "nature"], "mastery": ["longbow", "scimitar"]},
+  "levels": {"1": [
+   {"id": "spellcasting", "label": "Spellcasting", "text": "Wisdom spells: spell slots and prepared spells by the Ranger table. After a Long Rest you may swap one prepared spell."},
+   {"id": "favored-enemy", "label": "Favored Enemy", "spells": ["hunters-mark"], "free": {"hunters-mark": {"1": 2}}, "text": "You always have Hunter's Mark prepared, and you can cast it twice with no spell slot; both come back on a Long Rest."},
+   {"id": "weapon-mastery", "label": "Weapon Mastery", "text": "You use the mastery property of two kinds of weapon that you choose. Topple and Cleave are not in play yet."}],
+   "2": [
+   {"id": "deft-explorer", "label": "Deft Explorer", "pick": {"id": "expertise", "count": 1, "from": "trained"}, "text": "Expertise in one skill you are trained in, and two more languages."},
+   {"id": "fighting-style", "label": "Fighting Style", "pick": {"id": "style", "count": 1}, "text": "You take a Fighting Style feat of your choice."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "hunter", "label": "Hunter", "text": "A ranger who hunts the biggest and the most.", "levels": {"3": [
+   {"id": "hunters-lore", "label": "Hunter's Lore", "text": "You know the immunities, resistances and vulnerabilities of a creature marked by your Hunter's Mark."},
+   {"id": "colossus-slayer", "label": "Hunter's Prey: Colossus Slayer", "text": "Once per turn, your weapon hit on a creature that is missing hit points deals 1d8 more damage. (Horde Breaker, the other choice, is not in play yet.)"}]}},
+  "choices": {"style": ["archery", "defense", "great-weapon-fighting", "two-weapon-fighting"]}
+ },
+ "rogue": {
+  "label": "Rogue",
+  "text": "Sneaky, quick and precise. Locks, lies and daggers.",
+  "hd": 8,
+  "prio": "dex con int wis cha str",
+  "saves": ["dex", "int"],
+  "skills": {"count": 4, "from": ["acrobatics", "athletics", "deception", "insight", "intimidation", "investigation", "perception", "persuasion", "sleight_of_hand", "stealth"]},
+  "armor": ["light"],
+  "weapons": ["simple", "martial_finesse_or_light"],
+  "tools": ["thieves' tools"],
+  "expertise": 2,
+  "languages": 1,
+  "extra_languages": ["Thieves' Cant"],
+  "mastery": {"count": 2, "from": "trained"},
+  "kit": ["leather armor", "shortsword", "shortbow", "arrows", "daggers", "thieves' tools", "burglar's pack"],
+  "cantrips": [],
+  "default": {"background": "criminal", "skills": ["acrobatics", "deception", "perception", "investigation"], "expertise": ["sleight_of_hand", "stealth"], "mastery": ["shortsword", "shortbow"]},
+  "levels": {"1": [
+   {"id": "expertise", "label": "Expertise", "code": true, "text": "Two of your skills add your proficiency bonus twice."},
+   {"id": "sneak-attack", "label": "Sneak Attack", "code": true, "dice": {"1": "1d6", "3": "2d6"}, "text": "Once per turn, +1d6 damage on a hit with a Finesse or ranged weapon, when you have advantage or an ally stands next to the target."},
+   {"id": "thieves-cant", "label": "Thieves' Cant", "text": "You know the secret language of thieves, and one more language."},
+   {"id": "weapon-mastery", "label": "Weapon Mastery", "text": "You use the mastery property of two kinds of weapon that you choose. Topple and Cleave are not in play yet."}],
+   "2": [
+   {"id": "cunning-action", "label": "Cunning Action", "action": "bonus", "text": "Bonus action: Dash, Disengage or Hide. On the board the Dash is in play: a walk past your movement takes the bonus action first."}],
+   "3": [
+   {"id": "steady-aim", "label": "Steady Aim", "action": "bonus", "text": "Bonus action, if you have not moved this turn: advantage on your next attack roll this turn. Your speed is 0 until the turn ends."},
+   {"id": "sneak-attack", "grow": true, "text": "Sneak Attack: 2d6."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "thief", "label": "Thief", "text": "A burglar, a treasure hunter, a quick pair of hands.", "levels": {"3": [
+   {"id": "fast-hands", "label": "Fast Hands", "action": "bonus", "text": "Bonus action: a Sleight of Hand check, use an object, or use a magic item."},
+   {"id": "second-story-work", "label": "Second-Story Work", "text": "You climb at your full speed, and you jump farther by your Dexterity."}]}}
+ },
+ "wizard": {
+  "spellcasting": {"ability": "int", "cantrips": {"1": 3, "4": 4}, "prepared": {"1": 4, "2": 5, "3": 6, "4": 7}, "slots": {"1": {"1": 2}, "2": {"1": 3}, "3": {"1": 4, "2": 2}, "4": {"1": 4, "2": 3}}, "changes": "long", "book": {"1": 6, "per_level": 2}},
+  "label": "Wizard",
+  "text": "Scholar of arcane spells and fire.",
+  "hd": 6,
+  "prio": "int con dex wis cha str",
+  "saves": ["int", "wis"],
+  "skills": {"count": 2, "from": ["arcana", "history", "insight", "investigation", "medicine", "nature", "religion"]},
+  "armor": [],
+  "weapons": ["simple"],
+  "tools": [],
+  "kit": ["quarterstaff", "daggers", "robe", "spellbook", "scholar's pack"],
+  "cantrips": [{"name": "fire bolt", "dmg": "1d10", "ability": "int", "spell": true}],
+  "default": {"background": "sage", "skills": ["investigation", "medicine"]},
+  "levels": {"1": [
+   {"id": "spellcasting", "label": "Spellcasting", "text": "Intelligence spells: cantrips, spell slots and a spellbook of six level 1 spells, two more each level. You prepare spells from the book and may change them after a Long Rest."},
+   {"id": "ritual-adept", "label": "Ritual Adept", "text": "You can cast a Ritual spell from your spellbook without preparing it. (Rituals are not in play yet.)"},
+   {"id": "arcane-recovery", "label": "Arcane Recovery", "uses": {"n": 1, "long": "all"}, "text": "When you finish a Short Rest, spent spell slots come back, their levels adding up to half your Wizard level (rounded up) at most. Once a Long Rest. The board takes back the highest slots it can."}],
+   "2": [
+   {"id": "scholar", "label": "Scholar", "pick": {"id": "expertise", "count": 1, "from": ["arcana", "history", "investigation", "medicine", "nature", "religion"]}, "text": "Pick Arcana, History, Investigation, Medicine, Nature or Religion, one you are trained in: you have Expertise in it."}],
+   "4": [
+   {"id": "ability-score-improvement", "label": "Ability Score Improvement", "pick": {"id": "asi", "points": 2}, "text": "Raise one ability score by 2, or two scores by 1; 20 at most. (Taking a feat instead is not in play yet.)"}]},
+  "subclass": {"id": "evoker", "label": "Evoker", "text": "A wizard of fire, frost and lightning.", "levels": {"3": [
+   {"id": "evocation-savant", "label": "Evocation Savant", "pick": {"id": "savant", "count": 2, "school": "evocation"}, "text": "Two Wizard Evocation spells of level 2 or lower go free into your spellbook, and one more each time you gain a new level of spell slots."},
+   {"id": "potent-cantrip", "label": "Potent Cantrip", "text": "When a creature saves against your damaging cantrip, or you miss it with one, it still takes half the damage."}]}}
+ }
+}

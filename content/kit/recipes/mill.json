@@ -1,0 +1,23 @@
+{
+ "id": "mill",
+ "about": "A tall windmill: a tower of plastered boards in soft red and cream bands that follow its courses, on a plinth of field stones at real scale, with a small window up it, narrowing as it rises (walls.taper: the part of its width it loses at the top) under a steep red cap. Its sails are a set the map places on its front (mill-sails): lattice arms with cloth on a hub that stands out from the wall.",
+ "walls": {
+  "piece": "wall-mill",
+  "tall": 4.6,
+  "taper": 0.16,
+  "windowAt": 2.75
+ },
+ "roof": {
+  "kind": "hip",
+  "piece": "roof-tile",
+  "pitch": 58,
+  "overhang": 0.28,
+  "tile": 1.5,
+  "tint": "#ffffff",
+  "max": 7.4
+ },
+ "door": "door-round",
+ "window": "window-round",
+ "dress": false,
+ "chimney": false
+}

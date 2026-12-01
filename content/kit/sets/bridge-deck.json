@@ -1,0 +1,435 @@
+{
+ "id": "bridge-deck",
+ "about": "The plank deck of the toll bridge over the Bottomless Pit: loose planks across two stringers, the dark of the pit showing between them.",
+ "size": [
+  6.4,
+  1.6
+ ],
+ "blocks": false,
+ "hides": false,
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    0.223,
+    0.06,
+    1.635
+   ],
+   "at": [
+    -3.07,
+    -0.037,
+    -0.026
+   ],
+   "turn": 0.11,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.233,
+    0.06,
+    1.711
+   ],
+   "at": [
+    -2.797,
+    -0.042,
+    -0.025
+   ],
+   "turn": -0.25,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#b99c80"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.214,
+    0.06,
+    1.662
+   ],
+   "at": [
+    -2.514,
+    -0.035,
+    -0.023
+   ],
+   "turn": -0.83,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.233,
+    0.06,
+    1.66
+   ],
+   "at": [
+    -2.25,
+    -0.033,
+    -0.027
+   ],
+   "turn": 1.08,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.227,
+    0.06,
+    1.674
+   ],
+   "at": [
+    -1.967,
+    -0.038,
+    0.004
+   ],
+   "turn": 0.55,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.233,
+    0.06,
+    1.684
+   ],
+   "at": [
+    -1.69,
+    -0.041,
+    0.003
+   ],
+   "turn": -1.31,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.235,
+    0.06,
+    1.67
+   ],
+   "at": [
+    -1.407,
+    -0.039,
+    0.017
+   ],
+   "turn": -0.1,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#ab8f76"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.224,
+    0.06,
+    1.645
+   ],
+   "at": [
+    -1.122,
+    -0.043,
+    0.017
+   ],
+   "turn": -1.25,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.231,
+    0.06,
+    1.708
+   ],
+   "at": [
+    -0.848,
+    -0.036,
+    -0.013
+   ],
+   "turn": 1.44,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.23,
+    0.06,
+    1.636
+   ],
+   "at": [
+    -0.567,
+    -0.041,
+    0.026
+   ],
+   "turn": -0.23,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.241,
+    0.06,
+    1.677
+   ],
+   "at": [
+    -0.286,
+    -0.034,
+    -0.011
+   ],
+   "turn": 0.59,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#ab8f76"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.233,
+    0.06,
+    1.666
+   ],
+   "at": [
+    0.004,
+    -0.035,
+    0.027
+   ],
+   "turn": -0.08,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.212,
+    0.06,
+    1.69
+   ],
+   "at": [
+    0.287,
+    -0.037,
+    0.03
+   ],
+   "turn": 0.97,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.239,
+    0.06,
+    1.709
+   ],
+   "at": [
+    0.55,
+    -0.041,
+    0.026
+   ],
+   "turn": -0.43,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.23,
+    0.06,
+    1.642
+   ],
+   "at": [
+    0.839,
+    -0.042,
+    0.014
+   ],
+   "turn": -0.31,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#ab8f76"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.213,
+    0.06,
+    1.665
+   ],
+   "at": [
+    1.118,
+    -0.038,
+    0.023
+   ],
+   "turn": 0.96,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.238,
+    0.06,
+    1.719
+   ],
+   "at": [
+    1.382,
+    -0.037,
+    -0.007
+   ],
+   "turn": -0.81,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.217,
+    0.06,
+    1.643
+   ],
+   "at": [
+    1.67,
+    -0.042,
+    -0.001
+   ],
+   "turn": 0.27,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.221,
+    0.06,
+    1.635
+   ],
+   "at": [
+    1.937,
+    -0.039,
+    0.007
+   ],
+   "turn": -0.54,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#b99c80"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.238,
+    0.06,
+    1.672
+   ],
+   "at": [
+    2.208,
+    -0.038,
+    0.011
+   ],
+   "turn": -1.34,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#ab8f76"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.226,
+    0.06,
+    1.659
+   ],
+   "at": [
+    2.496,
+    -0.039,
+    -0.006
+   ],
+   "turn": -0.93,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#b99c80"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.228,
+    0.06,
+    1.631
+   ],
+   "at": [
+    2.772,
+    -0.038,
+    -0.024
+   ],
+   "turn": 0.2,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#c9ab8f"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.248,
+    0.06,
+    1.681
+   ],
+   "at": [
+    3.049,
+    -0.044,
+    -0.018
+   ],
+   "turn": -0.37,
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#d4b89a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    6.5,
+    0.16,
+    0.14
+   ],
+   "at": [
+    0,
+    -0.2,
+    -0.55
+   ],
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#8a7060"
+  },
+  {
+   "shape": "box",
+   "size": [
+    6.5,
+    0.16,
+    0.14
+   ],
+   "at": [
+    0,
+    -0.2,
+    0.55
+   ],
+   "paint": "wall-boards",
+   "paintTall": 0.8,
+   "tint": "#8a7060"
+  }
+ ]
+}

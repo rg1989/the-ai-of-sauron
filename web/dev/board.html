@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Board (dev)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #0f0c0a;
+        color: #eadfcd;
+        font:
+          13px/1.4 system-ui,
+          sans-serif;
+        overflow: hidden;
+      }
+      #frame {
+        position: fixed;
+        inset: 0;
+      }
+      #board {
+        display: block;
+        width: 100%;
+        height: 100%;
+        touch-action: none;
+      }
+      #note {
+        position: fixed;
+        left: 12px;
+        bottom: 12px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        background: rgba(15, 12, 10, 0.72);
+        pointer-events: none;
+        max-width: 60vw;
+      }
+      #tip {
+        position: fixed;
+        padding: 5px 9px;
+        border-radius: 6px;
+        background: rgba(15, 12, 10, 0.82);
+        border: 1px solid rgba(234, 223, 205, 0.18);
+        pointer-events: none;
+        white-space: nowrap;
+        display: none;
+      }
+      #tip b {
+        display: block;
+        font-weight: 600;
+      }
+      #tip span {
+        color: #cdbfa8;
+      }
+      #note.error {
+        color: #ffb4a8;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="frame"><canvas id="board"></canvas></div>
+    <div id="note">loading...</div>
+    <div id="tip"><b></b><span></span></div>
+    <script>
+      // A board script that does not load (the page's module or one it imports) is said in words, with the files
+      // that failed, never a page left on "loading..."; a load still going after a minute says so too.
+      function failedScripts() {
+        const bad = (entry) =>
+          /\.m?js(\?|$)/.test(entry.name) &&
+          (entry.responseStatus >= 400 || entry.transferSize + entry.decodedBodySize === 0);
+        const files = performance.getEntriesByType("resource").filter(bad);
+        return (
+          files.map((entry) => entry.name.replace(location.origin, "")).join(", ") || "a script of the page"
+        );
+      }
+      function boardFailed(text) {
+        const note = document.getElementById("note");
+        note.className = "error";
+        note.textContent = text;
+        window.boardError = text;
+      }
+      setTimeout(() => {
+        if (window.boardReady || window.boardError) return;
+        const note = document.getElementById("note");
+        note.textContent =
+          "still loading after a minute: a file that does not answer is tried again, then named";
+      }, 60000);
+    </script>
+    <script type="module" onerror="boardFailed(`The board's scripts did not load: ${failedScripts()}`)">
+      // The board on its own, for a close look: /dev/board.html?zone=thimblewick (or underburrow); a zone of any
+      // world: ?zone=karnholt&world=karnholt-vale (board-query.js; the default world is the first campaign's).
+      //   ?open=I12          a hero stands on that square: the building there opens
+      //   ?at=J26            the camera looks at that square (default: the Inkwell Tower door, or the ladder, or
+      //                      the zone's first hero spawn)
+      //   ?yaw=45&tilt=40&across=12   the camera's turn and tilt in degrees, and the squares across the view
+      //   ?doors=I15,U28     these doors stand open
+      //   ?post=0            no soft-focus pass
+      //   ?area=J26,K26&shape=cone   a spell's squares tinted (cone warm, cube cold); window.area("J26,K26", "cube")
+      //                      sets them again, window.area("") clears them, window.area("J26", "flash") flashes them
+      //   ?hover=I15         as if the pointer were on that square's thing (a door, a way out, a named thing)
+      //   ?fog=9,11,6        the fog of war: the squares within 6 of [9, 11] that a straight line reaches are seen
+      //                      and known, the rest never seen; ?fog=9,11,6,known: all known, only that circle seen
+      // Drag pans, right-drag turns and tilts, the wheel zooms, Q and E turn 45 degrees. window.board is the API.
+      import { distFor } from "../js/board/camera.js";
+      import { fogOf } from "../js/board/diorama/fog-bits.js";
+      import { cellName } from "../js/board/diorama/scatter.js";
+      import { cellXY } from "../js/board/diorama/tiles.js";
+      import { makeBoard } from "../js/board/index.js";
+      import { AREA_COLOURS } from "../js/ui/area-preview.js";
+      import { boardPlace, startCell } from "./board-query.js";
+
+      const query = new URLSearchParams(location.search);
+      const { zone: zoneId, world: worldId } = boardPlace(location.search);
+      const note = document.getElementById("note");
+      const cells = (text) => (text ? text.split(",").map(cellXY).filter(Boolean) : []);
+      const describe = (hit) =>
+        hit
+          ? `${cellName(...hit.cell)} ${hit.kind}${hit.name ? `: ${hit.name}` : ""}${hit.set ? ` (${hit.set})` : ""}`
+          : "";
+
+      const canvas = document.getElementById("board");
+      const tip = document.getElementById("tip");
+
+      // What is under the pointer and what a click does, in a small tip by it (board.hover lights the thing).
+      function showTip(found, px, py) {
+        canvas.style.cursor = found ? "pointer" : "";
+        tip.style.display = found ? "block" : "none";
+        if (!found) return;
+        tip.querySelector("b").textContent = found.name;
+        tip.querySelector("span").textContent = found.hint;
+        tip.style.left = `${Math.min(px + 16, innerWidth - tip.offsetWidth - 8)}px`;
+        tip.style.top = `${Math.min(py + 18, innerHeight - tip.offsetHeight - 8)}px`;
+      }
+
+      const board = makeBoard(canvas, {
+        post: query.get("post") !== "0",
+        onHover: (hit) => (note.textContent = describe(hit)),
+        onClick: (hit) => console.log("board click", JSON.stringify(hit)),
+      });
+      window.board = board;
+      canvas.addEventListener("pointermove", (e) => {
+        if (e.buttons) return showTip(null);
+        const box = canvas.getBoundingClientRect();
+        showTip(board.hover(e.clientX - box.left, e.clientY - box.top), e.clientX, e.clientY);
+      });
+      canvas.addEventListener("pointerleave", () => showTip(board.hover(null)));
+
+      // ?hover=I15: point at that square's thing, from where it shows on the screen.
+      function hoverCell(name) {
+        const cell = cellXY(name);
+        const spot = cell && board.stage.project(cell[0] + 0.5, cell[1] + 0.5, 0.4);
+        if (spot) showTip(board.hover(spot.x, spot.y), spot.x, spot.y);
+      }
+
+      // ?fog=x,y,r[,known]; window.fog("x,y,r[,known]") sets it again (a change fades), window.fog("") clears it.
+      function showFog(text) {
+        const [x, y, r, all] = String(text || "").split(",");
+        if (!text) return board.setFog(null);
+        const opened = cells(query.get("doors"));
+        const fog = fogOf(board.zone(), [Number(x), Number(y)], Number(r), {
+          known: all === "known",
+          open: opened,
+        });
+        board.setFog(fog);
+        return fog;
+      }
+      window.fog = showFog;
+
+      // ?area=J26,K26&shape=cube: a cone's or a cube's squares; "flash" flashes them as a cast does.
+      function showArea(text, shape = "cone") {
+        const list = cells(text);
+        if (shape === "flash") return board.flashArea(list, AREA_COLOURS.flash);
+        board.setArea(list.length ? list : null, AREA_COLOURS[shape]);
+        return list;
+      }
+      window.area = showArea;
+
+      function aim() {
+        const deg = (name) => (Number(query.get(name)) * Math.PI) / 180;
+        if (query.has("yaw")) board.rig.now.yaw = deg("yaw");
+        if (query.has("tilt")) board.rig.now.tilt = deg("tilt");
+        if (query.has("across"))
+          board.rig.now.dist = distFor(Number(query.get("across")), board.stage.size());
+        board.rig.moved = true;
+      }
+
+      // window.look({at, yaw, tilt, across, hover}) aims the camera (and points at a square) without a reload.
+      window.look = ({ at, yaw, tilt, across, hover } = {}) => {
+        if (at) board.focus(cellXY(at), 0);
+        const deg = (d) => (d * Math.PI) / 180;
+        if (yaw !== undefined) board.rig.now.yaw = deg(yaw);
+        if (tilt !== undefined) board.rig.now.tilt = deg(tilt);
+        if (across !== undefined) board.rig.now.dist = distFor(across, board.stage.size());
+        board.rig.moved = true;
+        showTip(board.hover(null));
+        if (hover) setTimeout(() => hoverCell(hover), 120);
+        return true;
+      };
+
+      try {
+        await board.load(zoneId, worldId);
+        board.setOpen(cells(query.get("open")));
+        board.setDoors(cells(query.get("doors")));
+        if (query.has("fog")) showFog(query.get("fog"));
+        if (query.has("area")) showArea(query.get("area"), query.get("shape") || "cone");
+        board.focus(startCell(location.search, zoneId, board.zone()), 0);
+        aim();
+        if (query.has("hover")) setTimeout(() => hoverCell(query.get("hover")), 300);
+        note.textContent = `${board.zone().name}: drag pans, right-drag turns, wheel zooms, Q/E turn`;
+        window.boardReady = true;
+      } catch (e) {
+        note.className = "error";
+        note.textContent = `The board did not load: ${e.message}`;
+        console.error(e);
+        window.boardError = e.message;
+      }
+    </script>
+  </body>
+</html>

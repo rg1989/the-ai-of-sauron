@@ -1,0 +1,135 @@
+/* The action panel's hero (web/js/ui/panel.js): the current hero's portrait in a gold ring (a HUD picture, never on
+   the board), the name, a health bar with hit points, the AC and the marks (Dodging, Hidden, Concentrating on ..., Sneaking)
+   as small chips. A click opens the hero's sheet. */
+
+#heroCard .hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+#heroCard .portrait {
+  width: var(--face);
+  height: var(--face);
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid rgba(217, 164, 65, 0.85);
+  background: #15100c;
+  box-shadow:
+    0 0 0 3px #0e0b09,
+    0 3px 12px rgba(0, 0, 0, 0.6);
+  transition: box-shadow 0.15s;
+}
+
+#heroCard .hero:hover .portrait {
+  box-shadow:
+    0 0 0 3px #0e0b09,
+    0 0 16px rgba(242, 194, 90, 0.6);
+}
+
+#heroCard .face {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#heroCard .hero-name {
+  display: -webkit-box;
+  max-width: 100%;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  text-align: center;
+  font: 600 13px/1.15 var(--display);
+  letter-spacing: 0.04em;
+  color: var(--gold-pale);
+}
+
+#heroCard .hp {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #2b1611;
+  border: 1px solid rgba(0, 0, 0, 0.7);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+#heroCard .hp-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: linear-gradient(to bottom, #8be070, #3f9a3a);
+  transition: width 0.4s ease;
+}
+
+#heroCard .hp-fill.mid {
+  background: linear-gradient(to bottom, #f4cf5a, #c08a22);
+}
+
+#heroCard .hp-fill.low {
+  background: linear-gradient(to bottom, #f07a62, #b0382a);
+}
+
+#heroCard .hp-text {
+  position: relative;
+  display: block;
+  font: 700 11px/15px var(--sans);
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 1px 2px #000;
+}
+
+#heroCard .ac {
+  display: inline-block;
+  padding: 0 7px;
+  border-radius: 6px 6px 9px 9px;
+  border: 1px solid rgba(211, 218, 226, 0.5);
+  background: rgba(211, 218, 226, 0.08);
+  font: 600 11px/16px var(--sans);
+  color: #e3e8ee;
+}
+
+#heroCard .ac:empty {
+  display: none;
+}
+
+#heroCard .marks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3px;
+}
+
+#heroCard .mark {
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(156, 195, 255, 0.5);
+  background: rgba(156, 195, 255, 0.14);
+  font: 11px/15px var(--serif);
+  color: #dfeaff;
+  white-space: nowrap;
+}
+
+#heroCard .mark-conc {
+  border-color: rgba(242, 194, 90, 0.5);
+  background: rgba(242, 194, 90, 0.12);
+  color: var(--gold-pale);
+}
+
+#heroCard .mark-sneaking {
+  border-color: rgba(143, 227, 192, 0.6);
+  background: rgba(110, 225, 175, 0.14);
+  color: #d6faea;
+  font-style: italic;
+}

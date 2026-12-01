@@ -1,0 +1,68 @@
+{
+ "id": "foreman-rug",
+ "about": "A worn red rug with a dark border laid in the middle of the foreman's office.",
+ "hides": false,
+ "blocks": false,
+ "size": [
+  2.6,
+  1.9
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    2.6,
+    0.012,
+    1.9
+   ],
+   "at": [
+    0,
+    0.004,
+    0
+   ],
+   "tint": "#2a1712"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.36,
+    0.016,
+    1.66
+   ],
+   "at": [
+    0,
+    0.006,
+    0
+   ],
+   "tint": "#5e2219"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.7,
+    0.02,
+    1.0
+   ],
+   "at": [
+    0,
+    0.008,
+    0
+   ],
+   "tint": "#4a1a14"
+  },
+  {
+   "shape": "box",
+   "size": [
+    1.5,
+    0.024,
+    0.8
+   ],
+   "at": [
+    0,
+    0.01,
+    0
+   ],
+   "tint": "#6a2a1e"
+  }
+ ]
+}

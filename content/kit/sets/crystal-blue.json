@@ -1,0 +1,33 @@
+{
+ "id": "crystal-blue",
+ "about": "A cluster of blue crystals that glows in the dark.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "parts": [
+  {
+   "model": "cropots-crystals/crystal_14.glb",
+   "at": [
+    0.022,
+    0.0,
+    -0.096
+   ],
+   "scale": 0.2,
+   "tint": "#8fcfff",
+   "emit": 0.5,
+   "bright": 0.55
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    0.75,
+    0
+   ],
+   "colour": "#6fc3ff",
+   "size": 1.7
+  }
+ ]
+}

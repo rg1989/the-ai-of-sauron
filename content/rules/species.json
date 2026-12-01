@@ -1,0 +1,122 @@
+{
+ "languages": ["Common Sign Language", "Draconic", "Dwarvish", "Elvish", "Giant", "Gnomish", "Goblin", "Halfling", "Orc"],
+ "species": {
+  "human": {
+   "label": "Human", "size": "medium", "speed": 30, "darkvision": 0, "languages": ["Elvish", "Dwarvish"],
+   "text": "Adaptable folk, found in every land and every trade.",
+   "traits": [
+    {"id": "resourceful", "label": "Resourceful", "code": true, "text": "You gain Heroic Inspiration when you finish a Long Rest."},
+    {"id": "skillful", "label": "Skillful", "text": "You are trained in one more skill of your choice."},
+    {"id": "versatile", "label": "Versatile", "text": "You gain one Origin feat of your choice."}
+   ],
+   "picks": {
+    "size": {"label": "Size", "default": "medium", "options": {"medium": {"label": "Medium", "size": "medium"}, "small": {"label": "Small", "size": "small"}}},
+    "skill": {"label": "Skillful", "default": "perception", "skills": "any"},
+    "feat": {"label": "Versatile", "default": "skilled", "feats": "origin"}
+   }
+  },
+  "elf": {
+   "label": "Elf", "size": "medium", "speed": 30, "darkvision": 60, "languages": ["Elvish", "Draconic"],
+   "save_adv": {"against": ["charmed"]},
+   "text": "Long-lived, graceful folk with keen senses and a touch of old magic.",
+   "traits": [
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."},
+    {"id": "fey-ancestry", "label": "Fey Ancestry", "code": true, "text": "Advantage on saves to avoid or end the Charmed condition."},
+    {"id": "keen-senses", "label": "Keen Senses", "text": "You are trained in Insight, Perception or Survival."},
+    {"id": "trance", "label": "Trance", "text": "You do not sleep, magic cannot put you to sleep, and your Long Rest takes 4 hours."},
+    {"id": "elven-lineage", "label": "Elven Lineage", "text": "Your lineage shapes your senses, your stride and your spells (Intelligence, Wisdom or Charisma: your class's, else your best). A lineage spell of level 1 or more is always prepared and cast once a Long Rest with no slot, or with your slots."}
+   ],
+   "picks": {
+    "lineage": {"label": "Elven Lineage", "default": "wood", "options": {
+     "drow": {"label": "Drow", "darkvision": 120, "spells": {"1": ["dancing-lights"], "3": ["faerie-fire"]}, "text": "Darkvision 120 ft. The Dancing Lights cantrip; Faerie Fire from level 3, once a Long Rest with no slot."},
+     "high": {"label": "High Elf", "spells": {"1": ["prestidigitation"], "3": ["detect-magic"]}, "text": "The Prestidigitation cantrip; Detect Magic from level 3, once a Long Rest with no slot."},
+     "wood": {"label": "Wood Elf", "speed": 35, "spells": {"1": ["druidcraft"], "3": ["longstrider"]}, "text": "Speed 35 ft. The Druidcraft cantrip; Longstrider from level 3, once a Long Rest with no slot."}}},
+    "keen": {"label": "Keen Senses", "default": "perception", "skills": ["insight", "perception", "survival"]}
+   }
+  },
+  "dwarf": {
+   "label": "Dwarf", "size": "medium", "speed": 30, "darkvision": 120, "languages": ["Dwarvish", "Giant"],
+   "hp_per_level": 1, "resist": ["poison"], "save_adv": {"against": ["poisoned"]},
+   "text": "Stout, stubborn folk of stone halls, hard to poison and hard to kill.",
+   "traits": [
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."},
+    {"id": "dwarven-resilience", "label": "Dwarven Resilience", "code": true, "text": "Resistance to poison damage. Advantage on saves to avoid or end the Poisoned condition."},
+    {"id": "dwarven-toughness", "label": "Dwarven Toughness", "code": true, "text": "Your hit point maximum is 1 higher for each of your levels."},
+    {"id": "stonecunning", "label": "Stonecunning", "action": "bonus", "uses": {"n": "pb", "long": "all"}, "text": "Bonus action, on stone: you sense movement within 60 ft for 10 minutes."}
+   ]
+  },
+  "halfling": {
+   "label": "Halfling", "size": "small", "speed": 30, "darkvision": 0, "languages": ["Halfling", "Gnomish"],
+   "save_adv": {"against": ["frightened"]},
+   "text": "Small, cheerful and lucky folk who slip past trouble.",
+   "traits": [
+    {"id": "brave", "label": "Brave", "code": true, "text": "Advantage on saves to avoid or end the Frightened condition."},
+    {"id": "halfling-nimbleness", "label": "Halfling Nimbleness", "text": "You can move through the space of a larger creature, but not stop there."},
+    {"id": "luck", "label": "Luck", "code": true, "text": "When you roll a 1 on the d20 of a d20 test, you reroll it and use the new roll."},
+    {"id": "naturally-stealthy", "label": "Naturally Stealthy", "text": "You can hide behind a creature that is at least one size larger than you."}
+   ]
+  },
+  "gnome": {
+   "label": "Gnome", "size": "small", "speed": 30, "darkvision": 60, "languages": ["Gnomish", "Dwarvish"],
+   "save_adv": {"abilities": ["int", "wis", "cha"]},
+   "text": "Small, clever folk with quick minds that magic finds hard to fool.",
+   "traits": [
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."},
+    {"id": "gnomish-cunning", "label": "Gnomish Cunning", "code": true, "text": "Advantage on Intelligence, Wisdom and Charisma saving throws."},
+    {"id": "gnomish-lineage", "label": "Gnomish Lineage", "text": "Your lineage gives you spells (Intelligence, Wisdom or Charisma: your class's, else your best)."}
+   ],
+   "picks": {
+    "lineage": {"label": "Gnomish Lineage", "default": "forest", "options": {
+     "forest": {"label": "Forest Gnome", "spells": {"1": ["minor-illusion", "speak-with-animals"]}, "free": {"speak-with-animals": "pb"}, "text": "The Minor Illusion cantrip, and Speak with Animals always prepared: cast it with no slot as many times as your proficiency bonus each Long Rest."},
+     "rock": {"label": "Rock Gnome", "spells": {"1": ["mending", "prestidigitation"]}, "text": "The Mending and Prestidigitation cantrips (tiny clockwork devices are not in play yet)."}}}
+   }
+  },
+  "orc": {
+   "label": "Orc", "size": "medium", "speed": 30, "darkvision": 120, "languages": ["Orc", "Giant"],
+   "text": "Strong, enduring folk who do not fall when others would.",
+   "traits": [
+    {"id": "adrenaline-rush", "label": "Adrenaline Rush", "code": true, "action": "bonus", "uses": {"n": "pb", "long": "all", "short": "all"}, "text": "Bonus action: you Dash and gain temporary hit points equal to your proficiency bonus."},
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."},
+    {"id": "relentless-endurance", "label": "Relentless Endurance", "code": true, "uses": {"n": 1, "long": "all"}, "text": "When you drop to 0 hit points and are not killed outright, you drop to 1 instead."}
+   ]
+  },
+  "tiefling": {
+   "label": "Tiefling", "size": "medium", "speed": 30, "darkvision": 60, "languages": ["Draconic", "Goblin"],
+   "text": "Folk marked by a fiendish legacy: horns, strange eyes and a resistance in the blood.",
+   "traits": [
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."},
+    {"id": "fiendish-legacy", "label": "Fiendish Legacy", "code": true, "text": "Your legacy gives you resistance to one damage type and a cantrip, and a spell from level 3, cast once a Long Rest with no slot (Intelligence, Wisdom or Charisma: your class's, else your best)."},
+    {"id": "otherworldly-presence", "label": "Otherworldly Presence", "spells": {"1": ["thaumaturgy"]}, "text": "You know the Thaumaturgy cantrip."}
+   ],
+   "picks": {
+    "size": {"label": "Size", "default": "medium", "options": {"medium": {"label": "Medium", "size": "medium"}, "small": {"label": "Small", "size": "small"}}},
+    "legacy": {"label": "Fiendish Legacy", "default": "infernal", "options": {
+     "abyssal": {"label": "Abyssal", "resist": ["poison"], "spells": {"1": ["poison-spray"], "3": ["ray-of-sickness"]}, "text": "Resistance to poison damage. The Poison Spray cantrip; Ray of Sickness from level 3."},
+     "chthonic": {"label": "Chthonic", "resist": ["necrotic"], "spells": {"1": ["chill-touch"], "3": ["false-life"]}, "text": "Resistance to necrotic damage. The Chill Touch cantrip; False Life from level 3."},
+     "infernal": {"label": "Infernal", "resist": ["fire"], "spells": {"1": ["fire-bolt"], "3": ["hellish-rebuke"]}, "text": "Resistance to fire damage. The Fire Bolt cantrip; Hellish Rebuke from level 3."}}}
+   }
+  },
+  "dragonborn": {
+   "label": "Dragonborn", "size": "medium", "speed": 30, "darkvision": 60, "languages": ["Draconic", "Dwarvish"],
+   "text": "Proud dragon-blooded folk who breathe the element of their ancestor.",
+   "traits": [
+    {"id": "breath-weapon", "label": "Breath Weapon", "code": true, "uses": {"n": "pb", "long": "all"}, "text": "In place of one attack: a 15 ft cone or a 30 ft line. Dexterity save, 1d10 damage of your ancestry, half on a success."},
+    {"id": "damage-resistance", "label": "Damage Resistance", "code": true, "text": "Resistance to the damage type of your ancestry."},
+    {"id": "darkvision", "label": "Darkvision", "text": "You see in the dark out to the range on your sheet."}
+   ],
+   "picks": {
+    "ancestry": {"label": "Draconic Ancestry", "default": "red", "options": {
+     "black": {"label": "Black (acid)", "resist": ["acid"]},
+     "blue": {"label": "Blue (lightning)", "resist": ["lightning"]},
+     "brass": {"label": "Brass (fire)", "resist": ["fire"]},
+     "bronze": {"label": "Bronze (lightning)", "resist": ["lightning"]},
+     "copper": {"label": "Copper (acid)", "resist": ["acid"]},
+     "gold": {"label": "Gold (fire)", "resist": ["fire"]},
+     "green": {"label": "Green (poison)", "resist": ["poison"]},
+     "red": {"label": "Red (fire)", "resist": ["fire"]},
+     "silver": {"label": "Silver (cold)", "resist": ["cold"]},
+     "white": {"label": "White (cold)", "resist": ["cold"]}}}
+   }
+  }
+ }
+}

@@ -1,0 +1,70 @@
+/* The minimap and its compass, bottom right (web/js/ui/minimap.js, compass.js; owner, 2026-11-22: a minimap with
+   the compass "in its top right corner, clearly visible, not too tiny"). The map's face and the compass's letters
+   turn with the camera (--turn), so both read as the board does. */
+#minimap {
+  position: absolute;
+  right: var(--edge); /* in from the corner, on the deck's line (css/hero-card.css) */
+  bottom: var(--edge);
+  width: var(--side);
+  height: var(--side);
+  z-index: 5; /* above the board, as the HUD (hud.css) */
+  pointer-events: none;
+}
+
+#minimap[hidden] {
+  display: none;
+}
+
+#minimap canvas {
+  position: absolute;
+  inset: var(--hole); /* inside the ring (css/hero-card.css) */
+  width: calc(100% - 2 * var(--hole));
+  height: calc(100% - 2 * var(--hole));
+  border-radius: 50%;
+  background: #0d0a07;
+  transform: rotate(var(--turn, 0deg));
+}
+
+#compass {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  z-index: 1; /* over the ring */
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1.5px solid #c9a24a;
+  background: radial-gradient(circle, #2a2118 0%, #15100b 100%);
+  box-shadow: 0 2px 8px #000a;
+}
+
+#compass .rose {
+  position: absolute;
+  inset: 0;
+  transform: rotate(var(--turn, 0deg));
+}
+
+#compass .rose span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  margin: -10px 0 0 -9px;
+  text-align: center;
+  font: 700 15px/20px var(--display);
+  color: #e8dcc0;
+}
+
+#compass .rose .n {
+  color: #ff6a4a;
+  transform: translateY(-21px);
+}
+#compass .rose .e {
+  transform: rotate(90deg) translateY(-21px);
+}
+#compass .rose .s {
+  transform: rotate(180deg) translateY(-21px);
+}
+#compass .rose .w {
+  transform: rotate(270deg) translateY(-21px);
+}

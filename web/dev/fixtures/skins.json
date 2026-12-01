@@ -1,0 +1,33 @@
+{
+ "pie-berry": {
+  "build": "pie",
+  "tint": "#8a1f3a",
+  "length": 0.3,
+  "grip": 0.5,
+  "rest": "flat"
+ },
+ "staff-crystal": {
+  "build": "staff",
+  "length": 1.05,
+  "grip": 0.42,
+  "rest": "up"
+ },
+ "dagger-steel": {
+  "build": "dagger",
+  "length": 0.3,
+  "grip": 0.12,
+  "rest": "forward"
+ },
+ "sword-bronze": {
+  "model": "props/Sword_Bronze.gltf",
+  "length": 0.62,
+  "grip": 0.1,
+  "rest": "forward"
+ },
+ "bow-yew": {
+  "build": "bow",
+  "length": 0.8,
+  "grip": 0.5,
+  "rest": "up"
+ }
+}

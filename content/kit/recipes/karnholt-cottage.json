@@ -1,0 +1,24 @@
+{
+ "id": "karnholt-cottage",
+ "about": "A low cottage of dark boards under old grey shingles, its door barred for the night.",
+ "walls": {
+  "piece": "wall-boards",
+  "tall": 2.0,
+  "tint": "#9a948c"
+ },
+ "roof": {
+  "kind": "hip",
+  "piece": "roof-shingle",
+  "pitch": 42,
+  "overhang": 0.34,
+  "tile": 1.8,
+  "tint": "#8c8c86",
+  "max": 4
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "window": null,
+ "dress": false,
+ "posts": "#2e2219",
+ "chimney": false
+}

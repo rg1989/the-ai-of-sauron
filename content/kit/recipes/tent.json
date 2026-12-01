@@ -1,0 +1,24 @@
+{
+ "id": "tent",
+ "about": "A big striped festival tent: canvas walls, a steep striped canvas roof that sags a little between the flagged poles at the ends of its ridge (roof.sag, squares), its stripes running from eave to ridge on every slope, with a scalloped valance round its edge.",
+ "walls": {
+  "piece": "wall-canvas",
+  "tall": 1.4
+ },
+ "roof": {
+  "kind": "hip",
+  "piece": "roof-canvas",
+  "pitch": 38,
+  "overhang": 0.24,
+  "tile": 2.6,
+  "tint": "#ffffff",
+  "max": 4.6,
+  "valance": 0.24,
+  "poles": true,
+  "sag": 0.4
+ },
+ "door": null,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

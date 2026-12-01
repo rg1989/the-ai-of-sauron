@@ -1,0 +1,22 @@
+{
+ "id": "pine-crooked",
+ "about": "A crooked mountain pine, bent by the wind off the pass.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "blocks": true,
+ "hides": true,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/pine-crooked.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.4,
+   "tint": "#46524a"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "sign-loaf-hanging",
+ "about": "The bakery's sign: a wooden post with an iron bracket, a painted loaf hanging from it by two chains (the kit's sign-loaf painting, its bracket and loaf; the post is the set's own).",
+ "hides": false,
+ "size": [
+  0.6,
+  0.3
+ ],
+ "parts": [
+  {
+   "shape": "cylinder",
+   "size": [
+    0.055,
+    1.62,
+    10,
+    0.048
+   ],
+   "at": [
+    0.29,
+    0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#7a5236"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.065,
+    0.08,
+    10
+   ],
+   "at": [
+    0.29,
+    1.62,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#6a4630"
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.52,
+    0.64
+   ],
+   "at": [
+    0.0,
+    0.9,
+    0.012
+   ],
+   "picture": "sign-loaf",
+   "crop": [
+    0,
+    0.107,
+    0.66,
+    0.49
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.52,
+    0.64
+   ],
+   "at": [
+    0.0,
+    0.9,
+    -0.012
+   ],
+   "turn": 180,
+   "picture": "sign-loaf",
+   "crop": [
+    0.66,
+    0.107,
+    0,
+    0.49
+   ]
+  }
+ ]
+}

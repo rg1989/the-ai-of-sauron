@@ -1,0 +1,23 @@
+{
+ "id": "rubble-timber",
+ "about": "Broken pit props and planks fallen in a heap: old dark timber with its grain, grey and worn at the ends.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "blocks": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/debris-wood.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-boards",
+   "paintTall": 0.9,
+   "tint": "#e6d2bc",
+   "grey": 0.1
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Heroes in play (dev)</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/hud.css" />
+    <link rel="stylesheet" href="/css/initiative.css" />
+    <link rel="stylesheet" href="/css/hud-corner.css" />
+    <link rel="stylesheet" href="/css/deck.css" />
+    <link rel="stylesheet" href="/css/overlays.css" />
+    <link rel="stylesheet" href="/css/heroes.css" />
+    <link rel="stylesheet" href="/css/heroes-cards.css" />
+    <link rel="stylesheet" href="/css/heroes-sheet.css" />
+    <link rel="stylesheet" href="/css/heroes-gear.css" />
+    <link rel="stylesheet" href="/css/heroes-spells.css" />
+    <link rel="stylesheet" href="/css/heroes-inventory.css" />
+    <link rel="stylesheet" href="/css/heroes-turn.css" />
+    <link rel="stylesheet" href="/css/heroes-level.css" />
+    <link rel="stylesheet" href="/css/heroes-rest.css" />
+    <link rel="stylesheet" href="/css/panel-frame.css" />
+    <link rel="stylesheet" href="/css/panel-hero.css" />
+    <link rel="stylesheet" href="/css/panel-tiles.css" />
+    <link rel="stylesheet" href="/css/panel-econ.css" />
+    <link rel="stylesheet" href="/css/panel-tip.css" />
+    <style>
+      body {
+        background: radial-gradient(ellipse at 40% 40%, #3a3a2a, #12100c 70%);
+      }
+      #devPanel {
+        position: fixed;
+        right: 8px;
+        top: 70px;
+        z-index: 30;
+        width: 170px;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        font: 12px var(--sans);
+      }
+      #devPanel button {
+        padding: 2px 6px;
+        font-size: 12px;
+      }
+      #devPanel[data-hide] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body data-phase="play" data-view="play">
+    <!--
+      The hero windows' second round (docs/heroes.md): the turn bar with its groups, the roll card with saving throws
+      and a feature's words, the level-up card with its picks, the rest note and the sheet's rest, on the fixtures
+      (web/dev/fixtures/heroes.js, hero-play.js) with a fake server (hero-play-server.js). This screen is Ana, the
+      host: Roman and Dottie are hers, she covers Nettle, Nina is Sam's.
+      The action panel (docs/action-panel.md) with the composer and the DM's ready replies is the deck at the foot.
+      Query: turn=<hero> (a fight on that hero's turn; nina is Sam's: another's turn), used=action|bonus|both,
+      slots=spent (Roman's slots of level 1 gone, one used this turn), marks=dodging,hidden (on the panel's hero),
+      seat=<1..3> (the picker's hero), replies=1, floor=closed, tip=<entry id> (its card open), roll=<0..3>,
+      level=<0..2|all>, picks=1 (the picks wait), rest=short|long, hero=<id>&view=sheet|inventory (a window),
+      sneak=roman,nina (those heroes sneak; outside a fight the panel's Sneak tile and Z toggle it), panel=0 (no
+      buttons).
+      window.playDev: {state, server, scene(query), roll(i), level(i), open(hero, view), ready}
+    -->
+    <section id="hud">
+      <div id="party" class="panel-free"></div>
+      <div id="top">
+        <div id="zone">Thimblewick</div>
+        <div id="initiative" hidden></div>
+        <div id="restNote" role="status" hidden></div>
+      </div>
+      <div id="deck">
+        <div id="replies" hidden></div>
+        <div id="panelbox">
+          <div id="turnbar" hidden></div>
+          <form id="composer" autocomplete="off">
+            <select id="heroPick" title="Who speaks" hidden></select>
+            <textarea id="draft" rows="1" placeholder="What do you do?" spellcheck="true"></textarea>
+            <button id="mic" type="button" class="icon" title="Hold to talk" aria-label="Hold to talk">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="11" rx="3" />
+                <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+              </svg>
+            </button>
+            <button id="send" type="submit" class="gold">Send</button>
+          </form>
+        </div>
+        <div id="composerNote" role="status"></div>
+      </div>
+      <div id="rollcard" hidden></div>
+    </section>
+    <div id="heroWindow" hidden></div>
+    <div id="levelUp" hidden></div>
+    <div id="toasts"></div>
+    <nav id="devPanel"></nav>
+    <script type="module" src="./heroes-play.js"></script>
+  </body>
+</html>

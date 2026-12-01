@@ -1,0 +1,14 @@
+{
+ "acolyte": {"label": "Acolyte", "abilities": ["int", "wis", "cha"], "feat": "magic-initiate", "list": "cleric", "skills": ["insight", "religion"], "tool": "calligrapher's supplies",
+  "kit": ["calligrapher's supplies", "book", "holy symbol", "parchment", "robe"],
+  "text": "You served in a temple: rites, prayers and long hours of study."},
+ "criminal": {"label": "Criminal", "abilities": ["dex", "con", "int"], "feat": "alert", "skills": ["sleight_of_hand", "stealth"], "tool": "thieves' tools",
+  "kit": ["daggers", "thieves' tools", "crowbar", "pouch", "traveler's clothes"],
+  "text": "You lived by theft, smuggling or worse, and learned to stay one step ahead."},
+ "sage": {"label": "Sage", "abilities": ["con", "int", "wis"], "feat": "magic-initiate", "list": "wizard", "skills": ["arcana", "history"], "tool": "calligrapher's supplies",
+  "kit": ["quarterstaff", "calligrapher's supplies", "book", "parchment", "robe"],
+  "text": "You spent your years among books and scrolls, hunting for lost lore."},
+ "soldier": {"label": "Soldier", "abilities": ["str", "dex", "con"], "feat": "savage-attacker", "skills": ["athletics", "intimidation"], "tool": "gaming set",
+  "kit": ["spear", "shortbow", "arrows", "gaming set", "healer's kit", "traveler's clothes"],
+  "text": "You trained for war and marched under a banner."}
+}

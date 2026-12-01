@@ -1,0 +1,113 @@
+{
+ "id": "balloon-bunch",
+ "about": "Three balloons on long strings, tied to a sandbag.",
+ "hides": false,
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Bag.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 0.5
+  },
+  {
+   "model": "kenney-nature-kit/crop_melon.glb",
+   "at": [
+    -0.14,
+    1.12,
+    0.04
+   ],
+   "turn": 0,
+   "scale": 0.85,
+   "squash": [
+    0.75,
+    1.15,
+    0.95
+   ],
+   "tint": "#e0443e",
+   "emit": 0.12
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.14,
+    0.38,
+    0.04
+   ],
+   "squash": [
+    0.12,
+    0.7400000000000001,
+    0.12
+   ],
+   "tint": "#eeeeee"
+  },
+  {
+   "model": "kenney-nature-kit/crop_melon.glb",
+   "at": [
+    0.12,
+    1.26,
+    -0.06
+   ],
+   "turn": 40,
+   "scale": 0.85,
+   "squash": [
+    0.75,
+    1.15,
+    0.95
+   ],
+   "tint": "#f2c230",
+   "emit": 0.12
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.12,
+    0.38,
+    -0.06
+   ],
+   "squash": [
+    0.12,
+    0.88,
+    0.12
+   ],
+   "tint": "#eeeeee"
+  },
+  {
+   "model": "kenney-nature-kit/crop_melon.glb",
+   "at": [
+    -0.02,
+    1.38,
+    0.1
+   ],
+   "turn": 80,
+   "scale": 0.85,
+   "squash": [
+    0.75,
+    1.15,
+    0.95
+   ],
+   "tint": "#3d8fe0",
+   "emit": 0.12
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.02,
+    0.38,
+    0.1
+   ],
+   "squash": [
+    0.12,
+    0.9999999999999999,
+    0.12
+   ],
+   "tint": "#eeeeee"
+  }
+ ]
+}

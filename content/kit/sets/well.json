@@ -1,0 +1,20 @@
+{
+ "id": "well",
+ "about": "A village well taller than a hero: a round wall of grey stones on the cobbles (its own top is the rim: no separate coping, whose side read as a pale band with a seam), a little red roof high on two leaning posts, a winch and a bucket on its rim.",
+ "size": [2.0, 2.0],
+ "blocks": true,
+ "hides": true,
+ "shaft": {"at": [0, 0, -0.416], "radius": 0.78, "deep": 3.2, "down": true},
+ "parts": [
+  {"shape": "ring", "size": [1.08, 0.78, 0.62, 32], "at": [0, 0, -0.416], "paint": "wall-stone", "paintTall": 1.2, "tint": "#ead8bf"},
+  {"shape": "box", "size": [0.12, 2.36, 0.12], "at": [0.9, 0.0, -0.416], "turn": -90, "lean": 12, "paint": "wall-plank", "paintTall": 1.0, "tint": "#9a6a44"},
+  {"shape": "box", "size": [0.12, 2.36, 0.12], "at": [-0.9, 0.0, -0.416], "turn": 90, "lean": 12, "paint": "wall-plank", "paintTall": 1.0, "tint": "#9a6a44"},
+  {"shape": "cylinder", "size": [0.05, 1.32, 10], "at": [0.66, 1.26, -0.416], "turn": -90, "lean": 90, "paint": "wall-plank", "paintTall": 1.0, "tint": "#7a5236"},
+  {"shape": "box", "size": [0.05, 0.22, 0.05], "at": [0.7, 1.12, -0.36], "paint": "wall-plank", "paintTall": 1.0, "tint": "#5a3a26"},
+  {"shape": "cylinder", "size": [0.012, 0.64, 6], "at": [0.2, 0.62, -0.416], "tint": "#c8b48a", "paint": "wall-plank", "paintTall": 1.0},
+  {"model": "props/Bucket_Wooden_1.gltf", "at": [0.2, 0.47, -0.416], "scale": 0.62},
+  {"shape": "box", "size": [1.3, 0.07, 0.07], "at": [0, 2.38, -0.416], "paint": "wall-plank", "paintTall": 1.0, "tint": "#7a5236"},
+  {"shape": "box", "size": [1.24, 0.05, 0.6], "at": [0, 2.21, -0.181], "lean": 36, "paint": "roof-shingle", "paintTall": 0.9, "tint": "#c86a4e"},
+  {"shape": "box", "size": [1.24, 0.05, 0.6], "at": [0, 2.21, -0.651], "lean": -36, "paint": "roof-shingle", "paintTall": 0.9, "tint": "#c86a4e"}
+ ]
+}

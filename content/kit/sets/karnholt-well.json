@@ -1,0 +1,114 @@
+{
+ "id": "karnholt-well",
+ "about": "The village well: a low ring of grey stones on the cobbles with a dark shaft, a bare winch on two posts and a bucket on its rim. No roof.",
+ "size": [
+  1.6,
+  1.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "shaft": {
+  "at": [
+   0,
+   0,
+   0
+  ],
+  "radius": 0.5,
+  "deep": 3.2,
+  "down": true
+ },
+ "parts": [
+  {
+   "shape": "ring",
+   "size": [
+    0.8,
+    0.62,
+    0.5,
+    32
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-stone",
+   "paintTall": 1.2,
+   "tint": "#a2b0a4"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.5,
+    0.1
+   ],
+   "at": [
+    0.72,
+    0.0,
+    0.0
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#8a7a6a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.1,
+    1.5,
+    0.1
+   ],
+   "at": [
+    -0.72,
+    0.0,
+    0.0
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#8a7a6a"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.05,
+    1.5,
+    10
+   ],
+   "at": [
+    0.75,
+    1.3,
+    0.0
+   ],
+   "turn": -90,
+   "lean": 90,
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#7a6a5c"
+  },
+  {
+   "shape": "cylinder",
+   "size": [
+    0.012,
+    0.7,
+    6
+   ],
+   "at": [
+    0.0,
+    0.62,
+    0.0
+   ],
+   "tint": "#a89a80",
+   "paint": "wall-boards",
+   "paintTall": 1.0
+  },
+  {
+   "model": "props/Bucket_Wooden_1.gltf",
+   "at": [
+    0.52,
+    0.62,
+    0.22
+   ],
+   "scale": 0.6
+  }
+ ]
+}

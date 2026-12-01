@@ -1,0 +1,48 @@
+{
+ "id": "grave-tools",
+ "about": "Old Marta's grave tools leaning in the corner of her shed: two spades worn bright at the edge.",
+ "size": [
+  0.7,
+  0.5
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/shovel.glb",
+   "at": [
+    -0.15,
+    0,
+    0
+   ],
+   "scale": 1.9,
+   "lean": 14,
+   "grey": 1,
+   "tint": "#8a7a66"
+  },
+  {
+   "model": "kenney-graveyard-kit/shovel.glb",
+   "at": [
+    0.15,
+    0,
+    0.05
+   ],
+   "scale": 1.9,
+   "lean": -10,
+   "turn": 30,
+   "grey": 1,
+   "tint": "#7c6e5c"
+  },
+  {
+   "model": "kenney-graveyard-kit/shovel-dirt.glb",
+   "at": [
+    0.0,
+    0,
+    0.35
+   ],
+   "scale": 1.2,
+   "grey": 1,
+   "tint": "#6a5a48"
+  }
+ ]
+}

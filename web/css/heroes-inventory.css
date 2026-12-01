@@ -1,0 +1,196 @@
+/* The inventory (web/js/ui/heroes/inventory.js), as the old game drew it: the slot tiles on both sides of the
+   hero's portrait (its armour class on top, its attacks at the foot), the bag beside it. */
+.inv-wrap {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.inv-doll {
+  display: grid;
+  grid-template-columns: auto 240px auto;
+  gap: 14px;
+  margin: 0;
+  padding: 16px;
+  border-radius: 18px;
+  background: radial-gradient(ellipse at 50% 35%, rgba(242, 194, 90, 0.08), rgba(0, 0, 0, 0.35) 70%);
+  border: 1px solid rgba(217, 164, 65, 0.25);
+}
+
+.inv-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inv-fig {
+  position: relative;
+  min-height: 340px;
+  border-radius: 16px;
+  border: 2px solid rgba(242, 194, 90, 0.55);
+  background: #2a231d center 20% / cover no-repeat;
+  box-shadow:
+    inset 0 -110px 60px -30px rgba(10, 7, 4, 0.95),
+    0 0 28px rgba(242, 194, 90, 0.18);
+}
+
+.inv-ac {
+  position: absolute;
+  left: 50%;
+  top: -14px;
+  width: 50px;
+  height: 58px;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+}
+
+.inv-ac svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: rgba(20, 14, 8, 0.9);
+  stroke: var(--gold);
+  stroke-width: 1.5;
+}
+
+.inv-ac b {
+  position: relative;
+  margin-top: -6px;
+  font: 700 21px var(--serif);
+  color: #ffe3a0;
+}
+
+.inv-ac span {
+  position: absolute;
+  bottom: 9px;
+  font: 600 9px var(--serif);
+  letter-spacing: 0.14em;
+  color: #a8946f;
+}
+
+.inv-dmg {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+  font: 13px var(--serif);
+  color: #d9caae;
+}
+
+.inv-dmg b {
+  font: 700 15px var(--serif);
+  color: #ffe3a0;
+}
+
+.gt {
+  width: 92px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 0 6px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+}
+
+.gt > .gt-i,
+.gt > .gt-o {
+  width: 78px;
+  height: 78px;
+  display: block;
+  overflow: hidden;
+  border-radius: 13px;
+  border: 1px solid rgba(217, 164, 65, 0.45);
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.gt-i img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gt > .gt-o {
+  object-fit: cover;
+  opacity: 0.6;
+  border-style: dashed;
+}
+
+.gt.both > .gt-i {
+  opacity: 0.32;
+  border-style: dashed;
+}
+
+.gt label {
+  font: 600 10px var(--serif);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a8946f;
+  white-space: nowrap;
+}
+
+.gt-n {
+  max-width: 92px;
+  text-align: center;
+  font: 13px/1.2 var(--serif);
+  color: #e9dcc3;
+}
+
+.gt:not(.full) .gt-n {
+  font-style: italic;
+  color: #7d705f;
+}
+
+.inv-bag {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  gap: 10px;
+  min-height: 120px;
+}
+
+.inv-it {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 6px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(217, 164, 65, 0.25);
+  font: 14px/1.2 var(--serif);
+  color: #e9dcc3;
+}
+
+.inv-it img {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  border: 1px solid rgba(217, 164, 65, 0.5);
+}
+
+@media (max-width: 1000px) {
+  .sh-cols {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
+  .sh-cols > .sh-col:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .inv-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .inv-doll {
+    justify-self: center;
+  }
+}

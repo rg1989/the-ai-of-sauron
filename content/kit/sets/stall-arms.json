@@ -1,0 +1,68 @@
+{
+ "id": "stall-arms",
+ "about": "An armourer's stall: a shield and a sword on the counter, a weapon rack and a training dummy beside it.",
+ "hides": false,
+ "cut": true,
+ "size": [
+  4.4,
+  1.5
+ ],
+ "parts": [
+  {
+   "model": "props/Stall_Empty.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "without": [
+    "MI_Trim_Metal"
+   ]
+  },
+  {
+   "model": "props/Shield_Wooden.gltf",
+   "at": [
+    -0.45,
+    1.16,
+    -0.22
+   ],
+   "lean": -12
+  },
+  {
+   "model": "props/Sword_Bronze.gltf",
+   "at": [
+    0.35,
+    0.87,
+    0.1
+   ],
+   "lean": -90,
+   "turn": 70
+  },
+  {
+   "model": "props/Axe_Bronze.gltf",
+   "at": [
+    0.3,
+    0.87,
+    -0.2
+   ],
+   "lean": -90
+  },
+  {
+   "model": "props/WeaponStand.gltf",
+   "at": [
+    1.75,
+    0,
+    0.0
+   ]
+  },
+  {
+   "model": "props/Dummy.gltf",
+   "at": [
+    -1.5,
+    0,
+    0.1
+   ],
+   "turn": 15
+  }
+ ]
+}

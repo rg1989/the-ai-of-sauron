@@ -1,0 +1,11 @@
+{
+ "id": "yard",
+ "about": "A low stone wall round an open yard, its grey stone warmed to sit with the warm cobbles. No roof.",
+ "walls": {"piece": "wall-stone", "tall": 0.7, "paintTall": 2.6, "tint": "#ead8bf"},
+ "roof": null,
+ "cap": "#e3d3bd",
+ "door": null,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

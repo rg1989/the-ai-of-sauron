@@ -1,0 +1,39 @@
+{
+ "id": "puffball-patch",
+ "about": "A patch of round pale mushrooms.",
+ "size": [
+  1.2,
+  1.2
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/mushroom_tanGroup.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 3.6
+  },
+  {
+   "model": "kenney-nature-kit/mushroom_tan.glb",
+   "at": [
+    0.42,
+    0,
+    0.3
+   ],
+   "scale": 2.8,
+   "turn": 60
+  },
+  {
+   "model": "kenney-nature-kit/mushroom_tan.glb",
+   "at": [
+    -0.4,
+    0,
+    -0.28
+   ],
+   "scale": 2.2,
+   "turn": 150
+  }
+ ]
+}

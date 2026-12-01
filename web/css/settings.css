@@ -1,0 +1,241 @@
+/* The settings panel (ui/settings/): a glass sheet at the left of the screen, clear of the roll card at the right
+   (overlays.css #rollcard: its width, the gutter and its 12px), full height, scrolling inside itself. Tabs in
+   Cinzel; rows of a label and its controls; the plain and gold buttons of base.css. Over every menu screen
+   (body[data-view] title, stories, name, waiting, lobby: play/screen.js), where there is no board, it stands in
+   the middle, also over a game in play. Above the lobby (10) and the board's parts, under the hover
+   tip (19), the toasts (20, so "Saved." shows over it), the confirm (21) and the fault line (30). */
+
+#settings {
+  position: fixed;
+  z-index: 18;
+  top: var(--gutter);
+  bottom: var(--gutter);
+  left: var(--gutter);
+  width: min(620px, calc(100vw - max(250px, min(360px, 42vw)) - 3 * var(--gutter) - 12px));
+  min-width: min(420px, calc(100vw - 2 * var(--gutter)));
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+}
+
+/* There its top stands where the tallest tab (DM with its editor open, about 700 px) would be in the middle, and
+   each tab grows down from it, so the top and the tab row stay where they are when a tab is clicked (menu critic:
+   a panel centred on each tab's height jumped by up to 220 px); a short window scrolls inside. */
+body[data-view="title"] #settings,
+body[data-view="stories"] #settings,
+body[data-view="name"] #settings,
+body[data-view="waiting"] #settings,
+body[data-view="lobby"] #settings {
+  left: 50%;
+  transform: translateX(-50%);
+  top: max(var(--gutter), calc(50vh - 350px));
+}
+
+#settings .panel {
+  display: flex;
+  flex-direction: column;
+  max-height: 100%;
+  min-height: 0;
+  pointer-events: auto;
+  background: rgba(16, 13, 11, 0.94);
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+#settings header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px 6px;
+}
+
+#settings h2 {
+  margin: 0;
+  font: 600 22px var(--display);
+  letter-spacing: 0.1em;
+  color: var(--gold-bright);
+}
+
+#settings h3 {
+  margin: 14px 0 6px;
+  font: 600 15px var(--display);
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+}
+
+/* ---- the tabs */
+#settings .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+#settings .tab {
+  padding: 8px 14px 7px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: 600 13px var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#settings .tab:hover {
+  color: var(--text);
+}
+
+#settings .tab.chosen {
+  color: var(--gold-bright);
+  border-bottom-color: var(--gold-bright);
+}
+
+#settings .panes {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  min-height: 0;
+  padding: 6px 18px 18px;
+}
+
+/* ---- rows, fields and lines */
+#settings .set-lead {
+  margin: 10px 0 8px;
+  color: var(--text);
+}
+
+#settings .set-note,
+#settings .set-about {
+  margin: 8px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+#settings .set-row {
+  display: grid;
+  grid-template-columns: 130px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+#settings .set-row > :nth-child(2):last-child {
+  grid-column: 2 / 4;
+}
+
+#settings .set-label {
+  font: 600 13px var(--display);
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+
+#settings .set-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#settings .set-buttons button {
+  min-width: 64px;
+  padding: 5px 12px;
+  font: 600 13px var(--display);
+}
+
+#settings .set-buttons button.plain {
+  color: var(--text);
+}
+
+#settings .set-input {
+  width: 100%;
+  min-width: 0;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: rgba(8, 6, 5, 0.7);
+  color: var(--text);
+  font: 16px var(--serif);
+  user-select: text;
+}
+
+#settings .set-input:focus {
+  outline: none;
+  border-color: var(--gold-bright);
+}
+
+#settings .set-range {
+  width: 100%;
+  accent-color: var(--gold);
+}
+
+#settings .set-value,
+#settings .key-status {
+  min-width: 52px;
+  font: italic 14px var(--serif);
+  color: var(--muted);
+  text-align: right;
+}
+
+#settings .key-status.is-set {
+  color: var(--good);
+}
+
+#settings .set-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+#settings .set-actions button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+#settings .set-line,
+#settings .test-line {
+  margin: 8px 0 0;
+  min-height: 1.2em;
+  font: 15px var(--serif);
+  color: var(--gold-pale);
+}
+
+#settings .set-line:empty,
+#settings .test-line:empty {
+  min-height: 0;
+  margin: 0;
+}
+
+/* ---- the difficulty in Settings > Game (difficulty.css styles the control itself) */
+#settings .difficulty.in-settings {
+  align-items: flex-start;
+  margin: 10px 0;
+}
+
+#settings .difficulty.in-settings .row {
+  justify-content: flex-start;
+}
+
+#settings .difficulty.in-settings .about {
+  text-align: left;
+}
+
+/* A short window (1024x768): tighter rows, so the Keys list fits with little scrolling. */
+@media (max-height: 820px) {
+  #settings .set-row {
+    margin: 6px 0;
+  }
+
+  #settings .keys {
+    gap: 2px;
+  }
+
+  #settings .keyrow .key {
+    padding: 2px 12px;
+  }
+}

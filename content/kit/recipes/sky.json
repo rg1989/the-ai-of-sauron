@@ -1,0 +1,7 @@
+{
+ "id": "sky",
+ "about": "Open sky round a peak: the ground falls away, cliff sides hang under its rim, and a sheet of clouds drifts far below. For a map's \"drop\".",
+ "walls": {"piece": "wall-cliff", "tall": 3, "foot": 0.4},
+ "roof": null,
+ "under": {"piece": "sky-clouds", "deep": 7, "tile": 14, "drift": [0.25, 0.08]}
+}

@@ -1,0 +1,78 @@
+{
+ "act": "the-invitation",
+ "style": "A dark gothic horror painting for a serious game for adults: realistic and painterly, like film concept art. Real adult people with true-to-life proportions; nothing cartoon, nothing stylized. Muted colours, deep shadows, candlelight, firelight and cold moonlight. The place is a remote mountain village in eastern Europe, about the year 1750. A wide picture with one clear subject. No text, no letters, no frame, no border.",
+ "cards": {
+  "cover": {
+   "kind": "cover",
+   "aspect": "16:9",
+   "text": "Seen from the snowy village street at dusk: a tall, lean nobleman in a black and deep red brocade coat stands with his back to us at the closed door of an inn, one pale hand raised to knock. Warm firelight shows under the door and through the cracks of the shutters. Every other house is dark and barred. Far above, on a crag, a castle stands black against the last red light of the sky."
+  },
+  "pass-closes": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "A mountain pass at dusk. A great rockfall thunders down across the narrow road in a cloud of dust and snow, just behind four small travellers on foot who turn to look back. Ahead of them the road winds down to a small village where every shutter is closed and one bell tower stands. Above the valley a castle on a crag."
+  },
+  "lord-at-the-door": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "Seen from inside a village inn at night: the heavy door stands open to the dark, and just outside the threshold, not one step in, stands a tall, pale nobleman of about forty in a black and deep red brocade coat and a white neckcloth, courteous and calm, one hand on his heart, waiting to be asked in. Snow falls behind him. The warm firelight of the room stops at the doorstep and does not reach him."
+  },
+  "crypt-opens": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "A family crypt under an old mausoleum. Worn stone stairs come down into a vaulted chamber; an iron gate hangs ajar. In the middle stands a great stone coffin whose heavy lid has been pushed aside from within. Candle stubs burn low on the floor, roots hang from the ceiling, and cold blue moonlight falls down the stairs."
+  },
+  "interlude-inn-room": {
+   "kind": "interlude",
+   "aspect": "16:9",
+   "text": "A small, warm bedroom under the roof of a village inn at night, seen from the door. A wide bed with rumpled linen and a wool blanket thrown back, one candle burning low on a table beside two cups, a dress and a man's coat left over the back of a chair, boots on the floor, frost on the small window. Nobody is in the picture. The mood is warm, private and tender."
+  },
+  "interlude-sabine": {
+   "kind": "interlude",
+   "aspect": "16:9",
+   "text": "A candle-lit guest room hung with dark red cloth. A beautiful, pale noblewoman of about thirty with long black hair, in a white silk nightgown that has slipped from one shoulder, leans close over a person who sits in a chair with their back to us, her lips at their neck, one hand in their hair. On the wall behind them hangs a tall mirror in a gilded frame: it shows the chair and the candles, but not her. The mood is sensual and dangerous. No nudity."
+  },
+  "ground-karnholt": {
+   "kind": "ground",
+   "aspect": "4:3",
+   "style": "A top-down map painting for a tabletop game, seen from straight above with no perspective at all (a flat plan view), showing ONLY the ground and the bare floors of a place. No walls, no roofs, no furniture, no trees, no bushes, no objects, no people, no animals, no cast shadows, no grid lines, no text, no labels, no frame. Realistic and painterly, serious, with muted cold colours.",
+   "text": "The ground of a small mountain village at dusk in early winter, north at the top. Frozen dark earth with patches of thin snow and dead grass covers the picture. In the middle is a village square of worn grey cobblestones with one small round ring of stones for a well at its centre. A wide rutted dirt road runs from the middle of the bottom edge up into the square, and a narrower road leaves the square at the top and runs to the middle of the top edge. A cobbled lane runs from the square to the middle of the right edge. North of the square, a long rectangular floor of pale stone slabs lies east to west (a church), with a smaller square stone floor joined to its west end (a bell tower). West of the square, a large L-shaped floor of dark timber boards (an inn) with a yard of packed earth beside it. South-east of the square, a rectangular stone floor (a large house). South-west of the square, three small rectangular floors of timber boards (cottages) each on its own short dirt path, and one square floor of dark flagstones (a smithy). Near the right edge beside the lane, one small timber floor (a hut). All floors are simple flat rectangles aligned to the picture's edges, with clear earth between them."
+  },
+  "ground-churchyard": {
+   "kind": "ground",
+   "aspect": "4:3",
+   "style": "A top-down map painting for a tabletop game, seen from straight above with no perspective at all (a flat plan view), showing ONLY the ground and the bare floors of a place. No walls, no roofs, no furniture, no trees, no bushes, no objects, no people, no animals, no cast shadows, no grid lines, no text, no labels, no frame. Realistic and painterly, serious, with muted cold colours.",
+   "text": "The ground of an old walled churchyard on a winter night, north at the top. Frozen dark earth with patches of thin snow and dead grass covers the picture. A gravel path enters at the middle of the left edge (a gate) and runs east across the picture, with a branch that turns north to the top right. Along the path lie neat rows of grave plots: small rectangles of darker, slightly raised earth. Three of the plots near the middle are open graves: black rectangular pits with loose earth heaped beside them. In the top right corner is a large rectangular floor of grey stone slabs (a mausoleum) with a smaller square stone floor joined to its south side (its porch). In the bottom right is one small square floor of dark timber boards (a tool shed). In the bottom left is a ring of bare frozen earth around one round patch of dark soil (where an old tree stands). All floors are simple flat rectangles aligned to the picture's edges, with clear earth between them."
+  },
+  "interlude-ilona": {
+   "kind": "interlude",
+   "aspect": "16:9",
+   "text": "A young woman's plain bedroom in a stone village house at night, seen from the door. A narrow bed with a patchwork quilt turned back, a barred window with moonlight falling through it across the floor, a string of garlic hung on the window frame, a single candle and a narrow dark ribbon lying on a small table, a shawl over a chair. Nobody is in the picture. The mood is tender, sad and a little afraid."
+  },
+  "interlude-luca": {
+   "kind": "interlude",
+   "aspect": "16:9",
+   "text": "The hayloft of a village stable on a winter night, seen from the ladder. Deep hay with a soldier's dark blue coat and a wool blanket spread on it, a lantern hung low from a beam, a sword belt hung on a nail, breath-fogged cold air, snow drifting past a small open hatch. Nobody is in the picture. The mood is warm, young and reckless."
+  },
+  "interlude-lord": {
+   "kind": "interlude",
+   "aspect": "16:9",
+   "text": "At a tall iron gate on a mountain road at night, seen from behind a traveller's shoulder: a tall, pale nobleman of about forty in a black and deep red brocade coat stands very close on the other side of the open gate and holds out one pale hand, palm up, in invitation, looking straight at us with a calm half smile. Moonlight, drifting snow, and the black shape of a castle far above. The mood is seductive and deadly. No nudity."
+  },
+  "intro-prologue": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "Seen from high above at dusk: the Carrow Pass, a narrow snowy road climbing between black mountains, and far below it Karnholt Vale, a deep valley where the sun has already gone behind the peaks. A thin line of four tiny travellers on foot crosses the pass, small against the mountains, lanterns unlit. Cold blue snow, the last red of the sky over the ridges, a sense of dread and loneliness. No text."
+  },
+  "intro-opening": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "Dusk at the bottom of a frightened mountain village in early winter: a rutted snowy road leads up to a small round square of cobbles round an old stone well. Beside the well stands a young officer in a blue coat with a sword, watching. To the left, warm candlelight still shows in the windows of a timbered inn with a hanging lantern sign; every other shutter is closed. To the right stands a grey stone church with a bell tower. Far above, on a black crag, a castle stands against the last red of the sky. Thin snow, cold blue shadows, iron street lamps just lit. No text."
+  },
+  "the-lords-invitation": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "Night in a snowy village churchyard with crooked gravestones and an iron fence, seen from behind four small figures standing in the snow and looking up. Far above the valley on a black crag stands a great castle, and its windows are lighting one after another, warm gold light spreading along its walls in the dark like a house waking for guests. Cold blue moonlight on the snow, falling flakes, dread and awe."
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "crystal-white",
+ "about": "A cluster of pale ice-blue crystals that glows in the dark.",
+ "size": [0.8, 0.8],
+ "parts": [
+  {"model": "cropots-crystals/crystal_4.glb", "at": [-0.015, -0.0, 0.106], "scale": 0.14, "tint": "#e6f3ff", "emit": 0.7, "bright": 0.55}
+ ],
+ "glows": [
+  {"at": [0, 0.71, 0], "colour": "#b8dcff", "size": 1.7}
+ ]
+}

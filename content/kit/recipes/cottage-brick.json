@@ -1,0 +1,11 @@
+{
+ "id": "cottage-brick",
+ "about": "A brick and timber cottage under red clay tiles, a red arched door and tall arched windows.",
+ "walls": {"piece": "wall-brick", "tall": 2.2},
+ "roof": {"kind": "gable", "piece": "roof-tile", "gable": "gable-brick", "pitch": 34, "overhang": 0.34, "tile": 1.5, "tint": "#ffffff", "max": 4},
+ "door": "door-red",
+ "window": "window-arched",
+ "dress": true,
+ "posts": "#6b4521",
+ "chimney": true
+}

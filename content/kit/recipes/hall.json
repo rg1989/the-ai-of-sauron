@@ -1,0 +1,11 @@
+{
+ "id": "hall",
+ "about": "A big half-timbered hall with a slate hip roof.",
+ "walls": {"piece": "wall-timber", "tall": 2.4},
+ "roof": {"kind": "hip", "piece": "roof-slate", "pitch": 34, "overhang": 0.34, "tile": 1.9, "tint": "#d8d0e2", "max": 4.1},
+ "door": "door-round",
+ "window": "window-shutter",
+ "dress": true,
+ "posts": "#4a2f1c",
+ "chimney": false
+}

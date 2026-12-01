@@ -1,0 +1,20 @@
+{
+ "id": "toll-booth",
+ "about": "A little striped booth where a toll is taken.",
+ "hides": true,
+ "size": [
+  1.2,
+  2.2
+ ],
+ "parts": [
+  {
+   "model": "quaternius-lowpoly-village/MarketStand_2.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.0
+  }
+ ]
+}

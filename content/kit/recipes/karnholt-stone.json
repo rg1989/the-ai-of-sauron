@@ -1,0 +1,25 @@
+{
+ "id": "karnholt-stone",
+ "about": "A house of grey stone under dark slates: the headman's house, or a smithy, built to last and to keep out the night, its shutters barred.",
+ "walls": {
+  "piece": "wall-stone",
+  "tall": 2.2,
+  "tint": "#949ca4"
+ },
+ "roof": {
+  "kind": "gable",
+  "piece": "roof-slate",
+  "gable": "gable-fieldstone",
+  "gableTint": "#4a6a9e",
+  "pitch": 36,
+  "overhang": 0.3,
+  "tile": 1.9,
+  "tint": "#7e8e64",
+  "max": 4
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

@@ -1,0 +1,175 @@
+{
+ "id": "karnholt-bar-counter",
+ "about": "The inn's bar counter: a long, high counter of dark, worn planks with a scarred top, mugs and a bottle on it and a candle burning low.",
+ "size": [
+  2.4,
+  0.66
+ ],
+ "blocks": true,
+ "hides": false,
+ "glows": [
+  {
+   "at": [
+    -0.3,
+    1.2,
+    -0.14
+   ],
+   "colour": "#ffb35c",
+   "size": 0.7
+  }
+ ],
+ "parts": [
+  {
+   "shape": "box",
+   "size": [
+    2.3,
+    0.88,
+    0.48
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#8a7a6a"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.88,
+    0.03
+   ],
+   "at": [
+    -1.13,
+    0,
+    0.25
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#3a2e26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.88,
+    0.03
+   ],
+   "at": [
+    -0.38,
+    0,
+    0.25
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#3a2e26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.88,
+    0.03
+   ],
+   "at": [
+    0.38,
+    0,
+    0.25
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#3a2e26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    0.07,
+    0.88,
+    0.03
+   ],
+   "at": [
+    1.13,
+    0,
+    0.25
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#3a2e26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.3,
+    0.06,
+    0.03
+   ],
+   "at": [
+    0,
+    0.4,
+    0.25
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#3a2e26"
+  },
+  {
+   "shape": "box",
+   "size": [
+    2.44,
+    0.06,
+    0.64
+   ],
+   "at": [
+    0,
+    0.88,
+    0.02
+   ],
+   "paint": "wall-boards",
+   "paintTall": 1.0,
+   "tint": "#6a5a4c"
+  },
+  {
+   "model": "props/Mug.gltf",
+   "at": [
+    -0.78,
+    0.94,
+    0.12
+   ],
+   "scale": 1.5,
+   "tint": "#6e665e"
+  },
+  {
+   "model": "props/Mug.gltf",
+   "at": [
+    0.64,
+    0.94,
+    0.06
+   ],
+   "turn": 40,
+   "scale": 1.5,
+   "tint": "#6e665e"
+  },
+  {
+   "model": "props/Bottle_1.gltf",
+   "at": [
+    0.12,
+    0.94,
+    -0.12
+   ],
+   "scale": 1.4,
+   "tint": "#6e665e"
+  },
+  {
+   "model": "props/CandleStick.gltf",
+   "at": [
+    -0.3,
+    0.94,
+    -0.14
+   ],
+   "scale": 1.0
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "beehives",
+ "about": "Two straw beehives on a little wooden stand.",
+ "hides": false,
+ "size": [
+  1.3,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "quaternius-lowpoly-village/Bench_1.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.9
+  },
+  {
+   "model": "quaternius-lowpoly-village/Hay.glb",
+   "at": [
+    -0.32,
+    0.6,
+    0.08
+   ],
+   "scale": 3.4,
+   "squash": [
+    1.5,
+    0.85,
+    1.5
+   ]
+  },
+  {
+   "model": "quaternius-lowpoly-village/Hay.glb",
+   "at": [
+    0.32,
+    0.6,
+    0.08
+   ],
+   "scale": 3.4,
+   "squash": [
+    1.5,
+    0.85,
+    1.5
+   ],
+   "turn": 50
+  }
+ ]
+}

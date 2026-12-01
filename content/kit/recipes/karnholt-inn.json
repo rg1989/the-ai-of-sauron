@@ -1,0 +1,29 @@
+{
+ "id": "karnholt-inn",
+ "about": "The Last Lantern: a big, old half-timbered inn, its plaster gone grey and its beams near black, under a dark slate roof.",
+ "walls": {
+  "piece": "wall-timber",
+  "inside": "wall-boards",
+  "tall": 2.3,
+  "tint": "#646266"
+ },
+ "roof": {
+  "kind": "gable",
+  "piece": "roof-slate",
+  "gable": "gable-timber",
+  "gableTint": "#646266",
+  "pitch": 38,
+  "overhang": 0.34,
+  "tile": 1.9,
+  "tint": "#7e8e64",
+  "max": 4.4
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "doubleDoor": true,
+ "window": "window-arched",
+ "windowTint": "#9a7a5a",
+ "dress": false,
+ "posts": "#2e2219",
+ "chimney": false
+}

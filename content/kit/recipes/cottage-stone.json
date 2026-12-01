@@ -1,0 +1,10 @@
+{
+ "id": "cottage-stone",
+ "about": "A rough fieldstone cottage under mossy wooden shingles, a blue stable door and small red-shuttered windows.",
+ "walls": {"piece": "wall-fieldstone", "tall": 2.1},
+ "roof": {"kind": "gable", "piece": "roof-shingle", "gable": "gable-fieldstone", "pitch": 38, "overhang": 0.3, "tile": 1.8, "tint": "#f4f1ea", "max": 4},
+ "door": "door-blue",
+ "window": "window-small",
+ "dress": true,
+ "chimney": true
+}

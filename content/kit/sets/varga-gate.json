@@ -1,0 +1,100 @@
+{
+ "id": "varga-gate",
+ "about": "The lord's gate across the castle road: tall iron bars between two stone pillars, with iron railings either side. It is shut, and it has no lock.",
+ "size": [
+  4.8,
+  0.5
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/pillar-square.glb",
+   "at": [
+    -1.7,
+    0,
+    0
+   ],
+   "scale": 2.6,
+   "grey": 1,
+   "tint": "#7d7e7a",
+   "lampLight": 0.12
+  },
+  {
+   "model": "kenney-graveyard-kit/pillar-square.glb",
+   "at": [
+    1.7,
+    0,
+    0
+   ],
+   "scale": 2.6,
+   "grey": 1,
+   "tint": "#7d7e7a",
+   "lampLight": 0.12
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence.glb",
+   "at": [
+    -0.7,
+    0,
+    0.0
+   ],
+   "scale": 1.4,
+   "squash": [
+    1,
+    1.7,
+    1
+   ],
+   "grey": 1,
+   "tint": "#3e3c3a"
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence.glb",
+   "at": [
+    0.7,
+    0,
+    0.0
+   ],
+   "scale": 1.4,
+   "squash": [
+    1,
+    1.7,
+    1
+   ],
+   "grey": 1,
+   "tint": "#3e3c3a"
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence-border.glb",
+   "at": [
+    -2.25,
+    0,
+    0.18
+   ],
+   "scale": 0.95,
+   "squash": [
+    1.0,
+    2.2,
+    1.0
+   ],
+   "grey": 1,
+   "tint": "#3e3c3a"
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence-border.glb",
+   "at": [
+    2.25,
+    0,
+    0.18
+   ],
+   "scale": 0.95,
+   "squash": [
+    1.0,
+    2.2,
+    1.0
+   ],
+   "grey": 1,
+   "tint": "#3e3c3a"
+  }
+ ]
+}

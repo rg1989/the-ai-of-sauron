@@ -1,0 +1,20 @@
+{
+ "id": "sign-single",
+ "about": "A wooden sign on a post.",
+ "hides": false,
+ "size": [
+  0.6,
+  0.3
+ ],
+ "parts": [
+  {
+   "model": "kenney-survival-kit/signpost-single.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 3.2
+  }
+ ]
+}

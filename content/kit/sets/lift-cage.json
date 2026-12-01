@@ -1,0 +1,21 @@
+{
+ "id": "lift-cage",
+ "about": "A timber lift cage under a little roof.",
+ "hides": false,
+ "size": [
+  2.0,
+  2.4
+ ],
+ "parts": [
+  {
+   "model": "quaternius-lowpoly-village/Gazebo.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.9
+  }
+ ],
+ "blocks": false
+}

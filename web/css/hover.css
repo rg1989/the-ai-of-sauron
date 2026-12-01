@@ -1,0 +1,99 @@
+/* The name label under the pointer (ui/hover-label.js): the icon of what a click does (ui/cursors.js), the thing's
+   name, then what a click does in smaller type, the spells on it and, on a hostile, "Hold Shift: what it sees";
+   and the line of who is watching (ui/watchers.js), small at the top right under the corner buttons. */
+
+#hoverTip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 14;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 320px;
+  padding: 5px 10px 6px;
+  border-radius: 7px;
+  background: rgba(16, 13, 11, 0.86);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  color: var(--text);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+#hoverTip[hidden] {
+  display: none;
+}
+
+#hoverTip .words {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+#hoverTip .act {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+#hoverTip .act[hidden] {
+  display: none;
+}
+
+#hoverTip .name {
+  font: 600 14px var(--serif);
+  color: var(--gold-pale);
+}
+
+#hoverTip .hint {
+  font: 12px var(--sans);
+  color: var(--muted);
+}
+
+#watchers {
+  position: absolute;
+  top: calc(var(--gutter) + 52px);
+  right: var(--gutter);
+  max-width: 260px;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font: 12px var(--sans);
+  color: var(--muted);
+  pointer-events: none;
+}
+
+#watchers[hidden] {
+  display: none;
+}
+
+#hoverTip .name::first-letter {
+  text-transform: uppercase;
+}
+
+#hoverTip .marks {
+  font: italic 12px var(--serif);
+  color: #e9cf8e;
+}
+
+/* a hostile's "Hold Shift: what it sees" (docs/sight-and-sneak.md section 5), in the overlay's own yellow */
+#hoverTip .watch {
+  font: 11px var(--sans);
+  letter-spacing: 0.02em;
+  color: #f3dc78;
+}
+
+/* how a person feels about the party, "likes you" (docs/decisions.md section 5) */
+#hoverTip .feels {
+  font: italic 12px var(--sans);
+  color: #d9c8a6;
+}
+
+#hoverTip .feels[hidden],
+#hoverTip .marks[hidden],
+#hoverTip .watch[hidden],
+#hoverTip .hint[hidden] {
+  display: none;
+}

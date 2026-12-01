@@ -1,0 +1,248 @@
+{
+ "runaway-bestiary/roman": {
+  "file": "art/models/runaway-bestiary/roman.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [
+   {
+    "from": [
+     0.05,
+     1.11,
+     -0.44
+    ],
+    "to": [
+     -0.308,
+     -0.527,
+     0.371
+    ],
+    "radius": 0.04,
+    "end": 0.3,
+    "end_radius": 0.1,
+    "what": "the staff on his back: he holds his quarterstaff in his hand"
+   }
+  ],
+  "looks": "a young half-elf sage in a blue coat",
+  "emotes": [
+   "art/models/runaway-bestiary/roman.emotes-1.glb",
+   "art/models/runaway-bestiary/roman.emotes-2.glb",
+   "art/models/runaway-bestiary/roman.emotes-3.glb",
+   "art/models/runaway-bestiary/roman.emotes-4.glb",
+   "art/models/runaway-bestiary/roman.emotes-5.glb",
+   "art/models/runaway-bestiary/roman.emotes-6.glb",
+   "art/models/runaway-bestiary/roman.emotes-7.glb",
+   "art/models/runaway-bestiary/roman.emotes-8.glb"
+  ]
+ },
+ "runaway-bestiary/nina": {
+  "file": "art/models/runaway-bestiary/nina.rigged.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 0.95,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "an elven bard in a green dress",
+  "emotes": [
+   "art/models/runaway-bestiary/nina.emotes-1.glb",
+   "art/models/runaway-bestiary/nina.emotes-2.glb",
+   "art/models/runaway-bestiary/nina.emotes-3.glb",
+   "art/models/runaway-bestiary/nina.emotes-4.glb",
+   "art/models/runaway-bestiary/nina.emotes-5.glb",
+   "art/models/runaway-bestiary/nina.emotes-6.glb",
+   "art/models/runaway-bestiary/nina.emotes-7.glb",
+   "art/models/runaway-bestiary/nina.emotes-8.glb"
+  ]
+ },
+ "runaway-bestiary/nib": {
+  "file": "art/models/runaway-bestiary/nib.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "a rust-red kobold with a clipboard at his hip and a quill behind his ear"
+ },
+ "runaway-bestiary/gorp": {
+  "file": "art/models/runaway-bestiary/gorp.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "a stout kobold with a basket of pies on his back"
+ },
+ "runaway-bestiary/fizzwick": {
+  "file": "art/models/runaway-bestiary/fizzwick.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "a twitchy kobold"
+ },
+ "runaway-bestiary/nubbin": {
+  "file": "art/models/runaway-bestiary/nubbin.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "the smallest kobold, in a hat"
+ },
+ "creatures/kobold": {
+  "file": "art/models/creatures/kobold.rigged.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [
+   "idle",
+   "walk",
+   "attack",
+   "hit",
+   "fall"
+  ],
+  "bones": {
+   "right": "R_Hand",
+   "left": "L_Hand",
+   "head": "Head",
+   "back": "Spine02"
+  },
+  "hide": [],
+  "looks": "a kobold"
+ },
+ "runaway-bestiary/folio": {
+  "file": "art/models/runaway-bestiary/folio.glb",
+  "front": 280,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "fly",
+  "clips": [],
+  "bones": {},
+  "hide": [],
+  "looks": "a big, battered leather book with a gold clasp"
+ },
+ "runaway-bestiary/professor-barnaby-quillfeather": {
+  "file": "art/models/runaway-bestiary/professor-barnaby-quillfeather.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "hide": [],
+  "looks": "a tiny old gnome wizard"
+ },
+ "runaway-bestiary/mayor-hollyhock-butterbun": {
+  "file": "art/models/runaway-bestiary/mayor-hollyhock-butterbun.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "hide": [],
+  "looks": "a round, rosy halfling mayor"
+ },
+ "runaway-bestiary/maple-crumbsworth": {
+  "file": "art/models/runaway-bestiary/maple-crumbsworth.glb",
+  "front": 270,
+  "size": "medium",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "hide": [],
+  "looks": "a tall, floury baker"
+ },
+ "runaway-bestiary/snikk": {
+  "file": "art/models/runaway-bestiary/snikk.glb",
+  "front": 270,
+  "size": "small",
+  "tall": 1.0,
+  "moves": "walk",
+  "clips": [],
+  "bones": {},
+  "hide": [],
+  "looks": "a small kobold in a sock waistcoat"
+ }
+}

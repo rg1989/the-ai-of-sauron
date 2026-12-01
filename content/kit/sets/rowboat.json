@@ -1,0 +1,42 @@
+{
+ "id": "rowboat",
+ "about": "A small boat tied up at a jetty, a paddle lying in it; its planks and paddle painted wood with grain, the inside darker.",
+ "blocks": false,
+ "size": [
+  0.7,
+  2.5
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/canoe.glb",
+   "at": [
+    0,
+    0.02,
+    0
+   ],
+   "scale": 2.1,
+   "paints": {
+    "wood": "wall-plank",
+    "leafsFall": "wall-plank"
+   },
+   "tints": {
+    "leafsFall": "#5e4030"
+   },
+   "tint": "#a87c56",
+   "paintTall": 0.9
+  },
+  {
+   "model": "kenney-nature-kit/canoe_paddle.glb",
+   "at": [
+    0.05,
+    0.2,
+    0.1
+   ],
+   "turn": 8,
+   "scale": 2.1,
+   "paint": "wall-plank",
+   "tint": "#9a7050",
+   "paintTall": 0.9
+  }
+ ]
+}

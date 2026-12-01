@@ -1,0 +1,169 @@
+{
+ "act": {
+  "id": "test-act",
+  "name": "The Test",
+  "overview": "A test.",
+  "tone": "kind",
+  "intensity": "gentle",
+  "prologue": "Once.",
+  "opening": "Morning in the meadow.",
+  "house_rules": ["Only who and what is on the board exists."],
+  "public_facts": ["The hole goes down to the cave."],
+  "zones": [
+   {"zone": "meadow", "opens": "start", "start": true},
+   {"zone": "cave", "opens": "start"},
+   {"zone": "forest", "opens": {"pages": 2}, "built": false}
+  ],
+  "people": [
+   {
+    "id": "folio",
+    "name": "Folio",
+    "kind": "person",
+    "model": "book",
+    "zone": "meadow",
+    "cell": "B2",
+    "side": "friend",
+    "follows": "party",
+    "persona": "Folio, a flying book.",
+    "voice": "folio",
+    "stats": {"hp": 10, "ac": 12, "speed": 6, "init": 0, "attacks": []}
+   },
+   {
+    "id": "nib",
+    "name": "Nib",
+    "kind": "kobold",
+    "zone": "meadow",
+    "cell": "C2",
+    "side": "foe",
+    "talks": false,
+    "holds": {"right": {"item": "pie"}},
+    "persona": "Nib, a kobold with a pie in his hand.",
+    "ways": {"beat": "Hit him.", "befriend": "Be nice.", "trick": "Point away."},
+    "flees": {"when": "alone", "to": "D3", "exit": "D4", "then": {"zone": "cave", "cell": "D2"}},
+    "voice": "nib"
+   }
+  ],
+  "companion": "folio",
+  "quests": [{"id": "pies", "name": "Pies", "summary": "Find the pies.", "giver": "nib", "hidden": false}],
+  "cutscenes": [
+   {
+    "id": "hello",
+    "title": "Hello",
+    "when": {"start": true},
+    "backdrop": "art/cutscenes/hello.jpg",
+    "lines": [{"by": "folio", "mood": "grand", "text": "Hello, heroes!"}],
+    "beat": "Folio says hello."
+   }
+  ],
+  "ready_heroes": ["ann"],
+  "cover": "art/cutscenes/hello.jpg"
+ },
+ "catalog": {
+  "figures": {
+   "kobold": {
+    "file": "art/models/kobold.rigged.glb",
+    "front": 270,
+    "size": "small",
+    "tall": 1.0,
+    "moves": "walk",
+    "clips": ["idle", "walk"],
+    "bones": {"right": "R_Hand"},
+    "looks": "a red kobold"
+   },
+   "book": {
+    "file": "art/models/book.glb",
+    "front": 0,
+    "size": "small",
+    "tall": 1.0,
+    "moves": "fly",
+    "clips": [],
+    "bones": {},
+    "looks": "a big leather book"
+   },
+   "ann": {
+    "file": "art/models/ann.glb",
+    "front": 0,
+    "size": "medium",
+    "tall": 1.0,
+    "moves": "walk",
+    "clips": [],
+    "bones": {},
+    "looks": "a tall woman in green"
+   }
+  },
+  "kinds": {
+   "kobold": {
+    "name": "kobold",
+    "model": "kobold",
+    "size": "small",
+    "voice": "kobold",
+    "spawnable": true,
+    "traits": ["pack tactics"],
+    "stats": {
+     "hp": 5,
+     "ac": 12,
+     "speed": 6,
+     "init": 2,
+     "attacks": [{"id": "claws", "name": "claws", "to_hit": 4, "damage": "1d4+2", "reach": 1, "use": "claws"}]
+    }
+   }
+  },
+  "items": {
+   "pie": {"name": "pie", "words": ["pie", "pies"], "slot": "hand", "use": "food", "skin": "pie-berry", "stats": {}},
+   "staff": {
+    "name": "staff",
+    "words": ["staff"],
+    "slot": "hand",
+    "use": "staff",
+    "skin": "staff-wood",
+    "stats": {"damage": "1d6"}
+   }
+  },
+  "skins": {
+   "pie-berry": {"model": "props/Pie.gltf", "length": 0.3, "grip": 0.5, "rest": "flat", "hand": "right"},
+   "staff-wood": {"build": "staff", "length": 1.0, "grip": 0.4, "rest": "up", "hand": "right"}
+  },
+  "voices": {
+   "narrator": {"kokoro": {"voice": "bm_george", "lang": "en-gb", "speed": 0.86}, "elevenlabs": {"id": "LvmvHEBEmMJBJw9UuhwO"}},
+   "folio": {"kokoro": {"voice": "bm_fable", "lang": "en-gb", "speed": 0.93}, "elevenlabs": {"id": "7cOBG34AiHrAzs842Rdi"}},
+   "nib": {"kokoro": {"voice": "bm_daniel", "lang": "en-gb", "speed": 1.08}, "elevenlabs": {"id": "SDARFhQygpPvpLh7Ad1B"}},
+   "kobold": {"kokoro": {"voice": "af_jessica", "lang": "en-us", "speed": 1.1}, "elevenlabs": {"id": "eppqEXVumQ3CfdndcIBd"}},
+   "ann": {"kokoro": {"voice": "af_heart", "lang": "en-us", "speed": 1.0}, "elevenlabs": {"id": "Wu9A8zlwvFHoEpuX7MGo"}}
+  }
+ },
+ "hero": {
+  "id": "ann",
+  "name": "Ann",
+  "species": "human",
+  "class": "wizard",
+  "level": 1,
+  "xp": 0,
+  "abilities": {"str": 10, "dex": 12, "con": 14, "int": 16, "wis": 10, "cha": 8},
+  "prof": 2,
+  "hp": 8,
+  "ac": 11,
+  "speed": 6,
+  "init": 1,
+  "attacks": [
+   {
+    "id": "staff",
+    "name": "staff",
+    "to_hit": 2,
+    "damage": "1d6",
+    "reach": 1,
+    "range": 0,
+    "kind": "melee",
+    "use": "staff"
+   }
+  ],
+  "checks": {"str": 0},
+  "holds": {"right": {"item": "staff"}},
+  "wears": {},
+  "inventory": [{"item": "staff"}],
+  "model": "ann",
+  "voice": "ann",
+  "looks": "a tall woman in green",
+  "backstory": "A wizard.",
+  "tall": 1.0
+ }
+}

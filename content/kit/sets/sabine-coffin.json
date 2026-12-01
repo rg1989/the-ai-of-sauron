@@ -1,0 +1,35 @@
+{
+ "id": "sabine-coffin",
+ "about": "An open coffin of black wood on a stone plinth in the middle of the crypt, its lid gone, earth at the bottom of it.",
+ "size": [
+  1.4,
+  1.6
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/altar-stone.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.8,
+   "turn": 90,
+   "grey": 1,
+   "tint": "#7f7e7a"
+  },
+  {
+   "model": "kenney-graveyard-kit/coffin-old.glb",
+   "at": [
+    0,
+    0.88,
+    0
+   ],
+   "scale": 2.0,
+   "grey": 1,
+   "tint": "#3a2f2b"
+  }
+ ]
+}

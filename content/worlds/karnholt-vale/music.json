@@ -1,0 +1,51 @@
+{
+ "tone": "Gothic horror in a mountain village of about 1750, early winter at dusk: slow dread, grief and temptation; serious, never comic, courtly rather than loud.",
+ "tracks": {
+  "village-grim": {"kind": "music", "place": "village", "mood": "grim", "from": "village/grim"},
+  "village-dread": {
+   "kind": "music", "place": "village", "mood": "dread",
+   "prompt": "Place: a mountain village at dusk, every shutter barred. Mood: dread, something is near and watching. Low sustained strings, a slow muffled heartbeat on a timpani, a lone church bell far off."
+  },
+  "village-combat": {"kind": "music", "place": "village", "mood": "combat", "from": "battlefield/combat/combat-dread"},
+  "inn-calm": {"kind": "music", "place": "tavern", "mood": "calm", "from": "tavern/calm"},
+  "church-mysterious": {"kind": "music", "place": "church", "mood": "mysterious", "from": "temple/mysterious"},
+  "churchyard-grief": {
+   "kind": "music", "place": "churchyard", "mood": "grief",
+   "prompt": "Place: a snowbound churchyard with three open graves. Mood: grief, quiet mourning. A slow solo cello over soft low strings, sparse and cold, long silences between the phrases."
+  },
+  "churchyard-dread": {
+   "kind": "music", "place": "churchyard", "mood": "dread",
+   "prompt": "Place: a churchyard at night among leaning gravestones. Mood: dread, the dead are stirring. Dissonant low string clusters, a slow low drum, bowed metal scraping softly."
+  },
+  "churchyard-combat": {"kind": "music", "place": "churchyard", "mood": "combat", "from": "battlefield/combat/combat-dread"},
+  "crypt-dread": {"kind": "music", "place": "crypt", "mood": "dread", "from": "crypt/dread"},
+  "crypt-combat": {
+   "kind": "music", "place": "crypt", "mood": "combat",
+   "prompt": "Place: a stone crypt under a churchyard. Mood: combat, desperate and close. Driving low strings and heavy frame drums, harsh brass stabs, relentless but never shrill."
+  },
+  "crypt-bride": {
+   "kind": "music", "place": "crypt", "mood": "bride",
+   "prompt": "Place: the Varga crypt, the tomb of a vampire lord's bride. Mood: a boss fight with a beautiful, terrible bride. A dark waltz turned violent: a harpsichord and a solo violin over pounding timpani and churning strings, seductive and menacing."
+  },
+  "lord": {
+   "kind": "music", "place": "themes", "mood": "lord",
+   "prompt": "Place: a castle lord standing at a village door at night. Mood: courteous, patient menace. A slow, elegant harpsichord minuet over a solo cello, restrained and cold, never raising its voice."
+  },
+  "romance": {
+   "kind": "music", "place": "themes", "mood": "romance",
+   "prompt": "Place: a candlelit room late at night. Mood: tender and dangerous, a temptation. A solo violin and a soft piano in a slow minor waltz, warm and intimate with a chill underneath."
+  },
+  "winter-wind": {
+   "kind": "ambience",
+   "prompt": "Winter wind over a mountain village at dusk: gusts over the roofs and through bare trees, thin snow hissing along the ground, now and then a shutter creaking."
+  },
+  "hearth": {
+   "kind": "ambience",
+   "prompt": "Inside a low-beamed village inn at night: a log fire crackling and settling, the quiet of a warm room, now and then a cup set down on wood, the wind faint behind the shutters."
+  },
+  "crypt": {
+   "kind": "ambience",
+   "prompt": "A stone crypt underground: still, cold air, slow water drips echoing off stone, a faint low draught, now and then a small stone falling."
+  }
+ }
+}

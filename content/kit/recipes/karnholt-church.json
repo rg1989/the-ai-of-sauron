@@ -1,0 +1,27 @@
+{
+ "id": "karnholt-church",
+ "about": "The village church: tall walls of grey stone and a steep roof of dark slates, an arched door under a stone frame.",
+ "walls": {
+  "piece": "wall-stone",
+  "tall": 3.2,
+  "tint": "#9aa2aa"
+ },
+ "roof": {
+  "kind": "gable",
+  "piece": "roof-slate",
+  "gable": "gable-fieldstone",
+  "gableTint": "#4a6a9e",
+  "pitch": 46,
+  "overhang": 0.3,
+  "tile": 1.9,
+  "tint": "#7e8e64",
+  "max": 6.2
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "doubleDoor": true,
+ "window": "window-arched",
+ "windowTint": "#9a7a5a",
+ "dress": false,
+ "chimney": false
+}

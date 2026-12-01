@@ -1,0 +1,96 @@
+{
+ "id": "brass-hourglass",
+ "about": "A brass hourglass as tall as a child, its sand running.",
+ "hides": false,
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Table_Plate.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 2.3,
+   "tint": "#d9a441"
+  },
+  {
+   "model": "props/Vase_4.gltf",
+   "at": [
+    0,
+    0.03,
+    0
+   ],
+   "scale": 1.15,
+   "tint": "#f2e3b3",
+   "bright": 1.6
+  },
+  {
+   "model": "props/Vase_4.gltf",
+   "at": [
+    0,
+    1.2,
+    0
+   ],
+   "lean": 180,
+   "scale": 1.15,
+   "tint": "#f2e3b3",
+   "bright": 1.6
+  },
+  {
+   "model": "props/Table_Plate.gltf",
+   "at": [
+    0,
+    1.2,
+    0
+   ],
+   "scale": 2.3,
+   "tint": "#d9a441"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.3,
+    0,
+    0
+   ],
+   "squash": [
+    0.35,
+    1.22,
+    0.35
+   ],
+   "tint": "#d9a441"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.15,
+    0,
+    0.26
+   ],
+   "squash": [
+    0.35,
+    1.22,
+    0.35
+   ],
+   "tint": "#d9a441"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.15,
+    0,
+    -0.26
+   ],
+   "squash": [
+    0.35,
+    1.22,
+    0.35
+   ],
+   "tint": "#d9a441"
+  }
+ ]
+}

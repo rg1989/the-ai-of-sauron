@@ -1,0 +1,10 @@
+{
+ "id": "tower",
+ "about": "A tall stone tower with a steep slate roof. Its walls follow the outline, so a stepped ring looks round.",
+ "walls": {"piece": "wall-stone", "tall": 2.6},
+ "roof": {"kind": "hip", "piece": "roof-slate", "pitch": 45, "overhang": 0.3, "tile": 1.9, "tint": "#d8d0e2", "max": 5.4},
+ "door": "door-round",
+ "window": "window-shutter",
+ "dress": false,
+ "chimney": false
+}

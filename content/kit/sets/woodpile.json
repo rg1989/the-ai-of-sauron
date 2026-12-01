@@ -1,0 +1,29 @@
+{
+ "id": "woodpile",
+ "about": "A stack of split logs leant on a wall: bark painted as wood with grain, pale cut ends.",
+ "size": [
+  1.0,
+  0.5
+ ],
+ "blocks": false,
+ "parts": [
+  {
+   "model": "kenney-nature-kit/log_stackLarge.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paints": {
+    "woodBark": "wall-plank",
+    "woodDark": "wall-plank"
+   },
+   "tints": {
+    "woodBark": "#7a5638",
+    "woodDark": "#5a3e2a",
+    "woodInner": "#d9c09a"
+   },
+   "paintTall": 0.6
+  }
+ ]
+}

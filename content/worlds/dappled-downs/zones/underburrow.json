@@ -1,0 +1,386 @@
+{
+ "id": "underburrow",
+ "name": "The Underburrow",
+ "place": "cave",
+ "tags": ["underburrow", "crystal mine", "minecart", "toll bridge", "glow crystals", "lift shaft"],
+ "width": 56,
+ "height": 42,
+ "light": 5,
+ "critters": {"rat": 6},
+ "ambience": "mine",
+ "music": {"place": "cave", "explore": "mysterious"},
+ "tint": "afternoon",
+ "about": "The crystal mine under Snoozeberry Peak: minecart rails, glowing crystal pools, a pit the kobolds call bottomless, a tunnel polished to a mirror shine, and a lift with no crank.",
+ "places": [
+  {
+   "name": "The Kobold Toll-Bridge",
+   "at": "AB21",
+   "about": "A plank bridge over the Bottomless Pit, with a toll booth, a price list longer than the bridge, and the three proud employees of the Kobold Toll-Bridge Company."
+  },
+  {
+   "name": "The Wobbler's Tunnel",
+   "at": "AO20",
+   "about": "A tunnel so clean you can see your face in the floor, patrolled by a wobbling cube of jelly with a crank, a crown, a boot and a very surprised fish floating inside it."
+  },
+  {
+   "name": "The Crystal Grotto",
+   "at": "AS32",
+   "about": "A cavern of singing crystal columns round a glowing pool, warm with the breath of a steam vent and an extremely vain cloud of steam."
+  },
+  {
+   "name": "The Lift Chamber",
+   "at": "AY13",
+   "about": "Forewoman Gilda's office, a row of dented lanterns, and the lift up to the Peak, which goes nowhere without its crank."
+  }
+ ],
+ "doors": {
+  "X20": {
+   "name": "the Toll Gate",
+   "lock": {"key": null},
+   "home": "the Kobold Toll-Bridge Company",
+   "kept_by": ["snikk", "fizzwick", "nubbin"]
+  }
+ },
+ "diorama": {
+  "lighting": "torch",
+  "recipe": "cottage",
+  "rock": {"tiles": ["cave-wall"], "recipe": "cave"},
+  "drop": {"tiles": ["cliff-edge", "pit"], "recipe": "chasm", "cells": [[24, 19], [25, 19], [26, 19], [27, 19], [28, 19], [29, 19], [30, 19], [31, 19], [24, 20], [25, 20], [26, 20], [27, 20], [28, 20], [29, 20], [30, 20], [31, 20]]},
+  "buildings": [
+   {"id": "office", "recipe": "cellar", "box": [43, 2, 11, 9]},
+   {"id": "store-wall", "recipe": "boarding", "box": [15, 16, 3, 1]},
+   {"id": "toll-gate", "recipe": "landmark", "box": [23, 19, 1, 2]}
+  ],
+  "props": {"rubble": ["rubble-stones", "rubble-timber"]},
+  "bright": 1.4,
+  "tiles3d": {
+   "pillar": [
+    {"set": "crystal-pink"},
+    {"set": "crystal-blue"},
+    {"set": "crystal-violet"},
+    {"set": "crystal-teal"},
+    {"set": "crystal-amber"},
+    {"set": "crystal-white"},
+    {"set": "stalagmite"},
+    {"set": "stalagmite-pair"}
+   ],
+   "barrel": [{"model": "props/Barrel.gltf"}, {"model": "props/Barrel.gltf"}, {"model": "props/Barrel_Apples.gltf"}],
+   "crate": [
+    {"model": "props/Crate_Wooden.gltf", "scale": 0.62, "spin": 25},
+    {"model": "props/Crate_Wooden.gltf", "scale": 0.5, "spin": 25},
+    {"model": "props/Crate_Metal.gltf", "scale": 0.6, "spin": 25}
+   ],
+   "chair": [{"model": "props/Chair_1.gltf", "face": "open"}],
+   "bed": {"run": {"model": "props/Bed_Twin1.gltf", "long": 2.41, "lies": "z", "deep": 0.66, "max": 2}},
+   "table": {
+    "run": {
+     "model": "props/Table_Large.gltf",
+     "long": 2.85,
+     "deep": 0.7,
+     "max": 4,
+     "height": 0.81,
+     "top": [
+      {"model": "props/Book_Stack_1.gltf"},
+      {"model": "props/Mug.gltf"},
+      {"model": "props/Scroll_1.gltf"},
+      {"model": "props/Candle_1.gltf"},
+      {"model": "props/Coin_Pile.gltf"}
+     ]
+    }
+   },
+   "railing": {"run": {"model": "kenney-nature-kit/fence_simple.glb", "long": 1.0, "deep": 1.8, "max": 2}}
+  },
+  "models": [
+   {"set": "bed-single", "at": [51.5, 4.0]},
+   {"set": "bed-blanket", "at": [51.5, 4.2]},
+   {"set": "foreman-rug", "at": [45.4, 7.4]},
+   {"set": "desk-things", "at": [44.5, 4.0], "turn": 90},
+   {"set": "crystal-lamp", "at": [9.5, 27.5]},
+   {"set": "crystal-giant", "at": [36.5, 28.5]},
+   {"set": "lift-winch", "at": [50.5, 12.5]},
+   {"set": "lift-cage", "at": [50.5, 14.5]},
+   {"set": "minecart", "at": [11.5, 31.47], "turn": 90},
+   {"set": "well-ladder", "at": [3.5, 9.5], "turn": 90},
+   {"set": "well-collar", "at": [3.5, 9.5], "turn": 90},
+   {"set": "pie-pile", "at": [7.5, 8.5]},
+   {"set": "spoon-graveyard", "at": [16.5, 6.5]},
+   {"set": "toll-gate", "at": [23.5, 20.0]},
+   {"set": "toll-booth", "at": [22.5, 18.6]},
+   {"set": "bridge-deck", "at": [28.0, 20.0]},
+   {"set": "bridge-rails", "at": [28.0, 20.0]},
+   {"set": "lantern-row", "at": [44.5, 13.5], "turn": 90},
+   {"set": "mop-bucket", "at": [47.5, 23.5]},
+   {"set": "rail-lever", "at": [17.5, 31.3]},
+   {"set": "mine-portal", "at": [7.0, 41.4]}
+  ],
+  "areas": [],
+  "sprinkle": [
+   {
+    "tile": "cave-wall",
+    "touching": ["cave-floor", "floor-stone"],
+    "one_in": 9,
+    "pieces": [
+     "crystal-shard",
+     "crystal-shard",
+     "crystal-amber",
+     "crystal-violet",
+     "crystal-pink",
+     "crystal-teal",
+     "mushroom-glow",
+     "mushroom-blue"
+    ]
+   },
+   {
+    "tile": "cave-floor",
+    "one_in": 24,
+    "pieces": ["stalagmite-small", "rubble-stones", "rubble-timber", "mushroom-glow", "mushroom-blue"]
+   }
+  ],
+  "at": {},
+  "items": []
+ },
+ "rows": [
+  "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+  "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+  "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC###########CC",
+  "CCCCCCCCCCCCCCCCCCCCCCccccccccccccCCCCCCCCC#ttccccBBB#CC",
+  "CCCCCCCCCCCCCccxcccPCCcCCCCCCCCCCcCCCCCCCCC#tchcccBBB#CC",
+  "CCCCCCCCCCCCc%ccccccc%cCCCCCCCCCCcCCCCCCCCC#ttccccccc#CC",
+  "CCCCCCCCCCCcocccccccPcCCC^^^^^CCCcCCCCCCCCC#cccccccoo#CC",
+  "CCCCCCCCCCCcccccccccccCCC^^^^^CCCcCCCCCCCCC#cccccccoo#CC",
+  "CCCccccxcccccc%cccPccCCCC^^^^^CCCcCCCCCCCCC#cccccccoo#CC",
+  "CCC>ccccccccccccccccCCCC^^^^^^^CCcCCCCCCCCC#cccccccoo#CC",
+  "CCccccccccccccccCCCCCCCC^^^^^^CCCcCCCCCCCCC##++#######CC",
+  "CCccccccccBcBcBcCCCCCCCCC^^^^^CCCcCCCCCCCCCC:::CCCCCCCCC",
+  "CCCccccoccBcBcBcCCCCCCCCC^OOO^CCCcCCCCCCCCCC:::C__PP|CCC",
+  "CCCCccCCCCcccccCCCCCCCCCC^OOO^CCCcCCCCCCCCCC:::C_____CCC",
+  "CCCCccCCCCCCCCCCCCCCCCCCC^OOO^CCCcCCCCCCCCCC:::______CCC",
+  "CCCCccCCCCCCCCCCCCCCCCCCC^^^^CCCcccccccccccC:::______CCC",
+  "CCCCccCCCCCCCCC###cxxCCC^^^^^^^CcCCCCCCCCCcC:::______CCC",
+  "CCCCccCCCCCCCCCcPccxxocC^^^^^^^CcCCCCCCCCCcC:::CCCCCCCCC",
+  "CCCCccCCCCCCCcoccccccccc^^^^^^^C:::::::::::::::CCCCCCCCC",
+  "CCCCccccccccccccccccccc+========:::::::::::::::CCCCCCCCC",
+  "CCCCccccccccccccccccccc+========:::::::::::::::CCCCCCCCC",
+  "CCCCccCCCCCCCccccccccccc^^^^^^^CCCCCC:::CCCCCCccCCCCCCCC",
+  "CCCCccCCCCCCCcccccccccccC^^^^^CCCCCCC:::CCCCCCccCCCCCCCC",
+  "CCCCccCCCCCCCccccxxxxPcC^^^^^^^CCCCCC:::CCCCCCccCCCCCCCC",
+  "CCCCccCCCCCCCccCcxxxoCCC^^^^^^^CCCCCCCCCCCCCCCccCCCCCCCC",
+  "CCCCccCCCCCCcccCCCCCCCCCC^^^^CCCCCCCCCCCCCCCCCccCCCCCCCC",
+  "CCCCccCCCCCCccCCCCCCCCCCC^OOO^CCCCCCCCCCccccccccCCCCCCCC",
+  "CCCCcccxcPccccoCCCCCCCCCC^OOO^CCCCCCCCccPccccccccCCCCCCC",
+  "CCCCccccccccccooCCCCCCCCC^OOO^CCCCCCPccccccccccccOcCCCCC",
+  "CCCoccccccccccccCCCCCCCCC^^^^^CCCCCccccccccccccccccPPCCC",
+  "CCCccccccccccccc==================cccccccc~~~~~~~ccPPCCC",
+  "CCCc==============================ccccccc~~~~~~~~ccPPCCC",
+  "CCCcccccccccccccCCCCCCC^C^^^^^CCCCcccccc~~~WWWWW~ccccCCC",
+  "CCCCoccccccccccCCCCCCCCCC^^^^^CCCCcccccc~~~WWWWW~ccccCCC",
+  "CCCCCCcccxcocxxCCCCCCCCCC^^^^^CCCCCPPccc~~~WWWWW~cccCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCCC^^^^CCCCCCccccc~~~~~~~~~cccCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCCC^^^^^CCCCCCcccccccccccccPcCCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCC^^^^^^^CCCCCCCPcccccPPPccCCCCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCC^^^^^^^CCCCCCCCCccccPPPCCCCCCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+  "CCCCCCccCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+ ],
+ "legend": {
+  ":": "floor-stone",
+  "_": "floor-wood",
+  "c": "cave-floor",
+  "=": "bridge",
+  ">": "stairs",
+  "+": "door",
+  "~": "water-shallow",
+  "W": "water-deep",
+  "%": "rubble",
+  "w": "window",
+  "|": "railing",
+  "o": "barrel",
+  "x": "crate",
+  "B": "bed",
+  "#": "wall",
+  "C": "cave-wall",
+  "P": "pillar",
+  "^": "cliff-edge",
+  "O": "pit",
+  "t": "table",
+  "h": "chair"
+ },
+ "spawns": {"hero": [[6, 38], [7, 38], [6, 37], [7, 37], [6, 36], [7, 36]]},
+ "exits": {
+  "G42": {
+   "to": "The Glimmerwood (the mine mouth)",
+   "zone": "glimmerwood",
+   "closed": "The mine mouth opens onto the Glimmerwood, a chapter still to come."
+  },
+  "H42": {
+   "to": "The Glimmerwood (the mine mouth)",
+   "zone": "glimmerwood",
+   "closed": "The mine mouth opens onto the Glimmerwood, a chapter still to come."
+  },
+  "D10": {"to": "Thimblewick (up the old well)", "zone": "thimblewick", "arrive": "J26"},
+  "AY15": {
+   "to": "Snoozeberry Peak (the lift)",
+   "zone": "snoozeberry-peak",
+   "closed": "The lift goes nowhere without its crank, and the Peak is a chapter still to come."
+  }
+ },
+ "objects": {
+  "G39": {
+   "name": "The mine mouth",
+   "uses": ["Look back at the daylight", "Read the warning sign"],
+   "finds": [
+    {
+     "use": "Read the warning sign",
+     "text": "MIND THE PIT. MIND THE JELLY. MIND THE KOBOLDS. (They will charge you for minding them.)"
+    }
+   ]
+  },
+  "F32": {"name": "Minecart rails", "uses": ["Follow the rails", "Put an ear to the rail"]},
+  "L32": {"name": "A suspiciously sticky minecart", "uses": ["Climb in", "Give it a push", "Sniff it"]},
+  "J28": {"name": "A glow-crystal lamp post", "uses": ["Warm your hands at its glow", "Tap it"]},
+  "D10": {"name": "The ladder up to the old well", "uses": ["Climb up", "Shout up the well"], "squeeze": true},
+  "H9": {
+   "name": "The Pie Acquisitions Department",
+   "uses": ["Count the stolen pies", "Read the label on the pile"],
+   "finds": [
+    {
+     "use": "Read the label on the pile",
+     "text": "PIES: 28. PROPERTY OF THE COMPANY. ACQUIRED FAIRLY (ISH). Twenty-eight here and twelve under something feathery in the woods: forty, all accounted for.",
+     "leads": "pie-panic"
+    }
+   ]
+  },
+  "Q7": {
+   "name": "The Spoon Graveyard",
+   "uses": ["Rummage through the spoons", "Rattle a bucket"],
+   "finds": [
+    {
+     "use": "Rummage through the spoons",
+     "text": "Spoons, buckets and buckets of them. Behind the biggest bucket the rubble is loose, and a cold draught whistles through it from somewhere near the pit.",
+     "leads": "kobold-crawl"
+    }
+   ]
+  },
+  "W20": {
+   "name": "The toll booth",
+   "uses": ["Read the price list", "Ring the little bell"],
+   "finds": [
+    {
+     "use": "Read the price list",
+     "text": "ONE SHINY THING PER FOOT. KOBOLDS FREE. BUSINESS PARTNERS FREE. And at the very bottom, in very small print: the Company's own tunnel round the top of the pit is for staff, and for anyone the staff likes.",
+     "leads": "kobold-crawl"
+    }
+   ]
+  },
+  "X20": {"name": "The Toll Gate", "uses": ["Pay the toll", "Haggle", "Climb over it"]},
+  "AB21": {
+   "name": "The Kobold Toll-Bridge",
+   "uses": ["Cross it", "Read the sign about the pit"],
+   "finds": [
+    {
+     "use": "Read the sign about the pit",
+     "text": "THE BOTTOMLESS PIT. WE CHECKED. TWICE. Fizzwick has added underneath: THREE TIMES."
+    }
+   ]
+  },
+  "Y23": {"name": "The Bottomless Pit", "uses": ["Drop a pebble and count", "Shout into it"]},
+  "M12": {
+   "name": "The Company bunkroom (three beds made of socks)",
+   "uses": ["Look under a pillow", "Read the duty rota"],
+   "finds": [
+    {
+     "use": "Read the duty rota",
+     "text": "SNIKK: BOSS. FIZZWICK: SUMS AND TRAPS. NUBBIN: GUARD THE CRAWL (DO NOT TELL ANYONE ABOUT THE CRAWL). Under it, in Nubbin's round hand: unless they like my hat.",
+     "fact": "Nubbin guards a secret crawl, and he loves his hat.",
+     "leads": "kobold-crawl"
+    }
+   ]
+  },
+  "G21": {"name": "An arrow painted on the wall: PIES THIS WAY", "uses": ["Follow it", "Add a second arrow"]},
+  "AS14": {"name": "A row of dented lanterns", "uses": ["Light one", "Count the dents"]},
+  "AV24": {"name": "A mop the Wobbler never needed", "uses": ["Admire how dry it is", "Lean on it"]},
+  "R32": {
+   "name": "A rail switch lever",
+   "uses": ["Pull it", "Read the label"],
+   "finds": [
+    {
+     "use": "Read the label",
+     "text": "LEFT: THE RATTLETRAP TRESTLE. ALSO LEFT: CERTAIN DOOM. Scratched underneath: everyone survives it. It is just very rattly."
+    }
+   ]
+  },
+  "X32": {"name": "The Rattletrap Trestle", "uses": ["Ride a minecart across", "Walk it, very carefully"]},
+  "AM23": {"name": "The Polishing Alcove (a dead end)", "uses": ["Look around", "Lure something in"]},
+  "AO20": {
+   "name": "The Wobbler's spotless floor",
+   "uses": ["Look at your reflection", "Follow the shine"],
+   "finds": [
+    {
+     "use": "Look at your reflection",
+     "text": "Your reflection looks back, very clean. Far down the tunnel something wobbles, and inside it two things float: a bottle-cap crown and an iron crank.",
+     "fact": "The Wobbler has swallowed the lift crank and Snikk's crown.",
+     "leads": "bottle-cap-crown"
+    }
+   ]
+  },
+  "AY13": {
+   "name": "The lift winch (its crank is missing)",
+   "uses": ["Try to turn it", "Look for the crank"],
+   "finds": [
+    {
+     "use": "Look for the crank",
+     "text": "The crank's square socket is spotless. Polished, in fact. A long, wet, shining trail leads away from it toward the Wobbler's Tunnel.",
+     "leads": "bottle-cap-crown"
+    }
+   ]
+  },
+  "AY15": {"name": "The lift to Snoozeberry Peak", "uses": ["Step on", "Look up the shaft"]},
+  "AT7": {
+   "name": "Forewoman Gilda's office",
+   "uses": ["Knock", "Read the sign on the door"],
+   "finds": [
+    {
+     "use": "Read the sign on the door",
+     "text": "FOREWOMAN G. COPPERKETTLE. KNOCK. IF THE LIFT IS BROKEN, IT IS THE JELLY'S FAULT."
+    }
+   ]
+  },
+  "AS32": {
+   "name": "The glowing pool",
+   "uses": ["Look into it", "Dip a hand in"],
+   "finds": [
+    {
+     "use": "Look into it",
+     "text": "The pool glows a soft blue, and your reflection looks back at you, slightly steamier than usual."
+    }
+   ]
+  },
+  "AX29": {"name": "The steam vent", "uses": ["Warm your hands", "Plug it with a hat"]},
+  "AK29": {"name": "A singing crystal", "uses": ["Tap it", "Hum along"]},
+  "AH10": {"name": "A kobold-sized handprint in the dust", "uses": ["Look closer"]},
+  "AL16": {
+   "name": "The Drip Passage: one square wide, too narrow for a cube",
+   "uses": ["Squeeze along it", "Listen"],
+   "narrow": true,
+   "squeeze": true,
+   "finds": [
+    {
+     "use": "Listen",
+     "text": "Drip. Drip. And beyond the wall, the slow squelch of something big that could never fit in here."
+    }
+   ]
+  },
+  "V6": {
+   "name": "Loose rubble (something small crawls through here)",
+   "uses": ["Move the rubble", "Peer through"],
+   "secret": true
+  },
+  "AC4": {
+   "name": "The Kobold Crawl (a tunnel round the top of the pit)",
+   "uses": ["Crawl along it"],
+   "secret": true,
+   "narrow": true
+  }
+ }
+}

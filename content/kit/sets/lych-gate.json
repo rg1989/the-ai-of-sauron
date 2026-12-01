@@ -1,0 +1,84 @@
+{
+ "id": "lych-gate",
+ "about": "The lych-gate of the churchyard: two square stone pillars under a little roof of stone, and between them an iron gate, shut and chained.",
+ "size": [
+  3.0,
+  0.8
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/pillar-square.glb",
+   "at": [
+    -1.3,
+    0,
+    0
+   ],
+   "scale": 1.8,
+   "grey": 1,
+   "tint": "#8a8b86",
+   "lampLight": 0.12
+  },
+  {
+   "model": "kenney-graveyard-kit/pillar-square.glb",
+   "at": [
+    1.3,
+    0,
+    0
+   ],
+   "scale": 1.8,
+   "grey": 1,
+   "tint": "#8a8b86",
+   "lampLight": 0.12
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence.glb",
+   "at": [
+    -0.55,
+    0,
+    0.0
+   ],
+   "scale": 1.1,
+   "squash": [
+    1,
+    1.5,
+    1
+   ],
+   "grey": 1,
+   "tint": "#4a4846"
+  },
+  {
+   "model": "kenney-graveyard-kit/iron-fence.glb",
+   "at": [
+    0.55,
+    0,
+    0.0
+   ],
+   "scale": 1.1,
+   "squash": [
+    1,
+    1.5,
+    1
+   ],
+   "grey": 1,
+   "tint": "#4a4846"
+  },
+  {
+   "model": "kenney-graveyard-kit/crypt-small-roof.glb",
+   "at": [
+    0,
+    2.0,
+    0.0
+   ],
+   "scale": 1.9,
+   "squash": [
+    1.0,
+    0.6,
+    0.45
+   ],
+   "grey": 1,
+   "tint": "#6e6e6a"
+  }
+ ]
+}

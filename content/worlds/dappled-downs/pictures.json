@@ -1,0 +1,16 @@
+{
+ "act": "runaway-bestiary",
+ "style": "A bright storybook illustration for a gentle, funny fantasy game for friends: hand-painted, warm and whimsical, soft outlines, like a cosy picture book. Pastel colours, golden morning light. The place is the Dappled Downs: rolling green hills, pastel mushrooms, windmills striped like sweets, the cosy village of Thimblewick with thatched cottages and bunting. A wide picture with one clear subject. No text, no letters, no frame, no border.",
+ "cards": {
+  "intro-prologue": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "The Dappled Downs seen from a hill at sunrise: pastel giant mushrooms, windmills striped like sweets, and in the valley the cosy village of Thimblewick decked with bunting for the Bloomfest. Above the village rises a crooked old tower, the Inkwell Tower, and from its round window a great flurry of loose painted book pages, each with a little monster on it, is blowing out over the rooftops on the wind."
+  },
+  "intro-opening": {
+   "kind": "cutscene",
+   "aspect": "16:9",
+   "text": "Inside a cosy round room at the bottom of a wizard's tower: an empty wooden lectern, a round window hanging open on a sunny valley with bunting, a heap of crumpled handkerchiefs on the floor. A kindly old professor with spectacles and a white beard presses a hankie to his red nose. Beside the lectern a big leather-bound book with a friendly face floats in the air, its few remaining pages fluttering, looking hopefully at the viewer."
+  }
+ }
+}

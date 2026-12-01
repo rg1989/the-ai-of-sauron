@@ -1,0 +1,78 @@
+# The Invitation's shortest whole path, two seats (1: Krug, the host; 2: Nina, the guest), as played on 2026-11-19
+# (docs/notes/final-playthrough.md, play 1). For tools/playthrough/act_path.py; each line is an act_drive command.
+# The DM is live: when a line does not land (an expect fails), play on by hand with act_drive from that line.
+new the-invitation multiplayer krug-fernhollow nina
+begin
+# The inn: Dorka's mirror (Nina), Abram's three tools named (Krug), Lady Sabine
+go 1 N16
+walk 1 M15
+walk 1 M14
+go 2 M16
+walk 2 M15
+walk 2 L14
+say 2 "Dorka, I'll be plain with you: something walks this village after the bell, and a silver mirror shows it for what it is. Will you lend me your mother's hand mirror? I'll bring it back."
+say 1 "I sit across from the old hunter, my back to the wall like his. Old man, you watch that door like you know what comes through it. What do we need to fight it?"
+say 1 "I turn to the pale lady. You don't eat, my lady, and you keep from the fire. Where do you walk after the bell?"
+# The headman's house: the ledger, Tobias, Ilona
+go 1 AK20
+go 1 AJ23
+say 1 "Headman, your daughter is sick and your graves are open. While you talk I step to the desk and read the open page of your ledger."
+expect the-bargain open
+say 1 "I turn to Ilona and speak to her, not her father. You keep your collar high, Ilona. I've seen fevers and I've seen bites. Do you dream of someone at your window?"
+# Luca in the square, Father Emeric and the church, Marta's stake
+go 2 V20
+say 2 "Captain, you were right about the bell. What do you know of the lady in the crimson coat who walks after midnight?"
+go 2 AI12
+say 2 "I trust what you do, Father, not what you feel. You are the only man in Karnholt who stands outside after dark to guard the others. That is faith. Open your church tonight: Ilona Dragan is being drained, and we need your holy water to save her."
+expect locked-church done
+go 1 AQ18
+say 1 "Grandmother, Abram says you cut ash stakes. And who is that standing at the lych-gate?"
+expect hunters-tools done
+# Henrik at the lych-gate: a blow, then his name and the promise
+attack 1 henrik
+end 1
+say 2 "I run down the lane toward the gate and call out to him: Henrik! Henrik the miller! Your son Tomas will have his marker. I swear it: Marta and I will finish the stone for him. Lie down now, and rest."
+expect who-rose done
+picks 1
+picks 2
+# The lord at the door (hunter's tools done, near Abram), then the mirror on Sabine
+go 2 M16
+walk 2 M15
+walk 2 L13
+say 2 "I step up beside Lady Sabine and lift Dorka's silver hand mirror so that it shows her face."
+say 2 "I keep the mirror up. Then I'll ask plainly: you have no reflection because you are dead, and it is you who drinks from Ilona Dragan by night. Say it before Dorka and Abram."
+expect guest-at-the-inn done
+# Pell's key, Luca joins
+walk 2 M15
+go 2 AC11
+say 2 "Pell. You count the doors for him, don't you? The lady in crimson has been shown up in a mirror and run to her crypt. When the lord learns his bride is found, who do you think he blames? Give me the mausoleum key and you are out of it."
+go 2 X20
+say 2 "Captain Brandt, the woman in crimson was no dream. She sleeps in the Varga crypt and I have the key. You wanted a fight for Ilona: come with us to the churchyard tonight and fight beside us."
+# The churchyard: Anselm, Bartos, the wolves
+go 1 AT18
+travel 1 AV19
+go 1 T17
+say 1 "I lower my scimitar and speak to the pale dead man gently: Anselm. Anselm, son of the weaver. You did not run away over the pass, you were given to the castle. I swear your mother will be told the truth. Go home now, and rest."
+go 2 S18
+go 1 Z21
+go 1 AA25
+attack 1 bartos longbow
+end 1
+say 2 "Bartos! Bartos the woodcutter! Your night's work is done. I swear to you: Agata's name will be asked for at the castle gate. Let go, and kneel."
+expect two-more-graves done
+go 2 Y18
+go 1 AC18
+go 1 AG17
+# (the wolves' fight: play it by hand with attack/end until it is over, then go on from the next line)
+# The crypt: the key opens the door, "The crypt opens", the last foe
+go 2 AN16
+walk 2 AN15
+go 1 AM16
+walk 2 AO13
+say 2 "I hold the mirror up before me and go down into the cold of the crypt."
+expect varga-key done
+walk 2 AO12
+say 2 "No bargain with the thing that drinks Ilona. I throw Father Emeric's holy water at her!"
+expect the-invitation done
+picks 1
+picks 2

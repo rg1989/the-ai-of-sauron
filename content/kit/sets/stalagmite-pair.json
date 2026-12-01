@@ -1,0 +1,37 @@
+{
+ "id": "stalagmite-pair",
+ "about": "Two points of rock side by side.",
+ "size": [
+  0.9,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/stone_tallG.glb",
+   "at": [
+    -0.2,
+    0,
+    0
+   ],
+   "scale": 1.8,
+   "bright": 0.85,
+   "tint": "#b49c8a",
+   "paint": "wall-rock",
+   "paintTall": 1.2
+  },
+  {
+   "model": "kenney-nature-kit/stone_tallD.glb",
+   "at": [
+    0.28,
+    0,
+    0.1
+   ],
+   "scale": 1.3,
+   "bright": 0.85,
+   "turn": 40,
+   "tint": "#b49c8a",
+   "paint": "wall-rock",
+   "paintTall": 1.2
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# assets: never in git (licences travel in each folder). `make assets` gets art/ and music/ from the latest release
+/art/
+/music/
+/data/
+/saves/
+/recordings/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+archive/

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sight and sneak (dev)</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/hud.css" />
+    <link rel="stylesheet" href="/css/hud-corner.css" />
+    <link rel="stylesheet" href="/css/hover.css" />
+    <style>
+      #devNote {
+        position: fixed;
+        left: 12px;
+        bottom: 12px;
+        z-index: 30;
+        padding: 6px 10px;
+        border-radius: 6px;
+        background: rgba(15, 12, 10, 0.72);
+        color: #eadfcd;
+        font: 13px var(--sans);
+        pointer-events: none;
+      }
+      #devNote.error {
+        color: #ffb4a8;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body data-phase="play" data-view="play">
+    <!--
+      What a figure watches (docs/sight-and-sneak.md section 5), on the real board with the play screen's own hover
+      wiring (web/js/ui/board-hover.js) and a fake GET /api/watch (fixtures/sight-server.js): Thimblewick, Roman (my
+      hero) at [22, 19], Nib (a foe facing south-west, sight 6, cone 180) at [31, 14], Gorp (facing west, sight 6,
+      cone 120, a house wall 3 squares ahead) at [26, 26]. Hold Shift with the pointer on a foe. The party card shows Roman, "Sneaking" with
+      ?sneak=1.
+      window.sightDev: {ready, error, point(id, shift?), shift(down), leave(), look(cell, yaw, tilt), sneak(on),
+      asked[], watchOf(id)}   shift: a synthetic keydown / keyup of Shift on the window (a headless screen's Shift)
+    -->
+    <canvas id="board"></canvas>
+    <section id="hud">
+      <div id="party"></div>
+    </section>
+    <div id="hoverTip" hidden>
+      <img class="act" alt="" width="24" height="24" hidden />
+      <span class="words"
+        ><b class="name"></b><span class="hint"></span><span class="marks" hidden></span
+        ><span class="watch" hidden></span
+      ></span>
+    </div>
+    <div id="devNote">loading...</div>
+    <script type="module" src="./sight.js"></script>
+  </body>
+</html>

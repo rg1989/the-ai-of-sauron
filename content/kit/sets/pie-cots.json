@@ -1,0 +1,87 @@
+{
+ "id": "pie-cots",
+ "about": "Three little cots for pies, each with a blanket and a name tag; one is empty.",
+ "size": [
+  0.7,
+  1.5
+ ],
+ "parts": [
+  {
+   "model": "props/FarmCrate_Empty.gltf",
+   "at": [
+    0,
+    0,
+    -0.46
+   ],
+   "scale": 0.95
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0,
+    0.06,
+    -0.51
+   ],
+   "scale": 0.3,
+   "bright": 1.2
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0,
+    0.17,
+    -0.48
+   ],
+   "lean": 90,
+   "squash": [
+    1.9,
+    0.17,
+    0.15
+   ],
+   "tint": "#f4b6c2"
+  },
+  {
+   "model": "props/FarmCrate_Empty.gltf",
+   "at": [
+    0,
+    0,
+    0.0
+   ],
+   "scale": 0.95
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0,
+    0.06,
+    -0.05
+   ],
+   "scale": 0.3,
+   "bright": 1.2
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0,
+    0.17,
+    -0.02
+   ],
+   "lean": 90,
+   "squash": [
+    1.9,
+    0.17,
+    0.15
+   ],
+   "tint": "#a8d8f0"
+  },
+  {
+   "model": "props/FarmCrate_Empty.gltf",
+   "at": [
+    0,
+    0,
+    0.46
+   ],
+   "scale": 0.95
+  }
+ ]
+}

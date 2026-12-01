@@ -1,0 +1,8 @@
+{
+ "id": "chasm",
+ "about": "A chasm: the ground falls away into the dark, with rock sides that fade into the black of its depth. For a map's \"drop\".",
+ "walls": {"piece": "wall-rock", "tall": 5, "paintTall": 1.1, "foot": 0.3},
+ "abyss": "#05070b",
+ "roof": null,
+ "under": null
+}

@@ -1,0 +1,33 @@
+{
+ "id": "mop-bucket",
+ "about": "A mop standing in its bucket.",
+ "hides": false,
+ "size": [
+  0.6,
+  0.6
+ ],
+ "parts": [
+  {
+   "model": "props/Bucket_Wooden_1.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.05,
+    0.1,
+    0
+   ],
+   "squash": [
+    0.4,
+    1.6,
+    0.4
+   ],
+   "lean": 14
+  }
+ ]
+}

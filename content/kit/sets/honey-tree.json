@@ -1,0 +1,35 @@
+{
+ "id": "honey-tree",
+ "about": "A great old tree with a straw hive in its roots.",
+ "hides": true,
+ "cut": true,
+ "size": [
+  1.4,
+  1.4
+ ],
+ "parts": [
+  {
+   "model": "quaternius-stylized-nature-megakit/CommonTree_5.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 0.62
+  },
+  {
+   "model": "quaternius-lowpoly-village/Hay.glb",
+   "at": [
+    0.75,
+    0,
+    0.55
+   ],
+   "scale": 3.4,
+   "squash": [
+    1.5,
+    0.85,
+    1.5
+   ]
+  }
+ ]
+}

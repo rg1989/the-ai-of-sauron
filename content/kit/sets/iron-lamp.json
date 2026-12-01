@@ -1,0 +1,34 @@
+{
+ "id": "iron-lamp",
+ "about": "An iron street lamp, black with age, its glass lantern lit at dusk.",
+ "size": [
+  0.4,
+  0.4
+ ],
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/lightpost-single.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.75,
+   "grey": 1,
+   "tint": "#1a1918",
+   "lampLight": 0.03
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    1.85,
+    0.45
+   ],
+   "colour": "#ffb24a",
+   "size": 1.4
+  }
+ ]
+}

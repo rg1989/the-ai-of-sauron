@@ -1,0 +1,33 @@
+{
+ "id": "crystal-teal",
+ "about": "A cluster of teal crystals that glows in the dark.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "parts": [
+  {
+   "model": "cropots-crystals/crystal_7.glb",
+   "at": [
+    -0.022,
+    -0.0,
+    -0.013
+   ],
+   "scale": 0.15,
+   "tint": "#7ff0dc",
+   "emit": 0.5,
+   "bright": 0.55
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    0.73,
+    0
+   ],
+   "colour": "#5fe8d0",
+   "size": 1.7
+  }
+ ]
+}

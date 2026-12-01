@@ -1,0 +1,52 @@
+{
+ "pie-berry": {"model": "made/pie.glb", "length": 0.3, "grip": 0.5, "rest": "flat", "hand": "right"},
+ "pie-gooseberry": {"model": "made/pie-gooseberry.glb", "length": 0.3, "grip": 0.5, "rest": "flat", "hand": "right"},
+ "button-brass": {
+  "model": "props/Coin.gltf",
+  "tint": "#d9a441",
+  "length": 0.06,
+  "grip": 0.5,
+  "rest": "flat",
+  "hand": "right"
+ },
+ "crown-cap": {
+  "model": "props/Coin.gltf",
+  "tint": "#c9ced4",
+  "length": 0.14,
+  "grip": 0.5,
+  "rest": "flat",
+  "hand": "right"
+ },
+ "crank-iron": {
+  "model": "props/Key_Metal.gltf",
+  "tint": "#5b6068",
+  "length": 0.4,
+  "grip": 0.15,
+  "rest": "forward",
+  "hand": "left"
+ },
+ "staff-wizard": {"model": "made/staff-wizard.glb", "turn": [0, 0, -2], "length": 1.0, "grip": 0.45, "rest": "up", "hand": "right"},
+ "dagger-steel": {"model": "made/dagger-steel.glb", "turn": [87, -59, 53], "length": 0.32, "grip": 0.2, "rest": "forward", "hand": "right"},
+ "shortsword-rogue": {"model": "made/shortsword-rogue.glb", "turn": [46, -59, 87], "length": 0.5, "grip": 0.2, "rest": "forward", "hand": "right"},
+ "longsword-paladin": {"model": "made/longsword-paladin.glb", "turn": [69, -49, 89], "length": 0.55, "grip": 0.18, "rest": "forward", "hand": "right"},
+ "greatsword-fighter": {"model": "made/greatsword-fighter.glb", "turn": [-113, 47, 14], "length": 0.75, "grip": 0.24, "rest": "side", "hand": "right"},
+ "scimitar-ranger": {"model": "made/scimitar-ranger-2.glb", "turn": [103, -63, -58], "length": 0.55, "grip": 0.1, "rest": "forward", "hand": "right"},
+ "spear-leaf": {"model": "made/spear-leaf.glb", "turn": [-55, 32, -79], "length": 1.1, "grip": 0.38, "rest": "up", "hand": "right"},
+ "shield-paladin": {"model": "made/shield-paladin.glb", "turn": [103, -66, -119], "lean": 16, "length": 0.48, "grip": 0.5, "rest": "side", "hand": "left"},
+ "shield-cleric": {"model": "made/shield-cleric.glb", "turn": [141, -90, -141], "length": 0.4, "grip": 0.5, "rest": "side", "hand": "left"},
+ "greataxe-barbarian": {"model": "made/greataxe-barbarian.glb", "turn": [8, -84, -31], "length": 0.75, "grip": 0.22, "rest": "up", "hand": "right"},
+ "dagger-bard": {"model": "made/dagger-bard.glb", "turn": [-126, 21, -1], "length": 0.34, "grip": 0.2, "rest": "forward", "hand": "right"},
+ "handaxe-hatchet": {"model": "made/handaxe-hatchet.glb", "turn": [-90, 37, -82], "length": 0.3, "grip": 0.22, "rest": "up", "hand": "right"},
+ "flail-fighter": {"model": "made/flail-fighter.glb", "turn": [47, -87, -90], "length": 0.55, "grip": 0.15, "rest": "up", "hand": "right"},
+ "javelin-light": {"model": "made/javelin-light.glb", "turn": [32, 46, -17], "length": 0.9, "grip": 0.42, "rest": "up", "hand": "right"},
+ "longbow-ranger": {"model": "made/longbow-ranger.glb", "turn": [-19, 19, -15], "length": 0.95, "grip": 0.5, "rest": "up", "hand": "left"},
+ "shortbow-rogue": {"model": "made/shortbow-rogue-2.glb", "turn": [32, 89, 0], "length": 0.5, "grip": 0.45, "rest": "up", "hand": "left"},
+ "shortsword-ranger": {"model": "props/Sword_Bronze.gltf", "length": 0.46, "grip": 0.12, "rest": "forward", "hand": "right"},
+ "mace-cleric": {"model": "made/mace-cleric-2.glb", "turn": [104, -90, -59], "lean": 25, "length": 0.4, "grip": 0.25, "rest": "up", "hand": "right"},
+ "arrow-wood": {"build": "staff", "crystal": false, "length": 0.7, "grip": 0.5, "rest": "up", "hand": "right"},
+ "on-model": {"build": "none"},
+ "ash-stake": {"model": "made/ash-stake.glb", "turn": [0, 0, 180], "length": 0.3, "grip": 0.3, "rest": "forward", "hand": "right"},
+ "hand-mirror": {"model": "made/hand-mirror.glb", "length": 0.2, "grip": 0.2, "rest": "up", "hand": "right"},
+ "holy-water-flask": {"model": "kenney-survival-kit/bottle.glb", "tint": "#cfdde8", "length": 0.14, "grip": 0.35, "rest": "up", "hand": "right"},
+ "key-crypt": {"model": "props/Key_Metal.gltf", "turn": [-90, 0, 0], "tint": "#4c4f54", "length": 0.14, "grip": 0.2, "rest": "forward", "hand": "left"}
+}

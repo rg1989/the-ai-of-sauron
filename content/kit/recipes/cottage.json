@@ -1,0 +1,11 @@
+{
+ "id": "cottage",
+ "about": "A half-timbered cottage with a slate gable roof. A footprint that is not a full rectangle gets a hip roof.",
+ "walls": {"piece": "wall-timber", "tall": 2.1},
+ "roof": {"kind": "gable", "piece": "roof-slate", "gable": "gable-timber", "pitch": 36, "overhang": 0.34, "tile": 1.9, "tint": "#d8d0e2", "max": 4},
+ "door": "door-round",
+ "window": "window-shutter",
+ "dress": true,
+ "posts": "#4a2f1c",
+ "chimney": true
+}

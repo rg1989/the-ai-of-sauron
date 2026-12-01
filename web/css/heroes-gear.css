@@ -1,0 +1,208 @@
+/* The sheet's features, attacks and equipment, and the inventory (web/js/ui/heroes/): rows and tiles of
+   the old game's sheet.css. A thing the hero's own player can change is .usable (grab, click). */
+
+.sh-feat {
+  padding: 7px 0 8px;
+  border-bottom: 1px solid rgba(217, 164, 65, 0.1);
+}
+
+.sh-fhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+
+.sh-fhead b {
+  font: 600 15px var(--serif);
+  color: #f3e7d0;
+}
+
+.sh-fhead small {
+  font: 13px var(--serif);
+  color: #a8946f;
+}
+
+.sh-feat p {
+  margin: 3px 0 0;
+  font: 14px/1.4 var(--serif);
+  color: #cbb99b;
+}
+
+.sh-feat.later b,
+.sh-feat.later p {
+  opacity: 0.7;
+}
+
+.sh-uses {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.sh-uses small {
+  font: 13px var(--serif);
+  color: #c9b796;
+}
+
+.sh-atk,
+.sh-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(217, 164, 65, 0.28);
+}
+
+.sh-atk img {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 9px;
+  border: 1px solid rgba(217, 164, 65, 0.5);
+}
+
+.sh-atkn {
+  flex: 1;
+  min-width: 0;
+}
+
+.sh-atkn b {
+  display: block;
+  font: 600 15px var(--serif);
+  color: #f3e7d0;
+}
+
+.sh-atkn small {
+  font: 13px var(--serif);
+  color: #a8998a;
+}
+
+.sh-box {
+  min-width: 54px;
+  padding: 3px 6px;
+  text-align: center;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(217, 164, 65, 0.4);
+  font: 700 16px var(--serif);
+  color: #ffe3a0;
+}
+
+.sh-box small {
+  display: block;
+  font: 10px var(--serif);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a8946f;
+}
+
+.sh-box.dmg {
+  min-width: 72px;
+}
+
+.sh-slots {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+
+.sh-slot {
+  min-width: 0;
+  padding: 5px 6px 6px;
+  border-radius: 12px;
+  border: 1px solid rgba(217, 164, 65, 0.3);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.sh-slot label {
+  display: block;
+  margin: 0 0 3px 3px;
+  font: 600 10px var(--serif);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #a8946f;
+}
+
+.sh-slot .sh-item {
+  margin: 0;
+}
+
+.sh-item img {
+  width: 30px;
+  height: 30px;
+  flex: none;
+  border-radius: 7px;
+}
+
+.sh-item span {
+  flex: none;
+  font: 15px var(--serif);
+  color: #e9dcc3;
+}
+
+.sh-item small {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font: 13px var(--serif);
+  color: #a8998a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sh-empty {
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  border: 1px dashed rgba(217, 164, 65, 0.25);
+  font: italic 13px var(--serif);
+  color: #6f6355;
+}
+
+.sh-packzone,
+.inv-pack {
+  margin-top: 10px;
+  padding: 4px 6px 6px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+}
+
+.usable {
+  cursor: grab;
+}
+
+.usable:hover {
+  border-color: var(--gold-bright);
+  box-shadow: 0 0 12px rgba(242, 194, 90, 0.3);
+}
+
+.dragging {
+  opacity: 0.4;
+}
+
+[data-drop].over {
+  border-color: var(--gold-bright) !important;
+  background: rgba(242, 194, 90, 0.07);
+  box-shadow: 0 0 16px rgba(242, 194, 90, 0.35);
+}
+
+.sh-warn {
+  margin-bottom: 14px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(224, 106, 90, 0.6);
+  background: rgba(224, 106, 90, 0.12);
+}
+
+.sh-warn p {
+  margin: 2px 0;
+  font: 15px var(--serif);
+  color: #ffc2b5;
+}

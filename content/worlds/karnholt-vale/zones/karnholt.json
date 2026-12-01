@@ -1,0 +1,982 @@
+{
+ "id": "karnholt",
+ "name": "Karnholt",
+ "place": "village",
+ "tags": [
+  "karnholt",
+  "village",
+  "dusk",
+  "the last lantern",
+  "church",
+  "lych-gate",
+  "castle road"
+ ],
+ "width": 48,
+ "height": 36,
+ "light": 9,
+ "long_rest": true,
+ "ambience": "winter-wind",
+ "music": {"place": "village", "explore": "grim", "danger": "dread", "fight": "combat"},
+ "tint": "dusk",
+ "about": "A mountain village at dusk in early winter: frozen earth and thin snow, a cobbled square round a well, every shutter closed and every door barred. The inn, The Last Lantern, keeps a light in its windows west of the square; the grey stone church and its bell tower stand to the north; the headman's stone house is east of the square; the castle road climbs north to a shut iron gate, and a cobbled lane runs east past Old Marta's hut to the lych-gate of the churchyard.",
+ "places": [
+  {
+   "name": "The Last Lantern",
+   "at": "J12",
+   "music": {"place": "tavern", "explore": "calm"},
+   "ambience": "hearth",
+   "about": "The village inn: a long low room of dark boards, a fire on the north wall, a bar at the west end with a cupboard of bottles behind it, two tables, and a back room of beds. The only house in Karnholt that opens its door after dusk."
+  },
+  {
+   "name": "The inn yard",
+   "at": "M18",
+   "about": "A yard of packed earth in the angle of the inn, fenced on two sides, open to the square."
+  },
+  {
+   "name": "The square",
+   "at": "V20",
+   "about": "A round square of worn cobbles with the village well in the middle, and nobody in it after dusk but the watch."
+  },
+  {
+   "name": "The church",
+   "at": "AJ7",
+   "music": {"place": "church", "explore": "mysterious"},
+   "about": "The grey stone church of Karnholt, with pews, an altar and candles inside. Father Emeric keeps its heavy door."
+  },
+  {
+   "name": "The church porch",
+   "at": "AH11",
+   "about": "The trodden ground in front of the church door, under a lamp: the safest place in Karnholt after the inn."
+  },
+  {
+   "name": "The bell tower",
+   "at": "AB7",
+   "about": "A square stone tower at the west end of the church, with its bell and its rope inside. Its own small door faces south."
+  },
+  {
+   "name": "The headman's house",
+   "at": "AJ24",
+   "about": "Tobias Dragan's house of grey stone east of the square: one big room with a hearth, a table, a bed and the desk where he keeps his ledger."
+  },
+  {
+   "name": "Old Marta's hut",
+   "at": "AT14",
+   "about": "The gravedigger's hut of dark boards beside the lane, close to the churchyard wall."
+  },
+  {
+   "name": "The lych-gate",
+   "at": "AU19",
+   "about": "The roofed gate of the churchyard at the east end of the lane, its iron gate the way from the lane into the churchyard, with the churchyard wall running north and south from it. Old Marta keeps it."
+  },
+  {
+   "name": "The castle road",
+   "at": "X5",
+   "about": "The narrow road that climbs north out of the village toward Castle Varga, shut across by the lord's iron gate."
+  },
+  {
+   "name": "The Carrow Pass road",
+   "at": "X29",
+   "about": "The rutted road that comes down from the Carrow Pass into the square. The rockfall closed it behind the heroes."
+  },
+  {
+   "name": "The smithy",
+   "at": "K30",
+   "about": "The smith's house of dark flagstones, barred and cold."
+  }
+ ],
+ "rows": [
+  "......................,,,,......................",
+  "......................,,,,......................",
+  "......................,,,,......................",
+  "......................,,,,...###w###w##w###.....",
+  "......................,,,,####::::::::::::#.....",
+  "......................,,,,#::#::bbbbbb:::A#.....",
+  "......................,,,,#::+:::::::::::Aw.....",
+  "......................,,,,#::#::bbbbbb:::A#.....",
+  "......................,,,,#+##::::::::::::#.....",
+  "..###w######w####....,,,,,,,,##w#++###w#w##.....",
+  "..#o__=__HH_____#....,,,,,,,,,.,,,,,,...........",
+  "..w___=_________+....,,::,,...,,,,.........####.",
+  "..#o__=htt_htt__+...::::::::,,,,...........#xB#.",
+  "..#_____bb______#..::::::::::,.............#_B#.",
+  "..#_____####+####.::::::::::::.............#__#.",
+  "..#B___o#x,,,,,,|.::::::::::::.............#+##.",
+  "..#B___o#,,,,,,,|.::::::::::::..................",
+  "..w_____#,,,,,,,.:::::::::::::::::::::::::::::::",
+  "..#B____#,,,,,,,.:::::::::::::::::::::::::::::::",
+  "..#B____#,,,,,,,|.::::::::::::::::::::::::::::::",
+  "..#____x#,,,,,,,|.::::::::::::.#####+#####......",
+  "..#######||||||||.::::::::::::.#:t:::::::#......",
+  ".................,,:::,,,,:::..#::::::::H#......",
+  "...............,,,,.:,,,,,,:...+:::htth:Hw......",
+  "............,,,######,,,,,,....#B::::::::#......",
+  "..######.,,,,,.#___B#,,,,,,....#B::::::::#......",
+  "..#B___+,,,,,.,+___B#,,,,,,....###w###w###......",
+  "..#B_t_#...,...#_t__#,,,,,,.....................",
+  "..######..,,...######,,,,,,.....................",
+  "..........,..........,,,,,,.....................",
+  "........##+###.######,,,,,,.....................",
+  "........#HH::#.#B___#,,,,,,.....................",
+  "........#::::#.#B___+,,,,,,.....................",
+  "........#:::o#.#__t_#,,,,,,.....................",
+  "........######.######,,,,,,.....................",
+  ".....................,,,,,,....................."
+ ],
+ "legend": {
+  ".": "grass",
+  ",": "dirt",
+  ":": "floor-stone",
+  "_": "floor-wood",
+  "#": "wall",
+  "+": "door",
+  "w": "window",
+  "H": "hearth",
+  "t": "table",
+  "h": "chair",
+  "b": "bench",
+  "B": "bed",
+  "o": "barrel",
+  "x": "crate",
+  "A": "altar",
+  "=": "bar-counter",
+  "|": "railing"
+ },
+ "doors": {
+  "Q12": {
+   "name": "the door of The Last Lantern"
+  },
+  "M15": {
+   "name": "the inn's yard door"
+  },
+  "AH10": {
+   "name": "the church door",
+   "lock": {"key": null},
+   "kept_by": ["emeric"]
+  },
+  "AD7": {
+   "name": "the door from the bell tower into the church",
+   "lock": 18
+  },
+  "AB9": {
+   "name": "the bell tower door"
+  },
+  "AK21": {
+   "name": "the headman's front door"
+  },
+  "AF24": {
+   "name": "the headman's side door"
+  },
+  "AS16": {
+   "name": "Old Marta's door"
+  },
+  "H27": {
+   "name": "a barred cottage door",
+   "lock": 20
+  },
+  "P27": {
+   "name": "a barred cottage door",
+   "lock": 20
+  },
+  "U33": {
+   "name": "a barred cottage door",
+   "lock": 20
+  },
+  "K31": {
+   "name": "the smithy's barred door",
+   "lock": 20
+  }
+ },
+ "exits": {
+  "W1": {
+   "to": "The castle road, up to Castle Varga",
+   "zone": "castle-varga",
+   "closed": "The lord's gate is shut across the castle road, and it will not open tonight."
+  },
+  "X1": {
+   "to": "The castle road, up to Castle Varga",
+   "zone": "castle-varga",
+   "closed": "The lord's gate is shut across the castle road, and it will not open tonight."
+  },
+  "Y1": {
+   "to": "The castle road, up to Castle Varga",
+   "zone": "castle-varga",
+   "closed": "The lord's gate is shut across the castle road, and it will not open tonight."
+  },
+  "Z1": {
+   "to": "The castle road, up to Castle Varga",
+   "zone": "castle-varga",
+   "closed": "The lord's gate is shut across the castle road, and it will not open tonight."
+  },
+  "V36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "W36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "X36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "Y36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "Z36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "AA36": {
+   "to": "The Carrow Pass road, back over the mountains",
+   "zone": "carrow-pass",
+   "closed": "The rockfall has closed the Carrow Pass: there is no road back over the mountains until the snow melts and the stones are cleared."
+  },
+  "AV18": {
+   "to": "The lych-gate, into the churchyard",
+   "zone": "churchyard",
+   "arrive": "A18"
+  },
+  "AV19": {
+   "to": "The lych-gate, into the churchyard",
+   "zone": "churchyard",
+   "arrive": "A19"
+  },
+  "AV20": {
+   "to": "The lych-gate, into the churchyard",
+   "zone": "churchyard",
+   "arrive": "A20"
+  }
+ },
+ "spawns": {
+  "hero": [
+   [
+    22,
+    32
+   ],
+   [
+    23,
+    32
+   ],
+   [
+    24,
+    32
+   ],
+   [
+    25,
+    32
+   ],
+   [
+    23,
+    33
+   ],
+   [
+    24,
+    33
+   ]
+  ]
+ },
+ "objects": {
+  "X18": {
+   "name": "The village well",
+   "uses": [
+    "Look down the well",
+    "Draw up the bucket"
+   ],
+   "finds": [
+    {
+     "use": "Look down the well",
+     "text": "Black water a long way down, with a skin of ice on it. Tied to the winch post, out of the wind, hangs a bunch of dried garlic gone grey with age."
+    }
+   ]
+  },
+  "X2": {
+   "name": "The lord's gate",
+   "uses": [
+    "Look up the castle road",
+    "Try the gate"
+   ],
+   "finds": [
+    {
+     "use": "Look up the castle road",
+     "text": "Past the bars the road climbs in turns into the dark, toward a castle on a crag against the last red of the sky. Not one light shows in it.",
+     "leads": "the-invitation"
+    },
+    {
+     "use": "Try the gate",
+     "text": "The gate does not move. It has no lock and no chain: it is simply shut, and the cold of the iron bites through a glove."
+    }
+   ]
+  },
+  "AH10": {
+   "name": "The church door",
+   "uses": [
+    "Knock on the church door",
+    "Read the notice nailed to it"
+   ],
+   "finds": [
+    {
+     "use": "Read the notice nailed to it",
+     "text": "In a careful hand: BY ORDER OF THE HEADMAN. EVERY DOOR BARRED AT THE BELL. NO ONE ABROAD AFTER DARK. ASK NO STRANGER IN, WHATEVER HE SAYS.",
+     "fact": "In Karnholt the headman's order is to bar every door at the bell and to ask no stranger in.",
+     "leads": "the-invitation"
+    }
+   ]
+  },
+  "AV19": {
+   "name": "The lych-gate",
+   "uses": [
+    "Look through the bars",
+    "Read the words cut over it"
+   ],
+   "finds": [
+    {
+     "use": "Look through the bars",
+     "text": "The churchyard lies grey in the dusk: crooked stones and a black yew, and three dark holes where graves stand open, the earth thrown out of them, not in.",
+     "fact": "Three graves in the churchyard are open, dug from below.",
+     "leads": "who-rose"
+    },
+    {
+     "use": "Read the words cut over it",
+     "text": "Old letters, half worn away: THE DOOR STANDS OPEN BOTH WAYS."
+    }
+   ]
+  },
+  "AQ16": {
+   "name": "An unfinished grave marker",
+   "uses": [
+    "Read what is carved on it",
+    "Look at the chisel marks"
+   ],
+   "finds": [
+    {
+     "use": "Read what is carved on it",
+     "text": "Pale ash wood, carved by a careful, untaught hand: FOR TOMAS, MY SON, WHO. The letters stop there.",
+     "fact": "Someone began a grave marker for his grown son Tomas and never finished it.",
+     "leads": "who-rose"
+    },
+    {
+     "use": "Look at the chisel marks",
+     "text": "The cuts are square and deep, the work of a man used to dressing millstones, not wood.",
+     "fact": "Whoever carved the unfinished grave marker worked like a miller."
+    }
+   ]
+  },
+  "AH22": {
+   "name": "The headman's ledger",
+   "uses": [
+    "Read the open page",
+    "Turn back the pages"
+   ],
+   "finds": [
+    {
+     "use": "Read the open page",
+     "text": "This year's page holds one name, ILONA DRAGAN, in the headman's own hand, struck through so hard the pen has torn the paper. Under it, smaller: ANOTHER IN HER PLACE.",
+     "fact": "The headman's ledger names his daughter Ilona this year, struck out, with 'another in her place' under it.",
+     "leads": "the-bargain"
+    },
+    {
+     "use": "Turn back the pages",
+     "text": "A name for every year, page after page, back past the oldest grave in the churchyard, and beside each name one word: GIVEN.",
+     "fact": "For generations the headmen of Karnholt have written one name a year in the ledger, each marked GIVEN.",
+     "leads": "the-bargain"
+    }
+   ]
+  },
+  "G12": {
+   "name": "The bar of The Last Lantern",
+   "uses": [
+    "Ask for a drink",
+    "Read the slate behind the bar"
+   ],
+   "finds": [
+    {
+     "use": "Read the slate behind the bar",
+     "text": "The rooms, in chalk: the back room, empty; the guest's room, PAID TO THE SPRING. Under it, chalked and rubbed out and chalked again: DO NOT KNOCK AFTER DARK.",
+     "leads": "guest-at-the-inn"
+    }
+   ]
+  },
+  "J11": {
+   "name": "The inn's fire",
+   "uses": [
+    "Warm your hands at the fire",
+    "Look into the fire"
+   ]
+  },
+  "AC6": {
+   "name": "The bell rope",
+   "uses": [
+    "Ring the bell",
+    "Look up at the bell"
+   ],
+   "finds": [
+    {
+     "use": "Look up at the bell",
+     "text": "A black iron bell, older than the church, its crack mended with lead. On the wall beside the rope someone has scratched tally marks: hundreds of them, in rows of seven.",
+     "fact": "Beside the bell rope are hundreds of tally marks in rows of seven.",
+     "leads": "bell-ringers-master"
+    }
+   ]
+  },
+  "H27": {
+   "name": "A barred cottage",
+   "uses": [
+    "Knock",
+    "Listen at the door"
+   ],
+   "finds": [
+    {
+     "use": "Listen at the door",
+     "text": "Nothing. Then, very close on the other side of the boards, somebody letting out a breath they have been holding."
+    }
+   ]
+  }
+ },
+ "diorama": {
+  "camera": {"yaw": 45},
+  "lighting": {
+   "preset": "dusk",
+   "sun": {
+    "colour": "#8d9bb0",
+    "strength": 1.7,
+    "from": [
+     -0.9,
+     0.22,
+     0.35
+    ]
+   },
+   "sky": {
+    "top": "#7a8698",
+    "bottom": "#4d4842",
+    "strength": 2.1
+   },
+   "shadow": 0.55,
+   "ground": [
+    0.66,
+    0.7,
+    0.78
+   ],
+   "seen": [
+    1,
+    1,
+    1
+   ],
+   "cutout": [
+    0.7,
+    0.74,
+    0.82
+   ],
+   "shade": [
+    0.55,
+    0.58,
+    0.68
+   ],
+   "haze": "#1a1e26",
+   "lamps": 1,
+   "indoor": [
+    1.05,
+    0.9,
+    0.72
+   ],
+   "indoorFill": [
+    0.26,
+    0.19,
+    0.12
+   ],
+   "figureFill": [
+    0.12,
+    0.13,
+    0.16
+   ],
+   "post": {
+    "glow": 0.5,
+    "glowFrom": 0.55,
+    "vignette": 0.55,
+    "blur": 3
+   }
+  },
+  "beyond": "plain",
+  "recipe": "karnholt-cottage",
+  "buildings": [
+   {
+    "id": "last-lantern",
+    "recipe": "karnholt-inn",
+    "box": [
+     2,
+     9,
+     15,
+     13
+    ]
+   },
+   {
+    "id": "church",
+    "recipe": "karnholt-church",
+    "box": [
+     29,
+     3,
+     14,
+     7
+    ]
+   },
+   {
+    "id": "bell-tower",
+    "recipe": "karnholt-belfry",
+    "box": [
+     26,
+     4,
+     3,
+     5
+    ]
+   },
+   {
+    "id": "headmans-house",
+    "recipe": "karnholt-stone",
+    "box": [
+     31,
+     20,
+     11,
+     7
+    ]
+   },
+   {
+    "id": "martas-hut",
+    "recipe": "karnholt-hut",
+    "box": [
+     43,
+     11,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "west-cottage",
+    "recipe": "karnholt-cottage",
+    "box": [
+     2,
+     25,
+     6,
+     4
+    ]
+   },
+   {
+    "id": "mid-cottage",
+    "recipe": "karnholt-cottage",
+    "box": [
+     15,
+     24,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "low-cottage",
+    "recipe": "karnholt-cottage",
+    "box": [
+     15,
+     30,
+     6,
+     5
+    ]
+   },
+   {
+    "id": "smithy",
+    "recipe": "karnholt-stone",
+    "box": [
+     8,
+     30,
+     6,
+     5
+    ]
+   }
+  ],
+  "tiles3d": {
+   "barrel": [
+    {
+     "model": "props/Barrel.gltf",
+     "tint": "#5a6070"
+    },
+    {
+     "model": "props/Barrel.gltf",
+     "tint": "#5a6070"
+    }
+   ],
+   "crate": [
+    {
+     "model": "props/Crate_Wooden.gltf",
+     "scale": 0.6,
+     "spin": 25,
+     "tint": "#5a6070"
+    },
+    {
+     "model": "props/Bag.gltf",
+     "tint": "#5a5650"
+    }
+   ],
+   "chair": [
+    {
+     "model": "props/Chair_1.gltf",
+     "face": "open",
+     "tint": "#5a6070"
+    }
+   ],
+   "bed": {
+    "run": {
+     "model": "props/Bed_Twin1.gltf",
+     "long": 2.41,
+     "deep": 0.45,
+     "lies": "z",
+     "max": 2,
+     "tint": "#5a6070"
+    }
+   },
+   "bench": {
+    "run": {
+     "model": "props/Bench.gltf",
+     "long": 2.78,
+     "max": 4,
+     "tint": "#5a6070"
+    }
+   },
+   "table": {
+    "run": {
+     "model": "props/Table_Large.gltf",
+     "long": 2.85,
+     "deep": 0.7,
+     "max": 4,
+     "height": 0.81,
+     "top": [
+      {
+       "model": "props/Mug.gltf",
+       "tint": "#6a6e78"
+      },
+      {
+       "model": "props/CandleStick_Triple.gltf",
+       "tint": "#6a6e78"
+      },
+      {
+       "model": "props/Table_Plate.gltf",
+       "scale": 0.55,
+       "tint": "#6a6e78"
+      },
+      {
+       "model": "props/Bottle_1.gltf",
+       "tint": "#6a6e78"
+      }
+     ],
+     "tint": "#5a6070"
+    }
+   },
+   "altar": {
+    "run": {
+     "model": "kenney-graveyard-kit/altar-stone.glb",
+     "long": 1.04,
+     "deep": 1.2,
+     "max": 3,
+     "height": 0.49,
+     "lies": "z"
+    }
+   }
+  },
+  "models": [
+   {
+    "set": "karnholt-well",
+    "at": [
+     24.0,
+     17.95
+    ]
+   },
+   {
+    "set": "hearth-kettle",
+    "at": [
+     10.0,
+     10.25
+    ],
+    "against": true,
+    "tint": "#7a8494"
+   },
+   {
+    "set": "hearth-kettle",
+    "at": [
+     40.75,
+     23.0
+    ],
+    "turn": -90,
+    "against": true,
+    "tint": "#7a8494"
+   },
+   {
+    "set": "hearth-kettle",
+    "at": [
+     10.0,
+     31.25
+    ],
+    "against": true,
+    "scale": 0.8,
+    "tint": "#7a8494"
+   },
+   {
+    "set": "bar-shelf",
+    "at": [
+     3.2,
+     11.5
+    ],
+    "turn": 90,
+    "against": true,
+    "tint": "#5a6070"
+   },
+   {
+    "set": "karnholt-bar-counter",
+    "at": [
+     6.5,
+     11.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "ledger-desk",
+    "at": [
+     33.5,
+     21.3
+    ],
+    "against": true,
+    "tint": "#5a6070"
+   },
+   {
+    "set": "woodpile",
+    "at": [
+     10.5,
+     15.25
+    ],
+    "against": true,
+    "tint": "#8a8580"
+   },
+   {
+    "set": "bell-frame",
+    "at": [
+     28.0,
+     5.55
+    ]
+   },
+   {
+    "set": "candle-stand",
+    "at": [
+     40.4,
+     4.6
+    ]
+   },
+   {
+    "set": "candle-stand",
+    "at": [
+     40.4,
+     8.4
+    ]
+   },
+   {
+    "set": "lych-gate",
+    "at": [
+     47.5,
+     18.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     47.5,
+     14.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "churchyard-wall",
+    "at": [
+     47.5,
+     22.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "varga-gate",
+    "at": [
+     24.0,
+     1.5
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     21.5,
+     2.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "grave-marker-unfinished",
+    "at": [
+     42.5,
+     15.5
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     19.5,
+     14.5
+    ],
+    "turn": 180
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     28.5,
+     14.5
+    ],
+    "turn": 180
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     19.5,
+     21.5
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     28.5,
+     21.5
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     17.5,
+     13.5
+    ],
+    "turn": -90
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     32.5,
+     10.5
+    ],
+    "turn": 180
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     39.5,
+     16.5
+    ],
+    "turn": 180
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     44.5,
+     20.5
+    ]
+   },
+   {
+    "set": "iron-lamp",
+    "at": [
+     20.5,
+     29.5
+    ],
+    "turn": 90
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     0.5,
+     1.5
+    ]
+   },
+   {
+    "set": "pine-crooked",
+    "at": [
+     3.5,
+     3.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     1.5,
+     6.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     14.5,
+     2.5
+    ]
+   },
+   {
+    "set": "pine-crooked",
+    "at": [
+     18.5,
+     5.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     45.5,
+     2.5
+    ]
+   },
+   {
+    "set": "pine-crooked",
+    "at": [
+     44.5,
+     7.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     46.5,
+     30.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     40.5,
+     33.5
+    ]
+   },
+   {
+    "set": "pine-crooked",
+    "at": [
+     33.5,
+     31.5
+    ]
+   },
+   {
+    "set": "pine-dark",
+    "at": [
+     1.5,
+     33.5
+    ]
+   },
+   {
+    "set": "pine-crooked",
+    "at": [
+     5.5,
+     31.5
+    ]
+   }
+  ],
+  "items": []
+ }
+}

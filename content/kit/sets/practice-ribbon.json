@@ -1,0 +1,65 @@
+{
+ "id": "practice-ribbon",
+ "about": "Two brass posts with a red ribbon between them, knotted all over from being cut and tied again.",
+ "hides": false,
+ "size": [
+  0.7,
+  0.5
+ ],
+ "parts": [
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    0,
+    0
+   ],
+   "squash": [
+    0.4,
+    0.95,
+    0.4
+   ],
+   "tint": "#d9a441"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.3,
+    0,
+    0
+   ],
+   "squash": [
+    0.4,
+    0.95,
+    0.4
+   ],
+   "tint": "#d9a441"
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.3,
+    0.82,
+    0
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    0.12,
+    0.6,
+    0.8
+   ],
+   "tint": "#d23b3b"
+  },
+  {
+   "model": "props/Rope_1.gltf",
+   "at": [
+    0.02,
+    0,
+    0.1
+   ],
+   "scale": 0.75,
+   "tint": "#d23b3b"
+  }
+ ]
+}

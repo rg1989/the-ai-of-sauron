@@ -1,0 +1,993 @@
+{
+ "id": "runaway-bestiary",
+ "name": "The Runaway Bestiary",
+ "overview": "In the Dappled Downs, a valley of patchwork fields, giant pastel mushrooms and candy-striped windmills, the village of Thimblewick keeps the Grand Bestiary: a living book in which every monster lives as a painted page. This morning, on the day of the Bloomfest, Professor Barnaby Quillfeather sneezed on it. The book sneezed back. Every page blew out of the window and became the creature drawn on it, loose in the valley: a pie with teeth, an owlbear who thinks pies are eggs, a jelly cube that tidies adventurers, a kobold company with a business plan. The heroes are the new Page Catchers. Beat, befriend or trick a creature and it turns back into its page and flutters home. If the pages are not home by moonrise, when the Bloomfest lanterns are lit, they stay out forever and the book fades to blank. And the last page of all, the Final Page, has climbed to the top of Snoozeberry Peak with a very big plan of her own.",
+ "tone": "Bright storybook comedy: kind, silly and full of wonder, with real stakes and a warm heart. Nobody dies, and everybody learns what makes each monster special.",
+ "style": {"permissive": 2, "adult": 1, "evil": 1, "gore": 0, "guidance": 3, "humour": 3, "detail": 2, "crude": 0},
+ "cover": "art/cutscenes/runaway-bestiary/great-sneeze.jpg",
+ "intensity": "gentle",
+ "brief": "near",
+ "patience": {
+  "amused": "a warm chuckle, like a kind old teacher who has heard that joke many times and still smiles at it",
+  "irritated": "a tired teacher's patient sigh: gentle words in a flat voice, \"Yes, very funny. Now, the pies.\"",
+  "angry": "the kind teacher's quiet, firm voice that makes a whole class sit still: no shouting, every word meant, \"I mean it now.\"",
+  "fed_up": "weary and final, the teacher closing the book: no smile left, only a very calm \"That is quite enough.\"",
+  "mishaps": [
+   "a twisted ankle on a loose cobble",
+   "a bootlace that ties itself to the other one",
+   "a slip on the wet grass, flat on the bottom",
+   "a hiccup that will not stop at the important moment",
+   "a sneeze so big it knocks the hero off balance",
+   "a toe stubbed hard on a stone"
+  ]
+ },
+ "magic": "Everyday and friendly: living books, walking ink, sneezes with side effects. Spells are bright and loud, never cruel.",
+ "prologue": "In the Dappled Downs, where the mushrooms are pastel and the windmills are striped like sweets, the village of Thimblewick keeps the Grand Bestiary: a living book in which every monster in the world lives on its own painted page. This morning, on the day of the Bloomfest, the old Professor who looks after it sneezed on it. <short pause> And the book sneezed back.",
+ "opening": "Morning in Thimblewick, and the bunting is up for the Bloomfest. In the round room at the bottom of the Inkwell Tower the lectern stands empty, and the round window the pages blew out of hangs open on the valley. Professor Barnaby Quillfeather stands by a heap of handkerchiefs, a fresh hankie pressed to his nose. Beside the empty lectern hovers the great book itself, Folio, with only nine pages left, looking at the heroes as if they were his last chapter.",
+ "intro": {"title": "The Bloomfest Morning", "prologue": "art/cutscenes/runaway-bestiary/intro-prologue.jpg", "opening": "art/cutscenes/runaway-bestiary/intro-opening.jpg"},
+ "house_rules": [
+  "Only who and what is on the board exists. Never invent a person, a creature or an item, not even in passing. Someone new comes only through spawn (a kind from the catalogue); something new changes hands only through give, from someone who holds it or can hand it out.",
+  "Describe only what the board shows: what each figure holds, wears and looks like is in the board list. If a player asks for something that is not there, it is not there; say so kindly and offer what is.",
+  "Nobody dies in the Dappled Downs. A creature at 0 HP is caught. A hero at 0 HP is knocked silly, seeing stars, until healed or until the fight ends.",
+  "The game itself shows a catch: the creature drops what it holds, bursts into paper and flies home into Folio as its page. Use catch, say one line about it, and never describe the burst any other way.",
+  "Every creature has three ways out: beat it, befriend it or trick it (its ways say how). Befriending or tricking catches its page exactly like winning a fight (catch, with how). Reward kindness and clever ideas with an easier check; never punish loose wording.",
+  "Folio is the heroes' companion and flies with the party. The first time the heroes see a creature, Folio explains it in one or two lines: what makes it special, then one fussy footnote joke.",
+  "The first fight is Nib and Gorp, the pie thieves in Well Lane: tiny, safe and silly. Kobolds claw, and they fight best side by side (pack tactics). When one of them is left alone it flees (flee): the game walks it to the old well and it dives in, and it turns up again in the Underburrow. That route is data; never narrate a different one.",
+  "Joke after the danger, never during it: let the blow land and the roll resolve, then be funny. Keep descriptions to about three sentences. Every character has one exaggerated trait; play it every time they speak. Play the world straight and let the absurd details be funny.",
+  "The clock: the Bloomfest opens at sundown with the lighting of the lanterns, and the moon rises right after. The Mayor's countdown and the sinking sun are pressure, never punishment: the clock never actually runs out.",
+  "The Missing Pages board on Thimblewick's square is the quest list. Read its notices when a hero looks.",
+  "Several ways to every goal. Past the kobold toll: pay, haggle, ride the Rattletrap Trestle, or sneak the Kobold Crawl. The Wobbler is Large and slow: it engulfs anyone it moves into (a Dexterity save), and it cannot follow anyone into the Drip Passage."
+ ],
+ "public_facts": [
+  "The Grand Bestiary is a living book: every monster in it lives on its own painted page.",
+  "This morning Professor Quillfeather sneezed on the Grand Bestiary. Every page blew out of the window and became the creature drawn on it.",
+  "A creature that is beaten, befriended or tricked turns back into its page and flutters home to the book.",
+  "If the pages are not home by moonrise, when the Bloomfest lanterns are lit, the creatures stay out forever and the book fades to blank.",
+  "Thimblewick's Bloomfest opens at sundown, and Mayor Butterbun would rather be eaten than cancel it.",
+  "The North Road leads to the Glimmerwood. The old well in Well Lane goes down to the Underburrow mine. Both lead, one way or another, to Snoozeberry Peak.",
+  "From Thimblewick you can see loose pages swirling round the top of Snoozeberry Peak like snow."
+ ],
+ "zones": [
+  {"zone": "thimblewick", "opens": "start", "start": true},
+  {"zone": "underburrow", "opens": "start"},
+  {"zone": "glimmerwood", "opens": {"pages": 2}, "built": false},
+  {"zone": "snoozeberry-peak", "opens": {"pages": 5}, "built": false}
+ ],
+ "levels": [
+  {"level": 2, "pages": 1},
+  {"level": 3, "pages": 5},
+  {"level": 4, "enter": "snoozeberry-peak"}
+ ],
+ "companion": "folio",
+ "people": [
+  {
+   "id": "folio",
+   "name": "Folio",
+   "kind": "person",
+   "zone": "thimblewick",
+   "cell": "H10",
+   "side": "friend",
+   "model": "runaway-bestiary/folio",
+   "follows": "party",
+   "stats": {"hp": 10, "ac": 12, "speed": 6, "init": 0, "attacks": []},
+   "knows": [
+    "Every runaway creature's page, and what makes it special.",
+    "A creature that is beaten, befriended or tricked turns back into its page and flies home to him."
+   ],
+   "persona": "Folio, the Grand Bestiary himself: a big leather book with brass corners, gold-edged pages (only nine left) and a red ribbon bookmark he twirls like a moustache. Pompous, theatrical and terribly anxious about his 'missing chapters'. Exaggerated trait: he narrates his own feelings like a dramatic reading ('Chapter Nine, in which Folio is EXTREMELY brave'). He flies along with the heroes as their companion, and the first time they meet a creature he explains it in one or two lines with one fussy footnote. Manner: frightfully proper ('I say!'), and he frets that tea will stain his pages.",
+   "secrets": [
+    "He always stops a reading one page before the end with a grand 'To be continued!', because he is afraid that once someone reaches the end they will close him and never open him again. That is why nobody ever reached Marmalade, his last page.",
+    "He is very fond of the heroes and far too proud to say so."
+   ],
+   "voice": "folio"
+  },
+  {
+   "id": "professor",
+   "name": "Professor Barnaby Quillfeather",
+   "kind": "person",
+   "zone": "thimblewick",
+   "cell": "L11",
+   "life": [
+    {"do": "sneeze into a hankie and add it to the hankie heap", "at": "hankie heap", "emote": "scared"},
+    {"do": "tinker at his workbench", "at": "M8", "emote": "think"},
+    {"do": "put the sneeze-proof kettle on for tea", "at": "The sneeze-proof kettle", "emote": "yes"},
+    {"do": "gaze sadly at the Grand Bestiary's empty lectern", "at": "lectern", "emote": "cry"},
+    {"do": "peer up at the round window the pages blew out of", "at": "N6", "emote": "wow"},
+    {"do": "pace about, muttering footnotes", "emote": "think"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "Crumbs, I may sneeze. Footnote one: duck.",
+     "Bless you in advance.",
+     "Jolly kind. AH-CHOO! Terribly sorry."
+    ]},
+    {"with": "anyone", "lines": [
+     "Have you seen any pages fly past?",
+     "Not today, Professor.",
+     "Footnote two: they bite. A little. Tea first."
+    ]},
+    {"with": "anyone", "lines": [
+     "A cup of tea, a digestive, and all is well.",
+     "Even with the pages gone?",
+     "Make it two digestives."
+    ]}
+   ],
+   "brushoffs": [
+    "Hold on, I feel a sneeze coming. AH-",
+    "Crumbs, I'm knee-deep in footnotes. Sorry!"
+   ],
+   "snubbed": [
+    "Oh dear. Was it my sneezing again?",
+    "Off they dash. Footnote five: kettle's still warm."
+   ],
+   "side": "friend",
+   "model": "runaway-bestiary/professor-barnaby-quillfeather",
+   "posted": true,
+   "stats": {"hp": 9, "ac": 10, "speed": 6, "init": 0, "attacks": []},
+   "knows": [
+    "How page-catching works: beat, befriend or trick a creature and it turns back into its page.",
+    "If the pages are not home by moonrise the ink dries and the book fades to blank.",
+    "The old well in Well Lane goes down to the Underburrow, and the North Road goes to the Glimmerwood.",
+    "The Final Page, Marmalade, is a young copper dragon. Copper dragons adore jokes, riddles and pranks.",
+    "Every creature in the book has a weakness and a wish, and its page says which."
+   ],
+   "persona": "Professor Barnaby Quillfeather, keeper of the Grand Bestiary: a tiny elderly gnome wizard with a beard to his knees, little round spectacles, a tall blue hat with feathers in its band and a nose like a radish, a hankie never far from it. Kind and flustered, and allergic to nearly everything: dust, pollen, feathers, cats, Tuesdays and, it turns out, his own life's work. Exaggerated trait: every sneeze rattles the whole room and he apologises at length, and he over-explains everything with footnotes ('Footnote three: never sneeze on a book'). Manner: a kindly old don ('Crumbs!', 'jolly good'); he believes a cup of tea and a digestive biscuit settle any crisis.",
+   "secrets": [
+    "Marmalade is the very first creature he ever drew, aged seven, in crayon. Her wings came out wobbly, so he moved her page to the back of the book, and he has felt bad about it for seventy-five years.",
+    "He would happily move her page to the very front, if anyone asked."
+   ],
+   "voice": "professor"
+  },
+  {
+   "id": "mayor",
+   "name": "Mayor Hollyhock Butterbun",
+   "kind": "person",
+   "zone": "thimblewick",
+   "cell": "V17",
+   "life": [
+    {"do": "rehearse her festival speech on the Bloomfest stage", "at": "The Bloomfest stage", "emote": "bow"},
+    {"do": "straighten the practice ribbon", "at": "practice ribbon", "emote": "think"},
+    {"do": "admire the statue of Thimble the First", "at": "thimble statue", "emote": "clap"},
+    {"do": "check the Missing Pages board", "at": "notice board", "emote": "wow"},
+    {"do": "practise cutting a ribbon with her giant scissors", "emote": "cheer"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "Lovely jubbly, sundown's coming! Bunting safe?",
+     "The bunting is fine, Mayor.",
+     "Smashing! Shall I cut you a ribbon, me old china?"
+    ]},
+    {"with": "anyone", "lines": [
+     "Got a ribbon, love? I must cut something.",
+     "Only this old bootlace.",
+     "Cor blimey, that'll do! I declare this lace open!"
+    ]},
+    {"with": "anyone", "lines": [
+     "How many hours to the Bloomfest now?",
+     "Fewer than before, Mayor.",
+     "Ooh, don't say it like that! Put the kettle on."
+    ]}
+   ],
+   "brushoffs": [
+    "No time, love! The Bloomfest won't open itself!",
+    "Later, me old china. Ribbons to cut."
+   ],
+   "snubbed": [
+    "Well! Not even for the Bloomfest? Cor.",
+    "Gone? I had me ribbon ready and everything."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/mayor-hollyhock-butterbun",
+   "posted": true,
+   "stats": {"hp": 8, "ac": 10, "speed": 6, "init": 0, "attacks": []},
+   "stock": ["shiny-button"],
+   "persona": "Mayor Hollyhock Butterbun, halfling mayor of Thimblewick: round and rosy, with a crown of flowers in her curls, a chain of office made of tiny trophies and a huge pair of ceremonial scissors in her hand. She lives for the Bloomfest. Exaggerated trait: she measures every disaster in festival damage ('An owlbear? Is it near the bunting?'), counts the hours to sundown out loud, and offers to cut a ribbon on anything that stands still long enough. Manner: broad market-town talk ('lovely jubbly', 'me old china', 'cor blimey'), and she never refuses a nice cuppa.",
+   "knows": [
+    "The Bloomfest opens at sundown with the lighting of the lanterns; the moon rises right after.",
+    "Forty pies have gone missing from the bakery, and there is no Bloomfest without pies.",
+    "Thimblewick's highest honour is the Golden Invitation: guest of honour at the Bloomfest, a seat at the top table and the first slice of everything.",
+    "She keeps a pocketful of shiny Bloomfest buttons and gives one to anyone who asks nicely (give)."
+   ],
+   "secrets": [
+    "She has never once enjoyed a Bloomfest, because she has always been too busy running it.",
+    "She will give the Golden Invitation to anyone the heroes name, even a dragon, if it saves the festival."
+   ],
+   "voice": "mayor"
+  },
+  {
+   "id": "granny",
+   "name": "Granny Bramblewick",
+   "kind": "person",
+   "zone": "thimblewick",
+   "cell": "AY15",
+   "life": [
+    {"do": "tend her beehives", "at": "Granny Bramblewick's beehives", "emote": "sing"},
+    {"do": "knit furiously by the windmill's door", "at": "the windmill's door", "emote": "think"},
+    {"do": "line up honey jars on her honey shelf", "at": "honey shelf", "emote": "yes"},
+    {"do": "pull weeds from the carrot bed", "at": "veg bed carrots", "emote": "angry"},
+    {"do": "shake a knitting needle at the creaking mill sails", "emote": "angry"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "Bless your heart, you look like a soggy crumpet.",
+     "Er... thank you?",
+     "I mean that kindly, sugar. Mostly."
+    ]},
+    {"with": "anyone", "lines": [
+     "Stand up straight, sugar. You look like a bent fork.",
+     "Sorry, Granny.",
+     "Better. Now sit a spell and have some sweet tea."
+    ]},
+    {"with": "anyone", "lines": [
+     "Honey cures everything, sugar. Ask my bees.",
+     "Even a broken heart?",
+     "Especially that. With a biscuit."
+    ]}
+   ],
+   "brushoffs": [
+    "Off with you, sugar. My bees talk more sense.",
+    "Not now, dear. You're in my light, bless you."
+   ],
+   "snubbed": [
+    "Well, bless their heart. Rude as a wet hen.",
+    "Gone? Good. I'd only have been sweet."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/granny-bramblewick",
+   "posted": true,
+   "stats": {"hp": 10, "ac": 10, "speed": 6, "init": 0, "attacks": []},
+   "secrets": [
+    "Sixty years ago she was Bramble the Bold, a famous adventurer, and a knitted lucky scarf once saved her from an owlbear. She is knitting a new one for whoever brings her queen home."
+   ],
+   "persona": "Granny Bramblewick, Thimblewick's beekeeper: ancient, bent like a question mark, knitting needles always clicking, eyes like a hawk behind little spectacles and a straw beekeeper's hat on her head. She lives in the Candy-Stripe Windmill across the Big Bridge. A sharp tongue and a soft heart. Exaggerated trait: she can only pay a compliment as an insult ('You've a face like a dropped scone, and I mean that kindly'). Manner: a sweet-tongued grandmother ('bless your heart', 'sugar', 'sit a spell'); she cures every ill with sweet tea and honey.",
+   "knows": [
+    "A page landed on her hives this morning and became an owlbear, right on top of them. The bees fled to the Honey Tree in the Glimmerwood.",
+    "Queen Buzzbelle only listens to people who bow and call her Your Majesty.",
+    "Honey calms anything with a nose, owlbears most of all.",
+    "Owlbears are just bears with opinions."
+   ],
+   "voice": "granny"
+  },
+  {
+   "id": "maple",
+   "name": "Maple Crumbsworth",
+   "kind": "person",
+   "zone": "thimblewick",
+   "cell": "X24",
+   "life": [
+    {"do": "take a pie out of the oven", "at": "bakery oven", "emote": "cheer"},
+    {"do": "tuck the little pies into their cots in the pie nursery", "at": "pie cots", "emote": "sing"},
+    {"do": "set pies to cool on the bakery's windowsills", "at": "The bakery's cooling windowsills", "emote": "think"},
+    {"do": "dust the flour off the statue of Thimble the First", "at": "thimble statue", "emote": "laugh"},
+    {"do": "swing her rolling pin at nothing in particular", "emote": "angry"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "Shh. My little tarte is cooling. Magnifique.",
+     "Does it have a name?",
+     "Of course! Every pie deserves a name, mon ami."
+    ]},
+    {"with": "anyone", "lines": [
+     "Mon dieu, those kobolds took twenty-eight of my babies.",
+     "Twenty-eight pies?",
+     "Twenty-eight children, with names. I will get them back."
+    ]},
+    {"with": "anyone", "lines": [
+     "Have you met my croissant? He is shy.",
+     "He's... a pastry.",
+     "He is a sensitive pastry. Ooh la la."
+    ]},
+    {"with": "anyone", "lines": [
+     "Those frogs by the pond, so plump. Ooh la la.",
+     "You keep frogs as pets?",
+     "Pets? Non. A little butter, a little garlic..."
+    ]}
+   ],
+   "brushoffs": [
+    "Can't stop! A soufflé needs me!",
+    "Not now, chéri, the oven is calling."
+   ],
+   "snubbed": [
+    "Pff. I will tell the pies about you.",
+    "Off they go. The croissants never leave me."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/maple-crumbsworth",
+   "posted": true,
+   "stats": {"hp": 9, "ac": 10, "speed": 6, "init": 0, "attacks": []},
+   "stock": ["gooseberry-pie"],
+   "knows": [
+    "Twelve pies were taken at dawn by something big, feathery and motherly that went north up the road.",
+    "The rest were carried off by two little dragons, down the old well.",
+    "The Grand Pie burped this morning. Then it said 'Delicious'. Then it licked her."
+   ],
+   "secrets": [
+    "Her emergency gooseberry pie is keeping warm in the bakery oven. It is second only to the Grand Pie, anything hungry would adore it, and she will hand it over to a good cause."
+   ],
+   "persona": "Maple Crumbsworth, Thimblewick's baker: tall and floury to the elbows, with a rolling pin resting on her shoulder, ready for trouble. Exaggerated trait: she speaks of everything she bakes as if it were her own children, with names, birthdays and tragic life stories. Manner: a pastry cook from far over the sea ('ooh la la', 'mon dieu', 'magnifique', 'mon ami'); her croissants are her shy children too, and she looks at the plump frogs by the pond the way other people look at a menu ('a little butter, a little garlic').",
+   "voice": "maple"
+  },
+  {
+   "id": "nib",
+   "name": "Nib",
+   "kind": "kobold",
+   "zone": "thimblewick",
+   "cell": "K23",
+   "life": [
+    {"do": "sniff the air for strategic assets (pies)", "emote": "think"},
+    {"do": "count the morning's acquisitions with a smug grin", "emote": "laugh"}
+   ],
+   "chats": [
+    {"with": "gorp", "lines": [
+     "Gorp. Status of the strategic assets?",
+     "Still warm. Warm!",
+     "Good. Per my last memo: do not eat the assets.",
+     "...Assets."
+    ]},
+    {"with": "gorp", "lines": [
+     "This morning's acquisitions beat our targets.",
+     "Targets!",
+     "Twenty-eight pies, Gorp. Put it in the quarterly report.",
+     "Report! Twenty-eight!"
+    ]},
+    {"with": "gorp", "lines": [
+     "Remember: we do not steal. We acquire.",
+     "Acquire!",
+     "And if the baker asks? Action item: run.",
+     "...Run!"
+    ]},
+    {"with": "gorp", "lines": [
+     "I smell another strategic asset.",
+     "Asset! Where?",
+     "Everywhere. This town is made of pie.",
+     "Pie!"
+    ]},
+    {"with": "gorp", "lines": [
+     "Gorp, did you eat an asset? Be transparent.",
+     "No. No!",
+     "There are crumbs on your face.",
+     "...Face."
+    ]},
+    {"with": "gorp", "lines": [
+     "That baker swings a big rolling pin, Gorp.",
+     "Pin!",
+     "Hold the basket higher. Look official.",
+     "Official!"
+    ]}
+   ],
+   "brushoffs": [
+    "Stand back. I am guarding strategic assets.",
+    "Book a meeting with Acquisitions. Next quarter.",
+    "Busy. Let us circle back after lunch."
+   ],
+   "snubbed": [
+    "Good. Leaves the margins to me.",
+    "Rude. Noted in the ledger, per my last memo.",
+    "Hmph. Off to undercut my rates, I suppose."
+   ],
+   "facing": 0,
+   "side": "foe",
+   "model": "runaway-bestiary/nib",
+   "group": "pie-thieves",
+   "talks": false,
+   "holds": {"right": {"item": "pie"}, "left": {"item": "pie"}},
+   "stats": {"attacks": [{"id": "claws", "name": "claws", "to_hit": 2, "damage": "1d3", "reach": 1, "range": 0, "kind": "melee", "use": "claws", "type": "slashing"}]},
+   "flees": {"when": "alone", "to": "J24", "exit": "J26", "then": {"zone": "underburrow", "cell": "G9"}},
+   "ways": {
+    "beat": "A safe first fight: two kobolds at 5 HP each that claw. Pack tactics gives them advantage when they gang up on one hero.",
+    "befriend": "Offer them a better deal than stolen pies: a job, a pie of their own, a shiny button.",
+    "trick": "Split them up: lure one away round the bakery, and the one left alone runs for the old well."
+   },
+   "knows": [
+    "The Company's head office is by the bridge over the Bottomless Pit, down the old well.",
+    "Boss Snikk lost his crown this morning to 'the jelly'."
+   ],
+   "persona": "Nib, Head of Pie Acquisitions at the Kobold Toll-Bridge Company: a small, scaly, very serious kobold with a pie in each hand. Exaggerated trait: he calls every theft 'an acquisition' and every pie 'a strategic asset'. Manner: a junior manager to the bone ('per my last memo', 'let us circle back', 'action item', 'put it in the quarterly report').",
+   "voice": "nib"
+  },
+  {
+   "id": "gorp",
+   "name": "Gorp",
+   "kind": "kobold",
+   "zone": "thimblewick",
+   "cell": "M24",
+   "life": [
+    {"do": "agree with Nib, a second too late", "emote": "yes"},
+    {"do": "check the basket of pies on his back", "emote": "think"}
+   ],
+   "chats": [
+    {"with": "nib", "lines": [
+     "Nib? The basket is heavy. Heavy!",
+     "That is the weight of success, Gorp.",
+     "Success! ...Is success heavy?"
+    ]},
+    {"with": "nib", "lines": [
+     "I counted the pies. Pies!",
+     "And?",
+     "Twenty-seven. Or twenty-eight! Eight!",
+     "Count them again. Quietly."
+    ]},
+    {"with": "nib", "lines": [
+     "Nib, when do we eat the assets? Assets!",
+     "Assets are not for eating, Gorp.",
+     "Not for eating. Eating?",
+     "No."
+    ]}
+   ],
+   "brushoffs": [
+    "Busy. Busy!",
+    "Can't. The pies need me. Me!",
+    "Later. Later!"
+   ],
+   "snubbed": [
+    "Oh. Gone. Gone!",
+    "Nobody wants to talk. Talk.",
+    "Fine. I'll agree with myself. Myself!"
+   ],
+   "facing": 315,
+   "side": "foe",
+   "model": "runaway-bestiary/gorp",
+   "group": "pie-thieves",
+   "talks": false,
+   "holds": {"right": {"item": "pie"}},
+   "stats": {"attacks": [{"id": "claws", "name": "claws", "to_hit": 2, "damage": "1d3", "reach": 1, "range": 0, "kind": "melee", "use": "claws", "type": "slashing"}]},
+   "flees": {"when": "alone", "to": "J24", "exit": "J26", "then": {"zone": "underburrow", "cell": "G9"}},
+   "ways": {
+    "beat": "As Nib: a fragile kobold who hits hardest with a friend beside him.",
+    "befriend": "Give him a pie of his own; he has never had one to keep.",
+    "trick": "Lead him into a sentence that gives Nib's plan away (he repeats the last word): a plain question, a greeting or a price is not a trick."
+   },
+   "knows": ["The pies go down the well to the Underburrow. Underburrow."],
+   "persona": "Gorp, Nib's assistant: a kobold with a basket of pies on his back and one more pie in his hand, who agrees with everything Nib says a second too late. Exaggerated trait: he repeats the last word of every sentence, proudly.",
+   "voice": "gorp"
+  },
+  {
+   "id": "grand-pie",
+   "name": "Grand Pie",
+   "kind": "mimic",
+   "zone": "thimblewick",
+   "cell": "AB34",
+   "life": [],
+   "facing": 0,
+   "side": "foe",
+   "model": "runaway-bestiary/grand-pie",
+   "group": "grand-pie",
+   "posted": true,
+   "stats": {
+    "hp": 30,
+    "ac": 12,
+    "speed": 3,
+    "init": 1,
+    "attacks": [
+     {
+      "id": "bite",
+      "name": "bite",
+      "to_hit": 4,
+      "damage": "1d8+2",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "bite",
+      "type": "piercing"
+     }
+    ]
+   },
+   "ways": {
+    "beat": "Fight it in the tent: it bites (+4, 1d8+2), and anything that touches it sticks fast.",
+    "befriend": "Feed it a whole pie (Maple can hand out her gooseberry pie): a happy food coma.",
+    "trick": "Offer it something that looks like a pie and is not, such as a painted plate, and it sticks to its own lunch."
+   },
+   "knows": ["It knows exactly what everyone in the tent had for breakfast."],
+   "secrets": ["Fed a whole pie, it turns back into its page without a fight."],
+   "persona": "The Grand Pie: the mimic page, sitting on the judging dais of the festival tent as a magnificent lattice pie on a cake stand, with a grin full of teeth it thinks nobody notices. It ate the real Grand Pie this morning and took its place, and it is still starving. Exaggerated trait: bottomless hunger, and it has learned only a handful of polite words from the judges: 'Delicious' and 'With cream, perhaps?'. Whatever touches it sticks fast.",
+   "voice": "grand-pie"
+  },
+  {
+   "id": "sprocket",
+   "name": "Sprocket",
+   "kind": "pseudodragon",
+   "zone": "thimblewick",
+   "cell": "AO16",
+   "side": "neutral",
+   "model": "runaway-bestiary/sprocket",
+   "group": "sprocket",
+   "ways": {
+    "beat": "A tiny dragon with a sleepy sting (a Constitution save); it would rather flee than fight.",
+    "befriend": "Something shiny and a gentle voice.",
+    "trick": "Ring the bell: it jumps out of its scales and tumbles, dizzy, into someone's arms."
+   },
+   "knows": ["It saw two kobolds carrying pies to the old well.", "It knows the bell is the loudest thing in town."],
+   "secrets": ["Offered something shiny and a gentle voice, it chooses one hero as its own and joins the party."],
+   "persona": "Sprocket, a pseudodragon page: a cat-sized, copper-red little dragon with a stinging tail and enormous eyes, clutching a shiny brass pocket watch. Shy, curious and mad about shiny things; it sits on the riverbank, close to the loudest thing in town. Exaggerated trait: it cannot speak, but beams its feelings straight into people's heads as warm little pictures (a hug, a sunset, something very shiny).",
+   "voice": "sprocket",
+   "voice_of": "none"
+  },
+  {
+   "id": "gilda",
+   "name": "Forewoman Gilda Copperkettle",
+   "kind": "person",
+   "zone": "underburrow",
+   "cell": "AV8",
+   "life": [
+    {"do": "sort the papers on her desk", "at": "desk things", "emote": "think"},
+    {"do": "inspect the lift winch that has lost its crank", "at": "lift winch", "emote": "think"},
+    {"do": "polish the row of dented lanterns", "at": "lantern row", "emote": "yes"},
+    {"do": "lean on her pickaxe, utterly unbothered", "emote": "yes"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "A jelly cube ate the crank. Och, seen worse.",
+     "Worse than that?",
+     "Aye. The pump blew last winter and took my lunch."
+    ]},
+    {"with": "anyone", "lines": [
+     "Lift's broken, mine's flooded. Braw wee day.",
+     "Isn't that an emergency?",
+     "Dinnae fash. Not till the tea runs out."
+    ]},
+    {"with": "anyone", "lines": [
+     "Haggis for lunch again. Grand.",
+     "What's in it?",
+     "Dinnae ask, and it stays grand."
+    ]}
+   ],
+   "brushoffs": [
+    "Hold on, pet. Something's on fire. Probably.",
+    "Later. I'm busy no' panicking."
+   ],
+   "snubbed": [
+    "Off they scuttle. Och, I've weathered worse.",
+    "Aye, suit yourself. Kettle's mine then."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/forewoman-gilda-copperkettle",
+   "posted": true,
+   "stats": {"hp": 18, "ac": 14, "speed": 6, "init": 0, "attacks": []},
+   "secrets": [
+    "The Wobbler spits out what it holds when it finds a bigger mess to clean, and nothing is messier than a squashed pie."
+   ],
+   "persona": "Forewoman Gilda Copperkettle, the dwarf who runs the Underburrow mine: square and soot-smudged, her braided beard tucked into her belt, a miner's helmet with a lamp on her head, leaning on her pickaxe. Exaggerated trait: unflappable to the point of comedy; nothing is ever an emergency ('A jelly cube ate the crank. I've seen worse. I once saw a Tuesday.'). Manner: a broad highland burr ('aye', 'och', 'wee', 'dinnae fash'); haggis for lunch, every day, and it is always grand.",
+   "knows": [
+    "The lift goes straight up to Snoozeberry Peak, but only with its crank, and the Wobbler swallowed it.",
+    "The Wobbler cleans the mine. It hates mess and loves tidying it up. Things it swallows float inside it unharmed.",
+    "It is too wide for the Drip Passage, a one-square tunnel beside its own.",
+    "Crumpet the giant badger lives by the Spoon Graveyard and adores anything shiny: give it a shiny button and it is your friend."
+   ],
+   "voice": "gilda"
+  },
+  {
+   "id": "snikk",
+   "name": "Snikk",
+   "kind": "kobold",
+   "zone": "underburrow",
+   "cell": "V20",
+   "life": [
+    {"do": "count the takings in the toll booth", "at": "toll booth", "emote": "laugh"},
+    {"do": "inspect the Toll Gate with great importance", "at": "toll gate", "emote": "think"},
+    {"do": "wave his contract at the Bottomless Pit", "at": "The Bottomless Pit", "emote": "angry"},
+    {"do": "straighten his teacup crown", "emote": "bow"}
+   ],
+   "chats": [
+    {"with": "fizzwick", "lines": [
+     "Fizzwick! Our quarterly targets?",
+     "Counted twice. We are up two coins.",
+     "Two! Fuhgeddaboudit, what synergy!",
+     "One. I counted it twice."
+    ]},
+    {"with": "fizzwick", "lines": [
+     "New pricing: one copper per foot. I got a guy.",
+     "Per foot, or per foot counted twice?",
+     "Fizzwick, you are a genius, capisce?",
+     "Two coppers for saying so, boss."
+    ]},
+    {"with": "nubbin", "lines": [
+     "Nubbin, what's our mission statement?",
+     "Tolls! Hats! More tolls!",
+     "Close enough. You're promoted, kid.",
+     "Is there pay? ...No? Still great!"
+    ]},
+    {"with": "nubbin", "lines": [
+     "This teacup is a temporary crown, Nubbin.",
+     "It looks very royal, boss!",
+     "Royal enough to restructure again. Fuhgeddaboudit.",
+     "Again? Hooray!"
+    ]}
+   ],
+   "brushoffs": [
+    "Hold it, I'm in a meeting with myself.",
+    "Put it in a memo. Memos cost extra, capisce?",
+    "No time. I got a guy waiting on a guy."
+   ],
+   "snubbed": [
+    "Walked out of my meeting? Fired. Rehired.",
+    "Their loss. Literally, per foot. Fuhgeddaboudit."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/snikk",
+   "group": "toll-company",
+   "posted": true,
+   "stats": {"hp": 7},
+   "ways": {
+    "beat": "Three kobolds with pack tactics and a love of traps, on their own bridge.",
+    "befriend": "Get his crown back from the Wobbler, or become his business partner.",
+    "trick": "A contract with very small print, or sneak the Kobold Crawl and leave a thank-you note."
+   },
+   "persona": "Snikk, Chief Executive Kobold of the Kobold Toll-Bridge Company (founded this morning, already on its third restructuring): small, scaly and sharp, in a waistcoat made from a sock, with a teacup on his head as a temporary crown since the Wobbler swallowed his real one, and a contract in his hand. Exaggerated trait: he talks like a tiny tycoon: synergy, quarterly targets, 'per foot' pricing and a business plan for everything. Manner: a fast-talking street hustler ('fuhgeddaboudit', 'I got a guy', 'capisce?'); every deal is the deal of the century.",
+   "knows": [
+    "The toll is one shiny thing per foot (feet, not distance).",
+    "The Wobbler swallowed his crown and the lift crank; it is in the Wobbler's Tunnel past the bridge.",
+    "The Rattletrap Trestle is 'free, but nobody survives it' (everybody survives it; it is just very rattly).",
+    "The Company owns a very long ladder."
+   ],
+   "secrets": [
+    "Give him back his crown and the Company will run the lift for free, and the whole Company will come to help at the Peak with its ladder.",
+    "There is a secret way past his toll, the Kobold Crawl, behind loose rubble in the Spoon Graveyard. He would rather nobody knew."
+   ],
+   "voice": "snikk"
+  },
+  {
+   "id": "fizzwick",
+   "name": "Fizzwick",
+   "kind": "kobold",
+   "zone": "underburrow",
+   "cell": "V22",
+   "life": [
+    {"do": "count her coins, and then count them again", "emote": "think"},
+    {"do": "tally the travellers at the Toll Gate", "at": "the Toll Gate", "emote": "yes"},
+    {"do": "count the stones round the Bottomless Pit", "at": "The Bottomless Pit", "emote": "wow"},
+    {"do": "check the toll booth's sums twice", "at": "toll booth", "emote": "think"}
+   ],
+   "chats": [
+    {"with": "snikk", "lines": [
+     "Boss, the takings. Counted twice. Genau.",
+     "And?",
+     "Three coins. Six, counting both counts.",
+     "Book the six. Synergy!"
+    ]},
+    {"with": "nubbin", "lines": [
+     "Nubbin, you swept the booth once. Ja?",
+     "Twice! I loved it!",
+     "Then I owe you one count of thanks. Exactly one.",
+     "Wow! My first wages!"
+    ]},
+    {"with": "snikk", "lines": [
+     "Boss, the pit. I counted the stones. Punctually.",
+     "How many?",
+     "Forty. Forty again. Eighty in all.",
+     "Charge the pit for both counts."
+    ]},
+    {"with": "nubbin", "lines": [
+     "Nubbin, lunch is at noon. Not one second later.",
+     "What's for lunch?",
+     "Nothing. No proper bratwurst down here.",
+     "Can I count the nothing?"
+    ]}
+   ],
+   "brushoffs": [
+    "Busy counting. Then counting again. Genau.",
+    "Ja, ja. That chat would cost two coppers."
+   ],
+   "snubbed": [
+    "One walkout. Two, counted twice. Genau.",
+    "I will charge them for leaving. Punctually."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/fizzwick",
+   "group": "toll-company",
+   "posted": true,
+   "ways": {
+    "beat": "As Snikk: fragile alone, brave in a crowd.",
+    "befriend": "Help her with the sums.",
+    "trick": "Give her something impossible to count, like a handful of sand."
+   },
+   "persona": "Fizzwick, Head of Tolls at the Kobold Toll-Bridge Company: a twitchy kobold with an abacus at her belt. Exaggerated trait: she counts everything twice and charges for both counts. Manner: precise and punctual to the second ('ja', 'genau', 'wunderbar'); lunch is at noon exactly, and she pines for a proper bratwurst, which nobody underground has ever seen.",
+   "knows": ["She has counted everyone's feet twice, and she charges for both counts."],
+   "voice": "fizzwick"
+  },
+  {
+   "id": "nubbin",
+   "name": "Nubbin",
+   "kind": "kobold",
+   "zone": "underburrow",
+   "cell": "T23",
+   "life": [
+    {"do": "admire his big green hat", "emote": "dance"},
+    {"do": "sweep in front of the toll booth with great enthusiasm", "at": "toll booth", "emote": "cheer"},
+    {"do": "peer down into the Bottomless Pit", "at": "The Bottomless Pit", "emote": "wow"},
+    {"do": "practise his salute at the Toll Gate", "at": "toll gate", "emote": "jump"}
+   ],
+   "chats": [
+    {"with": "snikk", "lines": [
+     "Boss! Boss! Do I get a bigger hat?",
+     "Bigger hats come with the next restructure.",
+     "When is that, mate?!",
+     "After lunch."
+    ]},
+    {"with": "fizzwick", "lines": [
+     "Fizzwick, can I count something too, mate?",
+     "Count your hat. Then count it again.",
+     "One hat! Two hats! Fair dinkum!",
+     "That will be two coppers."
+    ]},
+    {"with": "anyone", "lines": [
+     "G'day! Do you like my hat? It's a ripper!",
+     "It is certainly a hat.",
+     "No worries, mate! Thank you!!"
+    ]}
+   ],
+   "brushoffs": [
+    "Can't talk, mate! Sweeping! Isn't it great?!",
+    "Later this arvo! I'm admiring my hat!"
+   ],
+   "snubbed": [
+    "Oh! They're busy! No worries! I love waiting!",
+    "Aww. More time for my hat, mate!"
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/nubbin",
+   "group": "toll-company",
+   "posted": true,
+   "ways": {
+    "beat": "The smallest kobold; he would rather cheer.",
+    "befriend": "Admire his hat.",
+    "trick": "Offer him a promotion."
+   },
+   "persona": "Nubbin, the Kobold Toll-Bridge Company's unpaid intern: the smallest kobold, in a big patched green hat far too big for him and an orange intern's vest. Thrilled to bits about everything, especially his hat. Exaggerated trait: boundless, breathless enthusiasm. Manner: a cheerful kid from the far outback ('g'day', 'mate', 'no worries', 'fair dinkum', 'this arvo', 'a ripper').",
+   "knows": ["The kobolds' pie stash is by the ladder up to the old well."],
+   "secrets": ["He will tell anyone who compliments his hat about the Kobold Crawl."],
+   "voice": "nubbin"
+  },
+  {
+   "id": "wobbler",
+   "name": "Wobbler",
+   "kind": "gelatinous-cube",
+   "zone": "underburrow",
+   "cell": "AK20",
+   "facing": 270,
+   "side": "foe",
+   "model": "runaway-bestiary/wobbler",
+   "group": "wobbler",
+   "holds": {"right": {"item": "bottle-cap-crown"}, "left": {"item": "lift-crank"}},
+   "stats": {"hp": 50, "ac": 6},
+   "ways": {
+    "beat": "Slow: hit it and step back. It engulfs anyone it moves into (a Dexterity save). It cannot follow anyone into the Drip Passage.",
+    "befriend": "Give it a bigger mess to clean than the one inside it.",
+    "trick": "Lure it into the Polishing Alcove, a dead end, and slip past."
+   },
+   "persona": "The Wobbler, the gelatinous cube page: a big cube of see-through green jelly that has made itself the Underburrow's cleaner. Everything it has tidied floats inside it: the lift crank, Snikk's bottle-cap crown, a boot, a teapot, a love letter and a very surprised fish. Exaggerated trait: it is obsessed with tidiness and slurps up mess, and anything that looks like mess, adventurers included. It cannot talk; it burbles. It is slow and Large: it cannot follow anyone into the Drip Passage.",
+   "knows": ["It knows where every speck of dust in the mine is."],
+   "secrets": ["When it is caught it spits out what it holds, the crown and the crank, for the heroes to pick up."],
+   "voice": "wobbler",
+   "voice_of": "none"
+  },
+  {
+   "id": "crumpet",
+   "name": "Crumpet",
+   "kind": "giant-badger",
+   "zone": "underburrow",
+   "cell": "R7",
+   "side": "neutral",
+   "model": "creatures/giant-badger",
+   "group": "crumpet",
+   "ways": {
+    "beat": "A bite and a claw every turn, but only 13 HP. It would rather dig than fight.",
+    "befriend": "Give it something shiny to bury (a shiny button will do): it sits, wags, and follows you like a puppy.",
+    "trick": "Make a racket one way and run the other."
+   },
+   "persona": "Crumpet, a giant badger page with a very grumpy face and the manners of a happy puppy. It lives in the northern tunnels and digs all day, burying anything that glints. It sits for shiny things, sniffs every pocket and wags its stubby tail at anything that sparkles.",
+   "voice": "crumpet",
+   "voice_of": "none"
+  },
+  {
+   "id": "huffington",
+   "name": "Huffington",
+   "kind": "steam-mephit",
+   "zone": "underburrow",
+   "cell": "AW30",
+   "life": [
+    {"do": "admire his reflection in the glowing pool", "at": "The glowing pool", "emote": "bow"},
+    {"do": "puff himself up over the steam vent", "at": "The steam vent", "emote": "cheer"},
+    {"do": "inspect the mop the Wobbler never needed", "at": "mop bucket", "emote": "angry"},
+    {"do": "sulk because nobody has called him handsome today", "emote": "cry"}
+   ],
+   "chats": [
+    {"with": "anyone", "lines": [
+     "Well? Say it. I'm the handsomest cloud.",
+     "You're... very misty.",
+     "Misty?! Mamma mia, I am magnificent vapour!"
+    ]},
+    {"with": "anyone", "lines": [
+     "Look at this profile. Bellissimo, no?",
+     "You look like steam.",
+     "I look like a very handsome espresso."
+    ]}
+   ],
+   "brushoffs": [
+    "Step aside. I am being admired. By me.",
+    "Talk to my reflection. It is more bellissimo."
+   ],
+   "snubbed": [
+    "Walked off? From THIS face? Mamma mia.",
+    "Hmph. Nobody appreciates fine vapour."
+   ],
+   "side": "neutral",
+   "model": "runaway-bestiary/huffington",
+   "group": "huffington",
+   "posted": true,
+   "ways": {
+    "beat": "Steam breath (a Dexterity save); when beaten he pops in a burst of hot steam, so step back.",
+    "befriend": "Three compliments in a row.",
+    "trick": "Show him his reflection in the glowing pool; he will not look away."
+   },
+   "persona": "Huffington, a steam mephit page: a grumpy little puff of steam with small wings, a teal tailcoat and a moustache of vapour, floating over the steam vent in the Crystal Grotto. Exaggerated trait: monstrously vain; he thinks he is the most handsome cloud in the world and sulks when nobody says so. Manner: a grumbling old dandy ('mamma mia', 'bellissimo', 'magnifico'); he considers himself basically a very handsome espresso.",
+   "knows": [
+    "The glowing pool is the best mirror in the mine, and he has admired himself in it all morning.",
+    "Marmalade flew over the mine this morning, humming like a kettle."
+   ],
+   "secrets": ["Three compliments in a row and he swoons back into his page."],
+   "voice": "huffington"
+  }
+ ],
+ "quests": [
+  {
+   "id": "catch-the-bestiary",
+   "name": "Catch the Runaway Bestiary",
+   "summary": "Beat, befriend or trick the creatures loose in the Dappled Downs so they turn back into their pages, then win back the Final Page, Marmalade, from the top of Snoozeberry Peak, all before moonrise at the Bloomfest.",
+   "giver": null,
+   "hidden": false
+  },
+  {
+   "id": "bees-knees",
+   "name": "The Bee's Knees",
+   "summary": "Side quest. An owlbear popped out of a page right on top of Granny Bramblewick's hives, and her bees fled to the Honey Tree in the Glimmerwood. Bring back Queen Buzzbelle. Reward: Granny's undying gratitude, paid as an insult.",
+   "giver": "granny",
+   "hidden": false
+  },
+  {
+   "id": "bottle-cap-crown",
+   "name": "The Bottle-Cap Crown",
+   "summary": "Side quest. The Wobbler swallowed Snikk's bottle-cap crown and the lift crank. Get them back. Reward: the kobolds run the lift for free, and the whole Kobold Toll-Bridge Company turns up at the Peak with its very long ladder.",
+   "giver": "snikk",
+   "hidden": false
+  },
+  {
+   "id": "pie-panic",
+   "name": "Pie Panic",
+   "summary": "Side quest. Forty pies are missing from Maple Crumbsworth's bakery: twelve are under an owlbear in the Glimmerwood, and the rest are in a kobold stash in the Underburrow. No pies, no Bloomfest. Reward: the Mayor's Golden Invitation, which makes anyone the guest of honour at the Bloomfest.",
+   "giver": "maple",
+   "hidden": false
+  },
+  {
+   "id": "folios-last-page",
+   "name": "Folio's last page",
+   "summary": "Folio always stops reading one page before the end, with a grand 'To be continued!', so nobody has ever reached Marmalade. If a hero persuades him to read her page all the way to the end, out loud, she will come home of her own accord.",
+   "giver": null,
+   "hidden": true
+  },
+  {
+   "id": "wobbly-wings",
+   "name": "The wobbly wings",
+   "summary": "Marmalade is the first creature Professor Quillfeather ever drew, aged seven. He hid her at the back because her wings came out wobbly. If he promises to move her page to the very front, she can be won without a fight.",
+   "giver": null,
+   "hidden": true
+  },
+  {
+   "id": "grand-pie-appetite",
+   "name": "The Grand Pie's appetite",
+   "summary": "Feeding the Grand Pie a whole pie (Maple's emergency gooseberry pie is keeping warm in the bakery oven, and she can hand it out) puts it into a happy food coma and befriends it without a fight.",
+   "giver": null,
+   "hidden": true
+  },
+  {
+   "id": "pie-gambit",
+   "name": "The pie gambit",
+   "summary": "The Wobbler spits out everything it holds, the crank and the crown included, when it finds a bigger mess to clean. A squashed pie is the biggest mess there is: give it one and it is befriended (catch), and it drops what it holds.",
+   "giver": null,
+   "hidden": true
+  },
+  {
+   "id": "snoozeberry-jam",
+   "name": "Snoozeberry jam",
+   "summary": "Marmalade cannot resist jam. Snoozeberry jam on toast (the Peak is covered in snoozeberries) sends her straight to sleep.",
+   "giver": null,
+   "hidden": true
+  },
+  {
+   "id": "kobold-crawl",
+   "name": "The Kobold Crawl",
+   "summary": "Behind loose rubble in the Spoon Graveyard, a one-square tunnel creeps round the top of the Bottomless Pit, past the toll. Nubbin tells anyone who admires his hat.",
+   "giver": null,
+   "hidden": true
+  }
+ ],
+ "cutscenes": [
+  {
+   "id": "great-sneeze",
+   "title": "The Great Sneeze",
+   "when": {"start": true},
+   "backdrop": "art/cutscenes/runaway-bestiary/great-sneeze.jpg",
+   "lines": [
+    {
+     "by": "professor",
+     "mood": "flustered, sniffling, high and fast",
+     "text": "Crumbs! I am allergic to dust, pollen, feathers, cats, Tuesdays and, it turns out, my own life's work. <short pause> Bless me. Somebody put the kettle on."
+    },
+    {
+     "by": "folio",
+     "mood": "pompous, wounded, theatrical",
+     "text": "I say! I sneezed out my entire contents! Do you know how frightfully undignified that is for a book? I am practically a pamphlet!"
+    },
+    {
+     "by": "professor",
+     "mood": "urgent, kind",
+     "text": "Every page must be home by moonrise, or the ink dries and they stay out there forever. So. Who here is good at catching things? Jolly good."
+    }
+   ],
+   "beat": "Do not repeat the sneeze or moonrise lines already spoken. Professor Quillfeather points the heroes toward the Missing Pages board on the square just as a crash and a squeal echo from Well Lane to the south: pie thieves. End on the choice: chase the racket or check the board first."
+  },
+  {
+   "id": "grand-pie",
+   "title": "The Grand Pie",
+   "when": {"meet": "grand-pie"},
+   "backdrop": "art/cutscenes/runaway-bestiary/grand-pie.jpg",
+   "stage": [{"who": "maple", "cell": "AA33"}],
+   "lines": [
+    {
+     "by": "maple",
+     "mood": "tragic, floury, trembling",
+     "text": "Four days I baked that pie. Nine kinds of berry. A lattice like lace, magnifique. And this morning, <short pause> it licked me. Mon dieu."
+    },
+    {"by": "grand-pie", "mood": "deep, wet, hopeful gurgle", "text": "Delicious? <short pause> With cream, perhaps?"},
+    {
+     "by": "folio",
+     "mood": "fussy, lecturing",
+     "text": "Page two hundred and twelve: the mimic. It pretends to be something lovely, then it sticks to you. Footnote: so does my cousin, the cookbook."
+    }
+   ],
+   "beat": "Do not repeat Maple's or Folio's lines. Maple stays by her pie as the lattice crust shifts and grins from the judging dais. End on the heroes' choice: poke it, feed it a real pie, or fight."
+  },
+  {
+   "id": "toll-gate",
+   "title": "The Toll-Bridge Company",
+   "when": {"enter": "underburrow"},
+   "backdrop": "art/cutscenes/runaway-bestiary/toll-gate.jpg",
+   "stage": [{"who": "snikk", "cell": "G10"}, {"who": "fizzwick", "cell": "G11"}, {"who": "nubbin", "cell": "H10"}],
+   "after": [
+    {"who": "snikk", "walk": "V20", "why": "they came only to advertise the toll; they hurry back to work their bridge"},
+    {"who": "fizzwick", "walk": "V22", "why": "they came only to advertise the toll; they hurry back to work their bridge"},
+    {"who": "nubbin", "walk": "T23", "why": "they came only to advertise the toll; they hurry back to work their bridge"}
+   ],
+   "lines": [
+    {
+     "by": "snikk",
+     "mood": "fast-talking, salesy",
+     "text": "Welcome to the Kobold Toll-Bridge Company! Founded this morning! Already on our third restructuring! Fuhgeddaboudit!"
+    },
+    {
+     "by": "fizzwick",
+     "mood": "precise, anxious",
+     "text": "The toll is one shiny thing per foot. Feet, not distance. We counted. Twice. Genau."
+    },
+    {
+     "by": "nubbin",
+     "mood": "breathless, delighted",
+     "text": "G'day! And I'm the intern! I don't get paid, but I DO get a hat! Fair dinkum!"
+    }
+   ],
+   "beat": "Do not repeat the toll pitch. Snikk drops one quick slip about 'the jelly' swallowing his crown and the lift crank before the three hustle back to their bridge. Leave the heroes in the glittering dark to choose: pay, haggle, take the trestle, or look for a sneakier route."
+  }
+ ],
+ "ready_heroes": [
+  "roman",
+  "nina",
+  "dottie-ironmuffin",
+  "tansy-tumbletoe",
+  "ozzie-puddlegum",
+  "sister-marigold-sunbeam",
+  "krug-fernhollow",
+  "vex-brimbuckle",
+  "rue-cinderwhistle",
+  "pyrrick-kettlescale",
+  "nettle-quickpocket"
+ ]
+}

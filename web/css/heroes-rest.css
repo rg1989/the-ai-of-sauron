@@ -1,0 +1,65 @@
+/* The sheet's rest and the head's Level up (web/js/ui/heroes/sheet-rest.js, hero-frame.js); the level-up card and
+   its picker: heroes-level.css. */
+
+/* ---- the sheet's rest and the head's Level up */
+.hw-level {
+  padding: 6px 14px;
+  font-size: 14px;
+  animation: lv-glow 1.6s ease-in-out infinite alternate;
+}
+
+.hw-level[hidden] {
+  display: none;
+}
+
+@keyframes lv-glow {
+  to {
+    box-shadow: 0 0 16px rgba(242, 194, 90, 0.7);
+  }
+}
+
+.sh-rest {
+  margin-bottom: 14px;
+}
+
+.sh-rest.resting {
+  padding: 10px 14px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(156, 195, 255, 0.4);
+  background: rgba(120, 160, 255, 0.07);
+}
+
+.sh-rest.resting h4 {
+  color: #dfeaff;
+  border-bottom-color: rgba(156, 195, 255, 0.3);
+}
+
+.sh-restrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.sh-restrow small {
+  font: italic 14px var(--serif);
+  color: var(--muted);
+}
+
+.sh-prepare .pk-pick {
+  margin-top: 4px;
+}
+
+.pk-opt.later {
+  opacity: 0.6;
+}
+
+.pk-opt b .tag {
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+
+.pk-opt.later.on {
+  opacity: 0.9;
+}

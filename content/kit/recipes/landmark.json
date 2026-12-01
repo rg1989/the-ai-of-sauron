@@ -1,0 +1,10 @@
+{
+ "id": "landmark",
+ "about": "Builds nothing. A tall cut-out stands for the whole building: a windmill, a great tree, a lighthouse.",
+ "walls": null,
+ "roof": null,
+ "door": null,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

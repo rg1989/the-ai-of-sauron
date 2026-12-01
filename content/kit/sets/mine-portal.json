@@ -1,0 +1,53 @@
+{
+ "id": "mine-portal",
+ "about": "The timber frame of a mine mouth: two posts and a beam before the dark.",
+ "hides": false,
+ "size": [
+  2.2,
+  0.5
+ ],
+ "parts": [
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -0.95,
+    0,
+    0
+   ],
+   "squash": [
+    1.7,
+    2.5,
+    1.7
+   ]
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    0.95,
+    0,
+    0
+   ],
+   "squash": [
+    1.7,
+    2.5,
+    1.7
+   ]
+  },
+  {
+   "model": "town/pillar-wood.glb",
+   "at": [
+    -1.2,
+    2.45,
+    0
+   ],
+   "lean": 90,
+   "turn": 90,
+   "squash": [
+    1.7,
+    2.4,
+    1.7
+   ]
+  }
+ ],
+ "blocks": false
+}

@@ -1,0 +1,457 @@
+{
+ "id": "pie-nest",
+ "about": "A great nest of sticks with stolen pies in it; its owner sits in it.",
+ "size": [
+  2.6,
+  2.6
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    1.1,
+    0.05,
+    0.0
+   ],
+   "turn": -14,
+   "scale": 1.9,
+   "lean": -10,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.97,
+    0.05,
+    0.51
+   ],
+   "turn": -28,
+   "scale": 1.9,
+   "lean": -3,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.62,
+    0.05,
+    0.91
+   ],
+   "turn": -41,
+   "scale": 1.9,
+   "lean": 4,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.13,
+    0.05,
+    1.09
+   ],
+   "turn": -97,
+   "scale": 1.9,
+   "lean": 11,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.39,
+    0.05,
+    1.03
+   ],
+   "turn": -111,
+   "scale": 1.9,
+   "lean": -10,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.82,
+    0.05,
+    0.73
+   ],
+   "turn": -124,
+   "scale": 1.9,
+   "lean": -3,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -1.07,
+    0.05,
+    0.26
+   ],
+   "turn": -180,
+   "scale": 1.9,
+   "lean": 4,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -1.07,
+    0.05,
+    -0.26
+   ],
+   "turn": -194,
+   "scale": 1.9,
+   "lean": 11,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.82,
+    0.05,
+    -0.73
+   ],
+   "turn": -208,
+   "scale": 1.9,
+   "lean": -10,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.39,
+    0.05,
+    -1.03
+   ],
+   "turn": -263,
+   "scale": 1.9,
+   "lean": -3,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.13,
+    0.05,
+    -1.09
+   ],
+   "turn": -277,
+   "scale": 1.9,
+   "lean": 4,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.62,
+    0.05,
+    -0.91
+   ],
+   "turn": -291,
+   "scale": 1.9,
+   "lean": 11,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.97,
+    0.05,
+    -0.51
+   ],
+   "turn": -346,
+   "scale": 1.9,
+   "lean": -10,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.91,
+    0.3,
+    0.28
+   ],
+   "turn": -31,
+   "scale": 1.7,
+   "lean": -10,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.61,
+    0.3,
+    0.73
+   ],
+   "turn": -50,
+   "scale": 1.7,
+   "lean": -3,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.12,
+    0.3,
+    0.94
+   ],
+   "turn": -69,
+   "scale": 1.7,
+   "lean": 4,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.41,
+    0.3,
+    0.86
+   ],
+   "turn": -129,
+   "scale": 1.7,
+   "lean": 11,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.81,
+    0.3,
+    0.5
+   ],
+   "turn": -148,
+   "scale": 1.7,
+   "lean": -10,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.95,
+    0.3,
+    -0.01
+   ],
+   "turn": -167,
+   "scale": 1.7,
+   "lean": -3,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.79,
+    0.3,
+    -0.53
+   ],
+   "turn": -228,
+   "scale": 1.7,
+   "lean": 4,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.38,
+    0.3,
+    -0.87
+   ],
+   "turn": -246,
+   "scale": 1.7,
+   "lean": 11,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.15,
+    0.3,
+    -0.94
+   ],
+   "turn": -265,
+   "scale": 1.7,
+   "lean": -10,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.63,
+    0.3,
+    -0.71
+   ],
+   "turn": -326,
+   "scale": 1.7,
+   "lean": -3,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.92,
+    0.3,
+    -0.25
+   ],
+   "turn": -344,
+   "scale": 1.7,
+   "lean": 4,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.99,
+    0.5,
+    0.68
+   ],
+   "turn": -48,
+   "scale": 1.5,
+   "lean": -10,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.32,
+    0.5,
+    1.16
+   ],
+   "turn": -74,
+   "scale": 1.5,
+   "lean": -3,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.5,
+    0.5,
+    1.09
+   ],
+   "turn": -100,
+   "scale": 1.5,
+   "lean": 4,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -1.08,
+    0.5,
+    0.52
+   ],
+   "turn": -168,
+   "scale": 1.5,
+   "lean": 11,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -1.16,
+    0.5,
+    -0.3
+   ],
+   "turn": -194,
+   "scale": 1.5,
+   "lean": -10,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    -0.7,
+    0.5,
+    -0.98
+   ],
+   "turn": -220,
+   "scale": 1.5,
+   "lean": -3,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.09,
+    0.5,
+    -1.2
+   ],
+   "turn": -288,
+   "scale": 1.5,
+   "lean": 4,
+   "tint": "#6e4b2b"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    0.84,
+    0.5,
+    -0.86
+   ],
+   "turn": -314,
+   "scale": 1.5,
+   "lean": 11,
+   "tint": "#7d5632"
+  },
+  {
+   "model": "kenney-nature-kit/log.glb",
+   "at": [
+    1.19,
+    0.5,
+    -0.12
+   ],
+   "turn": -340,
+   "scale": 1.5,
+   "lean": -10,
+   "tint": "#5c3f25"
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0,
+    0.22,
+    0
+   ],
+   "turn": 0,
+   "scale": 0.38
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.45,
+    0.22,
+    0.2
+   ],
+   "turn": 50,
+   "scale": 0.38
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.4,
+    0.22,
+    0.25
+   ],
+   "turn": 100,
+   "scale": 0.38
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    0.1,
+    0.22,
+    -0.45
+   ],
+   "turn": 150,
+   "scale": 0.38
+  },
+  {
+   "model": "made/pie.glb",
+   "at": [
+    -0.3,
+    0.22,
+    -0.3
+   ],
+   "turn": 200,
+   "scale": 0.38
+  }
+ ],
+ "blocks": false
+}

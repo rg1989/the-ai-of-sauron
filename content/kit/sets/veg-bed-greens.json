@@ -1,0 +1,104 @@
+{
+ "id": "veg-bed-greens",
+ "about": "A garden bed of leafy greens in a row of dug earth.",
+ "blocks": false,
+ "size": [
+  3,
+  0.62
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    -1.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    0.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_dirtRow.glb",
+   "at": [
+    1.0,
+    0,
+    0
+   ],
+   "grey": 0.75,
+   "tint": "#7a5238",
+   "tints": {
+    "dirtDark": "#4e3424"
+   }
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageB.glb",
+   "at": [
+    -1.25,
+    0.04,
+    0
+   ],
+   "turn": 0
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageA.glb",
+   "at": [
+    -0.75,
+    0.04,
+    0
+   ],
+   "turn": 67
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageB.glb",
+   "at": [
+    -0.25,
+    0.04,
+    0
+   ],
+   "turn": 134
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageB.glb",
+   "at": [
+    0.25,
+    0.04,
+    0
+   ],
+   "turn": 201
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageA.glb",
+   "at": [
+    0.75,
+    0.04,
+    0
+   ],
+   "turn": 268
+  },
+  {
+   "model": "kenney-nature-kit/crops_leafsStageB.glb",
+   "at": [
+    1.25,
+    0.04,
+    0
+   ],
+   "turn": 335
+  }
+ ]
+}

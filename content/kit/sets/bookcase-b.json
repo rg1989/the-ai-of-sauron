@@ -1,0 +1,16 @@
+{
+ "id": "bookcase-b",
+ "about": "A tall bookcase of books, scrolls and bottles: a wizard's shelves.",
+ "size": [1.46, 0.43],
+ "parts": [
+  {"model": "props/Bookcase_2.gltf", "at": [0, 0, 0]},
+  {"model": "props/BookGroup_Medium_3.gltf", "at": [0, 1.93, 0.06]},
+  {"model": "props/BookGroup_Small_1.gltf", "at": [-0.3, 1.54, 0.06]},
+  {"model": "props/Potion_2.gltf", "at": [0.3, 1.54, 0.05]},
+  {"model": "props/Potion_4.gltf", "at": [0.48, 1.54, 0.05]},
+  {"model": "props/BookGroup_Medium_2.gltf", "at": [0, 1.16, 0.06], "turn": 180},
+  {"model": "props/Scroll_1.gltf", "at": [-0.3, 0.8, 0.05], "turn": 90},
+  {"model": "props/BookGroup_Small_2.gltf", "at": [0.28, 0.78, 0.06]},
+  {"model": "props/Book_Stack_2.gltf", "at": [0, 0.15, 0.04]}
+ ]
+}

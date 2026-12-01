@@ -1,0 +1,20 @@
+{
+ "rat": {
+  "file": "art/vendor/polypizza-quaternius-animals/rat.glb",
+  "size": 0.45,
+  "front": 0,
+  "moves": "scurry",
+  "on": ["dirt", "grass", "floor-stone", "cave-floor"],
+  "near": ["wall", "cave-wall", "barrel", "crate"],
+  "clips": {"rest": "RatArmature|Rat_Idle", "move": "RatArmature|Rat_Run"}
+ },
+ "frog": {
+  "file": "art/vendor/polypizza-quaternius-animals/frog.glb",
+  "size": 0.4,
+  "front": 0,
+  "moves": "hop",
+  "on": ["grass", "dirt", "water-shallow"],
+  "near": ["water-shallow", "water-deep"],
+  "clips": {"rest": "FrogArmature|Frog_Idle", "move": "FrogArmature|Frog_Jump"}
+ }
+}

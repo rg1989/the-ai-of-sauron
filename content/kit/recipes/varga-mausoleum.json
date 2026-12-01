@@ -1,0 +1,26 @@
+{
+ "id": "varga-mausoleum",
+ "about": "The Varga mausoleum: high blind walls of old grey stone under a steep roof of dark slates, one arched door of black oak and iron, and no windows.",
+ "walls": {
+  "piece": "wall-stone",
+  "tall": 3.0,
+  "tint": "#9da49a"
+ },
+ "roof": {
+  "kind": "gable",
+  "piece": "roof-slate",
+  "gable": "gable-fieldstone",
+  "gableTint": "#4a6a9e",
+  "pitch": 40,
+  "overhang": 0.25,
+  "tile": 1.9,
+  "tint": "#8f978c",
+  "max": 5.2
+ },
+ "door": "door-round",
+ "doorTint": "#8a847c",
+ "doubleDoor": true,
+ "window": null,
+ "dress": false,
+ "chimney": false
+}

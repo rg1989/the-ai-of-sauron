@@ -1,0 +1,62 @@
+{
+ "id": "honey-shelf",
+ "about": "A cupboard of honey jars, one missing, and a little shelf of bottles above it.",
+ "hides": true,
+ "size": [
+  0.7,
+  0.7
+ ],
+ "parts": [
+  {
+   "model": "props/Cabinet.gltf",
+   "at": [
+    0,
+    0,
+    -0.27
+   ],
+   "scale": 0.5
+  },
+  {
+   "model": "props/Potion_1.gltf",
+   "at": [
+    -0.22,
+    0.5,
+    -0.27
+   ],
+   "scale": 1.7,
+   "tint": "#e8a917",
+   "emit": 0.1
+  },
+  {
+   "model": "props/Potion_1.gltf",
+   "at": [
+    -0.08,
+    0.5,
+    -0.27
+   ],
+   "scale": 1.7,
+   "tint": "#e8a917",
+   "emit": 0.1
+  },
+  {
+   "model": "props/Potion_1.gltf",
+   "at": [
+    0.2,
+    0.5,
+    -0.27
+   ],
+   "scale": 1.7,
+   "tint": "#e8a917",
+   "emit": 0.1
+  },
+  {
+   "model": "props/Shelf_Small_Bottles.gltf",
+   "at": [
+    0,
+    0.95,
+    -0.4
+   ],
+   "scale": 0.55
+  }
+ ]
+}

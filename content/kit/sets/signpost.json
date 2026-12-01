@@ -1,0 +1,164 @@
+{
+ "id": "signpost",
+ "about": "The North Road signpost: a wooden post with three painted arrow boards, lettered NORTH ROAD, MARKET and WELL LANE.",
+ "hides": false,
+ "size": [
+  0.6,
+  0.3
+ ],
+ "parts": [
+  {
+   "shape": "cylinder",
+   "size": [
+    0.07,
+    1.6,
+    10,
+    0.06
+   ],
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#8a6040"
+  },
+  {
+   "shape": "cone",
+   "size": [
+    0.085,
+    0.1,
+    10
+   ],
+   "at": [
+    0,
+    1.6,
+    0
+   ],
+   "paint": "wall-plank",
+   "paintTall": 1.0,
+   "tint": "#7a5236"
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    1.32,
+    0.075
+   ],
+   "turn": 0,
+   "picture": "signpost-arrows",
+   "crop": [
+    0,
+    0.0,
+    0.5,
+    0.3333333333333333
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    1.32,
+    -0.075
+   ],
+   "turn": 180,
+   "picture": "signpost-arrows",
+   "crop": [
+    0.5,
+    0.0,
+    1.0,
+    0.3333333333333333
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    1.02,
+    0.075
+   ],
+   "turn": 20,
+   "picture": "signpost-arrows",
+   "crop": [
+    0,
+    0.3333333333333333,
+    0.5,
+    0.6666666666666666
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    1.02,
+    -0.075
+   ],
+   "turn": 200,
+   "picture": "signpost-arrows",
+   "crop": [
+    0.5,
+    0.3333333333333333,
+    1.0,
+    0.6666666666666666
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    0.72,
+    0.075
+   ],
+   "turn": 0,
+   "picture": "signpost-arrows",
+   "crop": [
+    0,
+    0.6666666666666666,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "shape": "plane",
+   "size": [
+    0.7,
+    0.28
+   ],
+   "at": [
+    0,
+    0.72,
+    -0.075
+   ],
+   "turn": 180,
+   "picture": "signpost-arrows",
+   "crop": [
+    0.5,
+    0.6666666666666666,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

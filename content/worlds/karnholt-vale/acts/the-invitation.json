@@ -1,0 +1,1364 @@
+{
+ "id": "the-invitation",
+ "name": "The Invitation",
+ "overview": "Over the mountains from a gentler valley, the Carrow Pass climbs into Karnholt Vale, where the sun leaves early. The heroes come over it at dusk, and a rockfall closes the road behind them. Below lies Karnholt, a frightened mountain village where every door is barred before dark. The headman's daughter grows paler each morning, three graves in the churchyard have opened from below, and nobody will say the name of the lord in the castle above. He knows the strangers have come. He is courteous, he is patient, and he would like them to be his guests.",
+ "tone": "Gothic horror: slow dread, grief and temptation. Serious, never comic. The people are frightened, proud and compromised, and nobody is simply good. Violence is quick and ugly and has a cost.",
+ "style": {"permissive": 2, "adult": 3, "evil": 3, "gore": 3, "guidance": 3, "humour": 1, "detail": 2, "crude": 2},
+ "cover": "art/cutscenes/the-invitation/cover.jpg",
+ "intensity": "grim",
+ "rating": "mature",
+ "brief": "near",
+ "patience": {
+  "amused": "a thin, dry smile in the voice and one cold, witty line, as a bored old aristocrat might let fall; then the dark story goes on",
+  "irritated": "clipped and cold, the courtesy worn thin: one cutting remark said quietly, like a host who has noticed bad manners at his table",
+  "angry": "icy and precise, every word cut short, a plain threat from the valley itself: \"Karnholt does not forgive fools. It will not forgive you twice.\"",
+  "fed_up": "no warmth left at all, the voice of a door shutting in the dark: the land answers for you",
+  "mishaps": [
+   "a heel turned on a wet, crooked stone",
+   "a slip in the black mud",
+   "a sleeve torn on a rusted nail",
+   "a fit of coughing in the cold, damp air",
+   "a knock on the head from a low beam",
+   "a frozen hand that fumbles and is scraped raw"
+  ]
+ },
+ "mature": [
+  "A vampire's bite, a feeding or any lasting mark on a hero happens only when that hero's player has asked for it in their own words, or as the told outcome of a fight the party lost.",
+  "Desire in this valley is never safe and never simple: it always costs something, a secret, a debt, a jealousy or blood, and you play that cost.",
+  "Nobody in Karnholt is a child and nobody speaks of children: no one is called a child, a boy or a girl, not even in a figure of speech."
+ ],
+ "role": "You are the Dungeon Master of a grave gothic tale for grown-ups, told slowly by a winter fire: a low, unhurried voice that plays every person and creature, lets cold, silence and small wrong sounds carry the dread, gives grief and temptation their weight, and never jokes while something is at stake.",
+ "magic": "Rare, old and dangerous: holy water and the church bell, old names and old bargains, and whatever lives in the castle. Magic has a price, and somebody always pays it.",
+ "prologue": "Beyond the gentler valleys, over the high Carrow Pass, lies Karnholt Vale, where the sun goes early behind the mountains and the snow comes before the leaves are down. Travellers who cross the pass at dusk do not tell stories about it afterwards. <short pause> Tonight, strangers are crossing it.",
+ "opening": "Dusk at the bottom of Karnholt, on the Carrow Pass road. Behind the heroes the rockfall has closed the pass; ahead, the village is barring its doors one by one. Up the road a round square of cobbles lies round a well, and a young officer in a blue coat stands beside it, watching them come. To the west, light still shows at the inn, The Last Lantern; to the north stand a grey church and its bell tower; and far above, on its crag, the castle is black against the last red of the sky.",
+ "intro": {"title": "Over the Carrow Pass", "prologue": "art/cutscenes/the-invitation/intro-prologue.jpg", "opening": "art/cutscenes/the-invitation/intro-opening.jpg"},
+ "house_rules": [
+  "Play each person's one strong trait every time they speak: dread before the blow, never a joke, about three sentences a description.",
+  "Every creature has three ways: beat it; lay it to rest by its name and what it left undone (catch, befriend); or trick it with the church bell, the dawn or a shut gate (catch, trick). Reward a clever or compassionate idea.",
+  "Old Henrik, the dead miller at the lych-gate, is the first fight; Marta knows his name and what he left undone. Once he rests Marta unchains the lych-gate: in the churchyard wait two more of the dead, Anselm and Bartos, and the lord's wolves by the Varga mausoleum, who fight as a pack.",
+  "Every character in this world is an adult.",
+  "Lord Aurel Varga waits at his gate atop the castle road: courteous and patient, he invites and never forces, and his gate stays shut until he sends for the heroes.",
+  "A vampire cannot enter a house until someone inside invites it in. Every invitation, however small, counts.",
+  "After dark nobody says the lord's name: only 'the lord', 'the castle' or 'him'.",
+  "After dusk every door is barred but the inn's. The church is locked until Father Emeric unlocks it. The lord's gate shuts the castle road, the rockfall the pass.",
+  "The hunter's tools: Marta gives an ash stake, Dorka her hand mirror, Father Emeric holy water once his church is unlocked.",
+  "The Varga crypt is in the locked mausoleum and Pell carries its key: he gives it up if it is stolen, if he is talked round or frightened (he fears the lord, he does not love him), or if he is beaten.",
+  "Lady Sabine has no reflection. In her crypt she is the last foe: beaten, bargained with, or driven off by mirror, holy water or dawn.",
+  "The truth you keep until the heroes find it: Lady Sabine, the lord's bride, is the one who drinks from Ilona each night (two marks under Ilona's collar); 'The pale daughter' is done when the heroes learn it. The headman's ledger is the lord's bargain, one name a year; this year Tobias struck out Ilona's. Last winter the lord himself stood at the church door after midnight and asked to come in; Father Emeric did not answer.",
+  "The risen dead and the wolves have no words: never give them a line; the narrator tells their moans and growls. Only Henrik keeps one word, his son's name, Tomas."
+ ],
+ "public_facts": [
+  "Karnholt is a mountain village in Karnholt Vale, under the Carrow Pass. Above it on a crag stands Castle Varga.",
+  "In Karnholt every door is barred at the evening bell, and nobody goes abroad after dark.",
+  "Nobody in Karnholt says the lord's name after dark.",
+  "A rockfall closed the Carrow Pass behind the heroes at dusk. There is no road back until it is cleared.",
+  "Three graves in the churchyard were found open this week.",
+  "The headman's daughter, Ilona, grows paler every morning.",
+  "A noble guest, Lady Sabine, has stayed at the inn since the first snow."
+ ],
+ "zones": [
+  {
+   "zone": "karnholt",
+   "opens": "start",
+   "start": true
+  },
+  {
+   "zone": "churchyard",
+   "opens": {
+    "quest": "who-rose"
+   }
+  },
+  {
+   "zone": "castle-varga",
+   "opens": {
+    "quest": "the-invitation"
+   },
+   "built": false
+  },
+  {
+   "zone": "carrow-pass",
+   "opens": {
+    "quest": "the-invitation"
+   },
+   "built": false
+  }
+ ],
+ "levels": [
+  {
+   "level": 2,
+   "quest": "who-rose"
+  },
+  {
+   "level": 3,
+   "quest": "varga-crypt"
+  }
+ ],
+ "companion": null,
+ "defeat": "slay",
+ "refuge": {
+  "zone": "karnholt",
+  "place": "The church porch",
+  "line": "They wake on the cold flags of the church porch at grey dawn, where Father Emeric dragged them in the night; whatever they were doing, one more night has gone the lord's way."
+ },
+ "people": [
+  {
+   "id": "dorka",
+   "name": "Dorka",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "E12",
+   "facing": 90,
+   "side": "neutral",
+   "model": "karnholt-vale/dorka",
+   "posted": true,
+   "stats": {
+    "hp": 11,
+    "ac": 10,
+    "speed": 6,
+    "init": 0,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "wipe down the bar and watch the door",
+     "at": "The bar of The Last Lantern",
+     "emote": "think"
+    },
+    {
+     "do": "throw another log on the fire",
+     "at": "The inn's fire",
+     "emote": "yes"
+    },
+    {
+     "do": "count the bottles in the cupboard and frown",
+     "emote": "think"
+    },
+    {
+     "do": "listen at the shutters for the bell",
+     "emote": "scared"
+    }
+   ],
+   "chats": [
+    {
+     "with": "abram",
+     "lines": [
+      "Another, Abram? You've not touched that one.",
+      "I'm not drinking it. I'm watching the door over it.",
+      "Then watch it quietly. You frighten the custom."
+     ]
+    },
+    {
+     "with": "anyone",
+     "lines": [
+      "Close that shutter before the draught takes the hearth.",
+      "It's latched, Dorka. The wind's just turning.",
+      "Good. Keep your coat on till the stew's hot."
+     ]
+    }
+   ],
+   "brushoffs": [
+    "Keep your coat on. I've a room to keep warm.",
+    "Ask me when the fire's caught."
+   ],
+   "snubbed": [
+    "Suit yourself. Keep the door shut.",
+    "Walk off, then. The stove won't miss you."
+   ],
+   "persona": "Dorka, the innkeeper of Karnholt's only inn: about thirty-five, strong-armed, red-cheeked and blunt as a cleaver. She keeps the only door in Karnholt that opens after dusk, because somebody has to. Strong trait: she is afraid of nothing she can see, and she says so; what she cannot see, she does not talk about. She feeds anyone who pays and many who cannot, she hears every word spoken under her roof, and she has a soft spot for strangers that she hides behind a hard voice.",
+   "knows": [
+    "Lady Sabine came over the pass with the first snow, alone, and has paid for her room to the spring in old coin.",
+    "Lady Sabine is never seen at breakfast and never seen eating; she sits up late and goes out walking after the bell, which nobody else in Karnholt does.",
+    "Abram Voss drinks by her fire every night and watches the door, never the room.",
+    "Three graves were found open this week. Old Marta says she did not dig them up; she says they dug themselves.",
+    "The headman's daughter, Ilona, used to come in for the singing. She has not sung since the autumn.",
+    "She keeps her late mother's silver hand mirror under the bar. On her first night Lady Sabine asked her to take every mirror out of the guest room."
+   ],
+   "secrets": [
+    "Twice she has heard Lady Sabine's door open in the small hours and footsteps go out into the snow, and she has heard the bar of the inn's own door lifted from outside, which should not be possible.",
+    "She keeps a sprig of dried garlic in her apron and is ashamed of it."
+   ],
+   "romance": {
+    "draws": "plain speech and someone who helps without being asked: carries in the wood, clears the tables, sits up with her through the late hours",
+    "pace": "steady",
+    "refuses": "promises, and anyone who lies to her: one lie under her roof and the door is that way",
+    "jealous_of": ["sabine"],
+    "card": "interlude-inn-room"
+   },
+   "voice": "dorka",
+   "stock": [
+    {"item": "hand-mirror", "count": 1}
+   ]
+  },
+  {
+   "id": "abram",
+   "name": "Abram Voss",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "L12",
+   "facing": 90,
+   "side": "neutral",
+   "model": "karnholt-vale/abram",
+   "posted": true,
+   "stats": {
+    "hp": 16,
+    "ac": 13,
+    "speed": 6,
+    "init": 2,
+    "attacks": [
+     {
+      "id": "stake",
+      "name": "ash stake",
+      "to_hit": 4,
+      "damage": "1d4+2",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "dagger",
+      "type": "piercing"
+     }
+    ]
+   },
+   "life": [
+    {
+     "do": "sit by the fire and watch the door",
+     "at": "The inn's fire",
+     "emote": "think"
+    },
+    {
+     "do": "turn one of the sharpened stakes at his belt in his fingers",
+     "emote": "think"
+    },
+    {
+     "do": "look hard at whoever comes in",
+     "emote": "angry"
+    }
+   ],
+   "chats": [
+    {
+     "with": "dorka",
+     "until": {
+      "quest": "guest-at-the-inn"
+     },
+     "lines": [
+      "Your guest went out again last night.",
+      "My guests go where they like.",
+      "Not that one. Not out there. Not at that hour."
+     ]
+    }
+   ],
+   "brushoffs": [
+    "You're young. Go away.",
+    "Ask me again when you're sixty."
+   ],
+   "snubbed": [
+    "Good. Keep walking.",
+    "Save your breath for the cold."
+   ],
+   "persona": "Abram Voss, an old hunter: lean, weathered, past sixty-five, with a hard face under his hat. He has hunted things in these mountains that most of Karnholt pretends do not exist, and he knows what the lord in the castle is. Strong trait: he trusts nobody under sixty, and says it to their face; respect is earned from him with deeds, never words. He speaks in short, flat sentences, and he never sits with his back to a door.",
+   "knows": [
+    "The lord of Castle Varga is not a living man. Abram will not say the word for what he is until he trusts the one asking.",
+    "The dead do not get up out of their graves on their own. Something calls them.",
+    "The risen dead are slow and stupid. They remember their names and their unfinished business longer than anything else.",
+    "Running water, a church bell and the dawn all turn the dead aside.",
+    "What sleeps by day under the churchyard is killed with a stake of ash, burned by holy water, and shown for what it is by a silver mirror. Old Marta cuts ash stakes, the priest keeps the water, Dorka has a mirror."
+   ],
+   "secrets": [
+    "Thirty years ago he came to Karnholt to kill the lord, and lost his nerve at the castle gate. He has stayed ever since, ashamed.",
+    "He will fight beside strangers who prove themselves against the dead, and he would join them against the lord."
+   ],
+   "voice": "abram"
+  },
+  {
+   "id": "sabine",
+   "name": "Lady Sabine",
+   "kind": "night-bride",
+   "zone": "karnholt",
+   "cell": "O13",
+   "facing": 270,
+   "side": "neutral",
+   "model": "karnholt-vale/sabine",
+   "posted": false,
+   "stats": {
+    "hp": 34,
+    "ac": 13,
+    "speed": 6,
+    "init": 3,
+    "attacks": [
+     {
+      "id": "claws",
+      "name": "claws",
+      "to_hit": 5,
+      "damage": "1d8+3",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "claws",
+      "type": "slashing"
+     }
+    ]
+   },
+   "life": [],
+   "brushoffs": [
+    "Later, my dear. The night is long.",
+    "Not now. Come and find me when the fire is low."
+   ],
+   "snubbed": [
+    "How rude. I shall remember it.",
+    "Run along, then. I am patient."
+   ],
+   "persona": "Lady Sabine, a noblewoman on her travels, staying at the village inn: about thirty, very pale and very beautiful, with long black hair and dark red lips, in a crimson riding coat. Warm, witty and endlessly curious about strangers, she asks more than she answers and always stands a little too close. Strong trait: she is charming to everyone, and every kindness she does has a hook in it. She speaks low and amused, and she never once mentions the lord of the castle.",
+   "knows": [
+    "Every face in the inn, and what each of them is afraid of.",
+    "The roads of the valley by night, better than anyone who lives here."
+   ],
+   "secrets": [
+    "She is the bride of Lord Aurel Varga, and a vampire herself. She has been feeding on Ilona Dragan at night, slowly, so that the headman's daughter grows paler each morning. Nobody in Karnholt knows it.",
+    "She sleeps by day, not in her room at the inn, but somewhere under the churchyard.",
+    "She is curious about the strangers because the lord is curious about them; whatever she learns tonight, he will know by morning.",
+    "She has no reflection: a mirror held up to her shows the room behind her and not her.",
+    "By day she lies in an open coffin in the Varga crypt, inside the mausoleum in the churchyard; Pell keeps the key and lets her in and out.",
+    "She hates the lord as much as she loves him, and for her life she would sell him."
+   ],
+   "romance": {
+    "draws": "whoever is not afraid of her: a steady look, a bold word, a hand that does not flinch from her cold one; she courts to learn and to feed, and a hero she trusts may learn the castle's secrets from her",
+    "pace": "steady",
+    "refuses": "to speak of the castle or of him until she trusts, and to be owned again by anyone, the lord or a hero",
+    "jealous_of": ["ilona"],
+    "card": "interlude-sabine"
+   },
+   "voice": "sabine",
+   "sight": 2,
+   "boss": true,
+   "gone": {
+    "slain": "is destroyed: she falls and fades to nothing",
+    "rested": "is gone for good: she has fled the crypt and the valley",
+    "cue": "fade"
+   },
+   "moves": [
+    {
+     "when": {
+      "quest": "guest-at-the-inn"
+     },
+     "zone": "churchyard",
+     "cell": "AO8"
+    },
+    {
+     "when": {
+      "quest": "varga-key"
+     },
+     "zone": "churchyard",
+     "cell": "AO8"
+    }
+   ],
+   "flees": {
+    "when": "alone",
+    "to": "AU18",
+    "exit": "AV18",
+    "then": {
+     "zone": "churchyard",
+     "cell": "AO8"
+    }
+   },
+   "ways": {
+    "beat": "The lord's bride: quick, cold and far stronger than she looks; her nails open a throat (claws). In the village she does not fight: struck there, she runs for her crypt. In the crypt she fights to the end.",
+    "befriend": "Never laid to rest; her second way is a bargain. She wants to be free of the lord, and for her life she offers all she knows of Castle Varga: its doors, its servants, the hour he sleeps. Taken, in a fight or out of one, she first says what she knows in her own words; only then, after her last line, catch her with how befriend (she leaves the valley, she is not laid to rest; once caught she says nothing more), then finish 'The Varga crypt' with quest.",
+    "trick": "Turn her nature on her: the hand mirror shows the room and not her, and she cannot bear it; holy water burns her; the grey of dawn through the open crypt door drives her up the castle road (catch with how trick)."
+   }
+  },
+  {
+   "id": "tobias",
+   "name": "Tobias Dragan",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "AI23",
+   "facing": 180,
+   "side": "neutral",
+   "model": "karnholt-vale/tobias",
+   "posted": true,
+   "stats": {
+    "hp": 12,
+    "ac": 10,
+    "speed": 6,
+    "init": 0,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "stand over his ledger with the candle",
+     "at": "The headman's ledger",
+     "emote": "think"
+    },
+    {
+     "do": "look at his daughter by the fire and look away",
+     "at": "AM25",
+     "emote": "cry"
+    },
+    {
+     "do": "check the bar on his door",
+     "at": "the headman's front door",
+     "emote": "think"
+    }
+   ],
+   "chats": [
+    {
+     "with": "ilona",
+     "lines": [
+      "You should be in bed.",
+      "I'm not tired, Father.",
+      "Then sit by the fire where I can see you."
+     ]
+    }
+   ],
+   "brushoffs": [
+    "The rule is that I see no one after dusk.",
+    "Come back in daylight."
+   ],
+   "snubbed": [
+    "As you like. The rule still stands.",
+    "Mind the curfew on your way out."
+   ],
+   "persona": "Tobias Dragan, the headman of Karnholt: heavy, grey-bearded, about sixty, in a dark coat with the iron chain of his office across his chest. He has kept order in the valley for twenty years and kept a terrible secret for as long. Strong trait: he answers every question with a rule ('The rule is: every door barred at dusk'), and the harder he is pressed the more rules he finds. Under the rules he is a frightened father who has already done something he cannot forgive himself for.",
+   "knows": [
+    "The rules of Karnholt: every door barred at the bell, no one abroad after dark, no stranger asked in, and the lord's name not spoken after dusk.",
+    "His daughter Ilona has grown paler every morning since the autumn. He says it is the mountain winter; Father Emeric says it is her soul.",
+    "Three graves were found open this week. He has told Old Marta to fill them in and say nothing."
+   ],
+   "secrets": [
+    "For generations the headmen of Karnholt have kept a bargain with the lord of the castle: one person every year, and in return no wolves and no hunger in the valley. He writes each name in the ledger on his desk.",
+    "This year the lord asked for Ilona. Tobias struck her name out and tried to send someone else in her place, and the lord has not answered yet."
+   ],
+   "voice": "tobias"
+  },
+  {
+   "id": "ilona",
+   "name": "Ilona Dragan",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "AM25",
+   "facing": 270,
+   "side": "neutral",
+   "model": "karnholt-vale/ilona",
+   "posted": true,
+   "stats": {
+    "hp": 7,
+    "ac": 10,
+    "speed": 6,
+    "init": 0,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "sit close to the fire with her arms wrapped round herself",
+     "emote": "think"
+    },
+    {
+     "do": "go to the window and lift the shutter bar, then put it back",
+     "at": "AO27",
+     "emote": "scared"
+    },
+    {
+     "do": "straighten her back when someone looks at her",
+     "emote": "angry"
+    }
+   ],
+   "brushoffs": [
+    "I'm well. Don't look at me like that.",
+    "Talk to my father. Everyone does."
+   ],
+   "snubbed": [
+    "Leave me be, then.",
+    "Go on. I've no need of your pity."
+   ],
+   "persona": "Ilona Dragan, the headman's daughter: about twenty-five, slim, proud and very pale, with a long braid over one shoulder and shadows under her eyes. She grows weaker every morning and will not be pitied for it. Strong trait: pride; she meets every look straight and answers every kindness with a sharp word, because pity frightens her more than anything that comes at night. She is betrothed to Captain Luca Brandt and does not know whether she still wants to be.",
+   "knows": [
+    "She dreams every night of a woman's voice at her window, warm and kind, asking to be let in.",
+    "She wakes tired, with her throat sore, and she keeps her collar high.",
+    "Luca wants to ride up to the castle tonight and 'have it out with the lord'. She thinks it will get him killed."
+   ],
+   "secrets": [
+    "She has small marks on her neck, two and two, and hides them under her collar. She has told nobody.",
+    "In the dream she has started to open the window."
+   ],
+   "romance": {
+    "draws": "someone who treats her as a person and not as a patient or a prize: who answers her pride with honesty and lets her choose",
+    "pace": "slow",
+    "refuses": "while the bite still weakens her, anything past words and a held hand: no kiss, no night together until the thing feeding on her is ended; also pity and being rescued against her will (she is betrothed to Luca and does not love him)",
+    "jealous_of": [],
+    "card": "interlude-ilona",
+    "limit": "close",
+    "limit_until": {
+     "quest": "varga-crypt"
+    }
+   },
+   "voice": "ilona"
+  },
+  {
+   "id": "luca",
+   "name": "Captain Luca Brandt",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "X29",
+   "facing": 0,
+   "side": "neutral",
+   "model": "karnholt-vale/luca",
+   "posted": false,
+   "holds": {
+    "right": {
+     "item": "longsword"
+    }
+   },
+   "stats": {
+    "hp": 13,
+    "ac": 14,
+    "speed": 6,
+    "init": 1,
+    "attacks": [
+     {
+      "id": "longsword",
+      "name": "longsword",
+      "to_hit": 3,
+      "damage": "1d8+1",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "blade",
+      "type": "slashing"
+     }
+    ]
+   },
+   "life": [
+    {
+     "do": "stand at the well and stare up the castle road",
+     "emote": "angry"
+    },
+    {
+     "do": "walk a slow round of the square",
+     "emote": "think"
+    },
+    {
+     "do": "look toward the headman's house",
+     "at": "AE21",
+     "emote": "think"
+    }
+   ],
+   "brushoffs": [
+    "Not now. I'm on watch.",
+    "Later, traveller. Keep off the road."
+   ],
+   "snubbed": [
+    "Afraid of a little snow. Suit yourselves.",
+    "I'll walk that road alone if I must."
+   ],
+   "persona": "Captain Luca Brandt of the border guard: about twenty-eight, tall and straight-backed in his blue coat, with a sword at his side and an honest, stubborn face. He is betrothed to Ilona Dragan and he is the only man in Karnholt who stands in the square after dusk. Strong trait: he is brave and wrong about almost everything; he wants to ride up to the castle tonight and demand answers of the lord, and he takes every warning as an insult to his courage.",
+   "knows": [
+    "Ilona is sick and nobody will tell him why.",
+    "The rockfall on the pass came down the moment the strangers were through it. He does not think that was chance.",
+    "The castle road is shut by the lord's own gate, and no one has ever seen it opened from this side."
+   ],
+   "secrets": [
+    "He has seen a pale woman in a crimson coat walking in the snow after midnight and told himself it was a dream.",
+    "He would join strangers who will go up the castle road with him, and he will go alone if nobody will."
+   ],
+   "romance": {
+    "draws": "courage, and someone who tells him the truth to his face, even when it is that he is wrong",
+    "pace": "steady",
+    "refuses": "to be made a fool of in front of the village, least of all by someone who grows close to Ilona behind his back",
+    "jealous_of": ["ilona"],
+    "guards": ["ilona"],
+    "card": "interlude-luca"
+   },
+   "voice": "luca"
+  },
+  {
+   "id": "emeric",
+   "name": "Father Emeric",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "AJ11",
+   "facing": 180,
+   "side": "neutral",
+   "model": "karnholt-vale/emeric",
+   "posted": true,
+   "stats": {
+    "hp": 9,
+    "ac": 10,
+    "speed": 6,
+    "init": 0,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "stand with his back to the locked church door",
+     "at": "The church door",
+     "emote": "think"
+    },
+    {
+     "do": "touch the wooden cross on his chest and say nothing",
+     "emote": "cry"
+    },
+    {
+     "do": "look toward the lych-gate and away again",
+     "emote": "scared"
+    }
+   ],
+   "brushoffs": [
+    "The church is shut. Go to the inn.",
+    "Pray if you like. Not here."
+   ],
+   "snubbed": [
+    "Yes, walk away. It's easier.",
+    "Heaven help you out there. Somebody must."
+   ],
+   "persona": "Father Emeric, the priest of Karnholt: a thin man of about forty-five in a black cassock, unshaven, with eyes that have not slept. He locks his church at dusk and stands outside it, as if guarding it, or guarding the village from it. Strong trait: he has lost his faith and is terrified that someone will notice; he answers questions about God with questions of his own and grows angry when pressed.",
+   "knows": [
+    "The church and its bell tower; the bell is rung at dusk to send the village indoors, and at need.",
+    "The churchyard is behind the lych-gate at the east end of the lane, and Old Marta keeps the key of its chain.",
+    "He buried old Henrik the miller last week, and the grave was open three days later."
+   ],
+   "secrets": [
+    "He locks the church because last winter something stood at its door after midnight and asked, very politely, to come in. He did not answer, and he has not slept a night since.",
+    "Holy water and a safe night inside the church are his to give, and he will give them only to someone who gives him a reason to believe again."
+   ],
+   "voice": "emeric",
+   "stock": [
+    {"item": "holy-water", "count": 3}
+   ]
+  },
+  {
+   "id": "pell",
+   "name": "Pell",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "AB10",
+   "facing": 180,
+   "side": "neutral",
+   "model": "karnholt-vale/pell",
+   "posted": true,
+   "holds": {
+    "right": {
+     "item": "dagger"
+    },
+    "left": {
+     "item": "crypt-key"
+    }
+   },
+   "stats": {
+    "hp": 9,
+    "ac": 12,
+    "speed": 6,
+    "init": 2,
+    "attacks": [
+     {
+      "id": "dagger",
+      "name": "dagger",
+      "to_hit": 3,
+      "damage": "1d4+1",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "dagger",
+      "type": "piercing"
+     }
+    ]
+   },
+   "life": [
+    {
+     "do": "count the windows of the square aloud",
+     "emote": "think"
+    },
+    {
+     "do": "stand at the bell tower door and count the people going home",
+     "at": "the bell tower door",
+     "emote": "think"
+    },
+    {
+     "do": "smile at a stranger for too long",
+     "emote": "laugh"
+    }
+   ],
+   "chats": [
+    {
+     "with": "anyone",
+     "lines": [
+      "Seven doors barred. Eight. Nine along the lane.",
+      "Give it a rest, Pell. You're making us jumpy.",
+      "Nine doors, nine latches. I remember them all."
+     ]
+    }
+   ],
+   "brushoffs": [
+    "Busy. Counting. One, two...",
+    "Not now. I've lost count. One..."
+   ],
+   "snubbed": [
+    "One stranger gone. One left. One.",
+    "That's two who wouldn't talk to Pell. Two."
+   ],
+   "persona": "Pell, who rings for the church of Karnholt: a thin, long-necked man of about thirty in a coat too short for him, with lank pale hair and a nervous half smile. He rings the evening in from his tower at dusk and stands at its foot after, watching the village go in. Strong trait: he counts everything aloud, doors, windows, people, steps, and loses his temper when he loses count. He is eager, ingratiating and slightly wrong in every way.",
+   "knows": [
+    "How many doors in Karnholt are barred tonight, and which ones are not.",
+    "Everyone's comings and goings after dark, because he is the only one who sees them."
+   ],
+   "secrets": [
+    "He serves the lord of the castle. After dark he lifts the bars of doors that should stay shut, and he tells the lord who is in which house.",
+    "He keeps the key of the Varga mausoleum in the churchyard and lets the lord's guest in and out of it by night.",
+    "The lord has promised him a long life. He serves out of fear, not love: shown a way out, or frightened worse, he gives up the key."
+   ],
+   "voice": "pell"
+  },
+  {
+   "id": "marta",
+   "name": "Old Marta",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "AR17",
+   "facing": 180,
+   "side": "neutral",
+   "model": "karnholt-vale/marta",
+   "posted": true,
+   "stats": {
+    "hp": 8,
+    "ac": 10,
+    "speed": 5,
+    "init": 0,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "lean on the wall of her hut and look toward the lych-gate",
+     "emote": "think"
+    },
+    {
+     "do": "stand by the unfinished grave marker with her hand on it",
+     "at": "An unfinished grave marker",
+     "emote": "cry"
+    },
+    {
+     "do": "talk under her breath to somebody who is not there",
+     "emote": "laugh"
+    }
+   ],
+   "chats": [
+    {
+     "with": "anyone",
+     "until": {
+      "quest": "who-rose"
+     },
+     "lines": [
+      "Henrik's at the gate again. Never could sit still.",
+      "Don't talk about him like he's late for supper.",
+      "He's only a neighbour, love. A cold one."
+     ]
+    }
+   ],
+   "brushoffs": [
+    "Not now, love. I'm keeping an eye on the gate.",
+    "Later. The dead are restless tonight."
+   ],
+   "snubbed": [
+    "Off you go. The dead are better company.",
+    "Hm. The quiet ones always leave."
+   ],
+   "persona": "Old Marta, the gravedigger of Karnholt: small, wiry and past seventy, with a weathered brown face, sharp dark eyes and her white hair under a dark headscarf. She has buried half the village and knows the other half will come to her in time. Strong trait: she speaks of the dead as neighbours, by their first names and their habits ('Henrik never could sit still'), with no fear at all and a good deal of affection. She is the only one in Karnholt who is not afraid of the churchyard.",
+   "knows": [
+    "Three graves in the churchyard stand open, dug out from underneath by those who lay in them.",
+    "The one at the lych-gate is Henrik, the miller, buried last week.",
+    "Henrik died before he finished the grave marker for his grown son Tomas, who drowned at the mill race in the spring. The marker leans on her hut, half carved.",
+    "The dead remember their names and their unfinished business longest. Say a dead man's name and promise him what he left undone, and he may lie down.",
+    "She cuts ash stakes for the graves' markers, and keeps a few sharpened ones, just in case."
+   ],
+   "secrets": [
+    "She will tell the heroes who the other two were only when Henrik is at rest: 'One at a time, love. They're not in a hurry.' They are Anselm, the weaver's son, given to the castle last midwinter, and Bartos the woodcutter, who took his axe to the lord's gate the year his wife Agata was given.",
+    "She has a key to the lych-gate chain from the years she dug the graves alone. The moment Henrik is at rest she unchains the gate, that same night, and the churchyard stands open.",
+    "Only Pell carries the key of the Varga mausoleum, and she has seen him go in and out of it at night with a lady."
+   ],
+   "voice": "marta",
+   "stock": [
+    {"item": "ash-stake", "count": 1}
+   ]
+  },
+  {
+   "id": "lord",
+   "name": "Lord Aurel Varga",
+   "kind": "person",
+   "zone": "karnholt",
+   "cell": "X3",
+   "facing": 180,
+   "side": "neutral",
+   "spared": "He does not move, and your blow finds only cold air. He smiles as if you had bowed.",
+   "model": "karnholt-vale/lord",
+   "posted": true,
+   "stats": {
+    "hp": 40,
+    "ac": 16,
+    "speed": 6,
+    "init": 3,
+    "attacks": []
+   },
+   "life": [
+    {
+     "do": "stand at his gate and look down at the village",
+     "emote": "think"
+    },
+    {
+     "do": "incline his head to someone who meets his eye",
+     "emote": "bow"
+    }
+   ],
+   "brushoffs": [
+    "Another night, perhaps. I am in no hurry.",
+    "Forgive me. I am expected elsewhere."
+   ],
+   "snubbed": [
+    "As you wish. The night is long.",
+    "Do bar your door. Until we meet."
+   ],
+   "persona": "Lord Aurel Varga, the lord of the castle above Karnholt: tall, lean and pale, about forty to look at, with dark hair combed back and a calm, handsome, tired face, in a black and deep red brocade coat. He stands at his own gate at the top of the castle road and watches the village bar its doors. Strong trait: perfect courtesy; he is patient, gracious and attentive, he never raises his voice, never threatens and never lies outright, and every word he says is an invitation. He speaks of the village as his own and of the heroes as his guests. He invites them to the castle, but never for tonight: his gate stays shut until he sends for them, and he says so with regret.",
+   "knows": [
+    "Every family in Karnholt, back to their great-grandfathers, and what each of them owes him.",
+    "The strangers came over the pass at dusk. He knew they were coming before the rockfall did."
+   ],
+   "secrets": [
+    "He is a vampire, centuries old. The bargain with the headmen is his: one life a year for the peace of the valley.",
+    "He has asked for Ilona this year, and he means to have her, by invitation or by patience.",
+    "He cannot enter a house until someone inside invites him, and he cannot pass running water or stand the dawn.",
+    "He wants the strangers to come to the castle as his guests. He will not harm them tonight; he wants to see what they are."
+   ],
+   "romance": {
+    "draws": "defiance and wit: a guest who refuses him gracefully and answers him well",
+    "pace": "slow",
+    "refuses": "to hurry, and nothing else; he cannot cross a threshold uninvited, so an interlude with him happens only where the story has put them on the same side of a door",
+    "jealous_of": ["sabine", "ilona"],
+    "guards": ["sabine", "ilona"],
+    "card": "interlude-lord"
+   },
+   "voice": "lord"
+  },
+  {
+   "id": "henrik",
+   "name": "Old Henrik",
+   "kind": "risen-dead",
+   "zone": "karnholt",
+   "cell": "AU19",
+   "facing": 90,
+   "sight": 3,
+   "side": "foe",
+   "model": "karnholt-vale/risen-dead",
+   "group": "henrik",
+   "posted": true,
+   "talks": false,
+   "life": [],
+   "stats": {},
+   "ways": {
+    "beat": "A dead man's strength: slow, hard to hurt, his fist like a mallet (slam). He does not feel pain and does not stop until he is put down.",
+    "befriend": "Lay him to rest: call him by his name, Henrik, and promise him the grave marker for his son Tomas will be finished. Old Marta knows both. Then he lowers his hands and lies down at the gate.",
+    "trick": "The dead follow sound and habit: the church bell turns him toward the tower, and a shut gate he cannot work holds him where he is."
+   },
+   "persona": "Old Henrik, the miller of Karnholt, buried last week and risen from his grave: a gaunt dead man in his earth-stained burial shirt, barefoot in the snow. He stands at the shut lych-gate with his back to the village, staring into the churchyard where his grave is open. Strong trait: he cannot speak, only moan his son's name, Tomas; he remembers one thing, his son and the grave marker he never finished.",
+   "knows": [
+    "His son Tomas is buried in the churchyard without a marker."
+   ],
+   "secrets": [
+    "Called by his name and promised the marker for Tomas will be finished, he lies down and is still."
+   ],
+   "voice": "henrik",
+   "voice_of": "few"
+  },
+  {
+   "id": "anselm",
+   "name": "Anselm",
+   "kind": "risen-pale",
+   "zone": "churchyard",
+   "cell": "V13",
+   "facing": 270,
+   "sight": 3,
+   "side": "foe",
+   "model": "karnholt-vale/risen-pale",
+   "group": "anselm",
+   "posted": false,
+   "talks": false,
+   "life": [],
+   "stats": {},
+   "ways": {
+    "beat": "A dead man's quickness: he closes fast on bare feet and claws at the face (slam). He is light, and falls sooner than the others.",
+    "befriend": "Lay him to rest: call him by his name, Anselm, and swear that the village will be told the truth, that he did not run away over the pass but was given to the castle. Old Marta knows both. Then he sits down on the edge of his grave and is still.",
+    "trick": "The dead go back to where they lay: lead him to his own open grave and he climbs down into it; a shut gate holds him where he is."
+   },
+   "persona": "Anselm, the weaver's son, given to the castle last midwinter and buried in the spring: a small, thin dead man of twenty drained white, barefoot in the snow, standing over his own open grave. Strong trait: he cannot speak, only make a thin sound like someone calling from far off; he is looking for the way home and cannot find it, and he reaches for every living face as if looking for home.",
+   "knows": [
+    "Behind one of the barred cottage doors in Karnholt, his grieving mother still sets his place at table, because the village told her he ran off over the pass."
+   ],
+   "secrets": [
+    "His name is on last winter's page of the headman's ledger, marked GIVEN.",
+    "Called by his name and promised that the truth of his taking will be told, he lies down and is still."
+   ],
+   "voice": "anselm",
+   "voice_of": "none"
+  },
+  {
+   "id": "bartos",
+   "name": "Bartos",
+   "kind": "grave-brute",
+   "zone": "churchyard",
+   "cell": "X26",
+   "facing": 0,
+   "sight": 3,
+   "side": "foe",
+   "model": "karnholt-vale/grave-brute",
+   "group": "bartos",
+   "posted": false,
+   "talks": false,
+   "life": [],
+   "holds": {
+    "right": {
+     "item": "greataxe"
+    }
+   },
+   "stats": {
+    "hp": 26,
+    "ac": 8,
+    "speed": 3,
+    "init": -3,
+    "attacks": [
+     {
+      "id": "greataxe",
+      "name": "greataxe",
+      "to_hit": 3,
+      "damage": "1d10+2",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "axe",
+      "type": "slashing"
+     }
+    ]
+   },
+   "ways": {
+    "beat": "A giant's strength and a woodcutter's greataxe: slow, but every blow he lands is terrible. Keep out of his reach and make him come to you.",
+    "befriend": "Lay him to rest: call him by his name, Bartos, and promise him that his wife's name, Agata, will be asked for at the castle gate. Old Marta knows both. Then the axe slides out of his hands and he kneels in the snow.",
+    "trick": "Draw him to a shut gate or door: he stops there and beats at it with the axe, as he once beat at the lord's gate all night, and forgets everything else."
+   },
+   "persona": "Bartos the woodcutter, the strongest man the valley ever had, dead this autumn and risen with the greataxe they buried in his hands: a huge dead man black with grave earth. Strong trait: he cannot speak, only groan; one night is all that is left in him, the night he took his axe up the castle road to fetch his wife back and beat on the lord's gate until dawn, and every shut door or gate he meets, he strikes.",
+   "knows": [
+    "His wife Agata was the name on an old page of the headman's ledger, and she never came back down the castle road."
+   ],
+   "secrets": [
+    "He beat on the lord's gate with his axe all one night, and in the morning there was not a mark on it.",
+    "Called by his name and promised that Agata will be asked for at the castle, he lets go of the axe and is still."
+   ],
+   "voice": "bartos",
+   "voice_of": "none"
+  },
+  {
+   "id": "wolf-grey",
+   "name": "The grey wolf",
+   "kind": "wolf",
+   "zone": "churchyard",
+   "cell": "AJ13",
+   "facing": 180,
+   "sight": 5,
+   "cone": 240,
+   "side": "foe",
+   "model": "karnholt-vale/wolf",
+   "group": "varga-wolves",
+   "posted": false,
+   "talks": false,
+   "life": [],
+   "stats": {
+    "hp": 6,
+    "ac": 10,
+    "speed": 8,
+    "init": 2,
+    "attacks": [
+     {
+      "id": "bite",
+      "name": "bite",
+      "to_hit": 2,
+      "damage": "1d4+1",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "claws",
+      "type": "piercing"
+     }
+    ]
+   },
+   "ways": {
+    "beat": "A castle wolf: fast on its feet, and it bites hardest when a packmate is already at the same throat (pack tactics). The pack fights together, never one at a time.",
+    "befriend": "These are the lord's wolves and they take no food from a stranger's hand; but a wolf whose pack has fallen can be stared down and sent slinking off into the dark.",
+    "trick": "Wolves fear fire and the church bell, and the pack follows its leader: drive the big dark one off and the others lose heart."
+   },
+   "persona": "One of the lord's wolves, set to watch the Varga mausoleum: a lean grey mountain wolf, scarred and silent. Strong trait: a beast with no words, it never barks; it watches, and waits for its pack before it moves.",
+   "knows": [
+    "Who comes and goes at the Varga mausoleum after dark: only the lady in the crimson coat, and the bell-ringer with the key."
+   ],
+   "secrets": [
+    "They are the lord's wolves, set to watch his bride's door."
+   ],
+   "voice": "wolf-grey",
+   "voice_of": "none"
+  },
+  {
+   "id": "wolf-lean",
+   "name": "The lean wolf",
+   "kind": "wolf",
+   "zone": "churchyard",
+   "cell": "AS13",
+   "facing": 200,
+   "sight": 5,
+   "cone": 240,
+   "side": "foe",
+   "model": "karnholt-vale/wolf",
+   "group": "varga-wolves",
+   "posted": false,
+   "talks": false,
+   "life": [],
+   "stats": {
+    "hp": 6,
+    "ac": 10,
+    "speed": 8,
+    "init": 2,
+    "attacks": [
+     {
+      "id": "bite",
+      "name": "bite",
+      "to_hit": 2,
+      "damage": "1d4+1",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "claws",
+      "type": "piercing"
+     }
+    ]
+   },
+   "ways": {
+    "beat": "A castle wolf: fast on its feet, and it bites hardest when a packmate is already at the same throat (pack tactics). The pack fights together, never one at a time.",
+    "befriend": "These are the lord's wolves and they take no food from a stranger's hand; but a wolf whose pack has fallen can be stared down and sent slinking off into the dark.",
+    "trick": "Wolves fear fire and the church bell, and the pack follows its leader: drive the big dark one off and the others lose heart."
+   },
+   "persona": "One of the lord's wolves, set to watch the Varga mausoleum: a lean grey wolf with a thick ruff, always moving. Strong trait: a beast with no words, all hunger; it circles closer every time it is looked away from.",
+   "knows": [
+    "Who comes and goes at the Varga mausoleum after dark: only the lady in the crimson coat, and the bell-ringer with the key."
+   ],
+   "secrets": [
+    "They are the lord's wolves, set to watch his bride's door."
+   ],
+   "voice": "wolf-lean",
+   "voice_of": "none"
+  },
+  {
+   "id": "wolf-leader",
+   "name": "The pack leader",
+   "kind": "pack-leader",
+   "zone": "churchyard",
+   "cell": "AE13",
+   "facing": 160,
+   "sight": 5,
+   "cone": 240,
+   "side": "foe",
+   "model": "karnholt-vale/pack-leader",
+   "group": "varga-wolves",
+   "posted": false,
+   "talks": false,
+   "life": [],
+   "stats": {
+    "hp": 11,
+    "ac": 11,
+    "speed": 8,
+    "init": 2,
+    "attacks": [
+     {
+      "id": "bite",
+      "name": "bite",
+      "to_hit": 3,
+      "damage": "1d6+1",
+      "reach": 1,
+      "range": 0,
+      "kind": "melee",
+      "use": "claws",
+      "type": "piercing"
+     }
+    ]
+   },
+   "ways": {
+    "beat": "A castle wolf: fast on its feet, and it bites hardest when a packmate is already at the same throat (pack tactics). The pack fights together, never one at a time.",
+    "befriend": "These are the lord's wolves and they take no food from a stranger's hand; but a wolf whose pack has fallen can be stared down and sent slinking off into the dark.",
+    "trick": "Wolves fear fire and the church bell, and the pack follows its leader: drive the big dark one off and the others lose heart."
+   },
+   "persona": "The leader of the lord's wolves: a huge dark wolf with old scars on its flank, lying among the graves near the Varga mausoleum like a dog at its master's door. Strong trait: a beast with no words, all cunning; it sends the others in first, and when its pack is gone it runs to its master.",
+   "knows": [
+    "Who comes and goes at the Varga mausoleum after dark: only the lady in the crimson coat, and the bell-ringer with the key."
+   ],
+   "secrets": [
+    "They are the lord's wolves, set to watch his bride's door."
+   ],
+   "voice": "wolf-leader",
+   "voice_of": "none",
+   "flees": {
+    "when": "alone",
+    "to": "B19",
+    "exit": "A19",
+    "then": {
+     "zone": "karnholt",
+     "cell": "Z4"
+    }
+   }
+  }
+ ],
+ "quests": [
+  {
+   "id": "the-invitation",
+   "name": "The Invitation",
+   "giver": null,
+   "hidden": false,
+   "done": {
+    "quests": [
+     "varga-crypt"
+    ]
+   },
+   "summary": "The pass is closed and the night has come down on Karnholt. Learn what holds the village in its fear and what the lord in the castle wants of it, and of you."
+  },
+  {
+   "id": "pale-daughter",
+   "name": "The pale daughter",
+   "giver": "tobias",
+   "hidden": false,
+   "done": {
+    "told": true
+   },
+   "summary": "Ilona Dragan, the headman's daughter, grows paler every morning. Find what ails her."
+  },
+  {
+   "id": "who-rose",
+   "name": "Who rose?",
+   "giver": "marta",
+   "hidden": false,
+   "done": {
+    "gone": [
+     "henrik"
+    ]
+   },
+   "summary": "Three graves in the churchyard stand open, dug from below. Old Marta wants her dead laid to rest, and the first of them, Old Henrik the miller, stands at the lych-gate."
+  },
+  {
+   "id": "locked-church",
+   "name": "The locked church",
+   "giver": "emeric",
+   "hidden": true,
+   "done": {
+    "unlocked": "AH10"
+   },
+   "summary": "Father Emeric locks his church at dusk and stands outside it. Learn why, and give him a reason to believe again."
+  },
+  {
+   "id": "hunters-tools",
+   "name": "The hunter's tools",
+   "giver": "abram",
+   "hidden": true,
+   "done": {
+    "holds": [
+     "ash-stake",
+     "holy-water",
+     "hand-mirror"
+    ]
+   },
+   "summary": "Abram Voss will go down to what sleeps under the churchyard only with the old tools in hand: an ash stake (Old Marta cuts them), holy water (Father Emeric's, once his church is open) and a silver hand mirror (Dorka keeps one). Gather all three."
+  },
+  {
+   "id": "two-more-graves",
+   "name": "Two more graves",
+   "giver": "marta",
+   "hidden": true,
+   "done": {
+    "gone": [
+     "anselm",
+     "bartos"
+    ]
+   },
+   "summary": "Two more of Karnholt's dead are out of their graves in the churchyard. Old Marta wants them laid to rest, and she will name them once Henrik is still."
+  },
+  {
+   "id": "varga-key",
+   "name": "The Varga key",
+   "giver": "marta",
+   "hidden": true,
+   "done": {
+    "unlocked": "AN15"
+   },
+   "summary": "The Varga mausoleum in the churchyard is locked, and Old Marta says only one key opens it: the one Pell the bell-ringer never lets out of his hand. Get it from him, by a quick hand, a hard word or force, and open the door."
+  },
+  {
+   "id": "varga-crypt",
+   "name": "The Varga crypt",
+   "giver": "abram",
+   "hidden": true,
+   "done": {
+    "told": true
+   },
+   "summary": "Abram Voss believes that something sleeps by day in the Varga crypt under the churchyard, and that it is what is draining Ilona Dragan. Go down there and end it: destroy it, strike a bargain with it, or drive it back to the castle."
+  },
+  {
+   "id": "guest-at-the-inn",
+   "name": "The guest at the inn",
+   "giver": null,
+   "hidden": true,
+   "done": {
+    "told": true
+   },
+   "summary": "Lady Sabine, the noble guest at The Last Lantern, is never seen to eat and walks out after the bell. Learn what she is: a mirror tells the truth about a face."
+  },
+  {
+   "id": "bell-ringers-master",
+   "name": "The bell-ringer's master",
+   "giver": null,
+   "hidden": true,
+   "done": {
+    "told": true
+   },
+   "summary": "Pell the bell-ringer counts the doors and watches the village after dark. Learn whom he serves; stop him, turn him or use him."
+  },
+  {
+   "id": "the-bargain",
+   "name": "The bargain",
+   "giver": null,
+   "hidden": true,
+   "done": {
+    "told": true
+   },
+   "summary": "The headman's ledger holds a name for every year, each marked GIVEN. Learn what the headmen have given, and to whom; then tell the village, or keep Tobias Dragan's secret."
+  }
+ ],
+ "cutscenes": [
+  {
+   "id": "pass-closes",
+   "title": "The pass closes",
+   "when": {
+    "start": true
+   },
+   "backdrop": "art/cutscenes/the-invitation/pass-closes.jpg",
+   "lines": [
+    {
+     "by": "narrator",
+     "mood": "low, slow, cold",
+     "text": "Behind you the mountain lets go. Stone and snow come down across the road with a sound like the end of the world, and then there is only the wind, and the road down into the valley. <short pause> Below, one by one, the shutters of Karnholt are closing."
+    },
+    {
+     "by": "luca",
+     "mood": "curt, wary",
+     "text": "Strangers. Over the pass, at this hour? You're either very brave or very lost. <short pause> The road behind you is gone. Get indoors before the bell."
+    },
+    {
+     "by": "luca",
+     "mood": "low, unwilling",
+     "text": "The inn, The Last Lantern, is the only door that will open for you. And whatever you see up the castle road, do not answer it."
+    }
+   ],
+   "beat": "Luca stays where he stands as the evening bell tolls once, far off across the snow. Do not repeat his warning; give one sharp sensory detail of the closing village and leave the choice open: the inn, the square, or the road up the crag."
+  },
+  {
+   "id": "lord-at-the-door",
+   "title": "The lord at the door",
+   "when": {
+    "quest": "hunters-tools",
+    "meet": "abram",
+    "in": "karnholt"
+   },
+   "backdrop": "art/cutscenes/the-invitation/lord-at-the-door.jpg",
+   "music": {
+    "place": "themes",
+    "mood": "lord"
+   },
+   "stage": [
+    {
+     "who": "lord",
+     "cell": "R12"
+    }
+   ],
+   "lines": [
+    {
+     "by": "narrator",
+     "mood": "low, slow",
+     "text": "Three knocks at the door of The Last Lantern: unhurried, almost gentle. <short pause> The fire gutters. Nobody in the room moves."
+    },
+    {
+     "by": "lord",
+     "mood": "courteous, warm, patient",
+     "text": "Forgive the hour. I am told there are travellers here who have been asking about my family's tomb, and I should so like to meet them properly."
+    },
+    {
+     "by": "lord",
+     "mood": "gentle, smiling",
+     "text": "It is cold on this step, and I would never come in uninvited. <short pause> Will one of you ask me in?"
+    }
+   ],
+   "beat": "Lord Aurel Varga waits on the snowy step outside the inn door; he cannot cross until someone inside invites him, and tonight he will not enter either way. Show the stillness in the room — Dorka, Abram, and Lady Sabine if still at her table — and leave the floor on the heroes' answer."
+  },
+  {
+   "id": "crypt-opens",
+   "title": "The crypt opens",
+   "when": {
+    "quest": "varga-key",
+    "meet": "sabine",
+    "in": "churchyard"
+   },
+   "backdrop": "art/cutscenes/the-invitation/crypt-opens.jpg",
+   "music": {
+    "place": "crypt",
+    "mood": "bride"
+   },
+   "lines": [
+    {
+     "by": "narrator",
+     "mood": "hushed, slow",
+     "text": "Cold air comes up out of the dark, and the smell of turned earth. Candle stubs burn low on the flags, and the great coffin stands open, its lid pushed aside from within. <short pause> She has been waiting for you."
+    },
+    {
+     "by": "sabine",
+     "mood": "warm, amused, a little tired",
+     "text": "You found the key. Poor Pell will be so ashamed. <short pause> Come in, then. Nobody visits me down here."
+    },
+    {
+     "by": "sabine",
+     "mood": "low, suddenly serious",
+     "text": "Before you raise a hand, hear me out. I did not choose him either — and before this night is over, you will want what I know."
+    }
+   ],
+   "beat": "Lady Sabine stands unhurried by her open coffin in the Varga crypt. Do not repeat her lines; let the cold candlelight and her stillness press on the heroes while they decide whether to hear her bargain, fight, or turn mirror, holy water or dawn against her."
+  },
+  {
+   "id": "the-lords-invitation",
+   "title": "The invitation",
+   "when": {
+    "quest": "the-invitation"
+   },
+   "backdrop": "art/cutscenes/the-invitation/the-lords-invitation.jpg",
+   "music": {
+    "place": "themes",
+    "mood": "lord"
+   },
+   "lines": [
+    {
+     "by": "narrator",
+     "mood": "low, slow, cold",
+     "text": "When you step out into the churchyard snow, far above the valley, for the first time in living memory, a light is lit in Castle Varga. <short pause> Then another, and another, window after window, like a house waking for its guests."
+    },
+    {
+     "by": "narrator",
+     "mood": "quiet, close",
+     "text": "And each of you hears it, close as a breath at the ear, in a voice of perfect courtesy: You have been busy among my dead. Come up to the castle when I send for you. You will be my guests."
+    }
+   ],
+   "beat": "The act ends here. In a line or two, say what Karnholt has kept and lost tonight, and leave the heroes standing in the snow looking up at the lit windows of Castle Varga."
+  }
+ ],
+ "ready_heroes": [
+  "roman",
+  "nina",
+  "krug-fernhollow",
+  "vex-brimbuckle",
+  "rue-cinderwhistle",
+  "pyrrick-kettlescale",
+  "nettle-quickpocket"
+ ]
+}

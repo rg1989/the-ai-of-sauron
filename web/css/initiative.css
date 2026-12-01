@@ -1,0 +1,169 @@
+/* The turn reel (web/js/ui/initiative.js): faces joined by a straight line, running past a fixed gold frame at the
+   middle; the reel slides one step left each turn. At the left the two who acted before, greyed and fading; at the
+   right the full round to come, then two of the round after, fading. --step comes from the script (one face and
+   its line); --reach is how many steps the longer side takes, so the frame sits at the middle of the screen. */
+
+#initiative {
+  --disc: 40px;
+  position: relative;
+  width: calc((2 * var(--reach, 4) + 1) * var(--step, 58px));
+  max-width: calc(100vw - 2 * var(--gutter));
+  height: 70px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#initiative[hidden] {
+  display: none;
+}
+
+#initiative .track {
+  position: absolute;
+  top: 6px;
+  /* the "now" face (after --reach slots at the left) centred under the frame */
+  left: calc(50% - (var(--reach, 4) + 1) * var(--step, 58px) + var(--disc) / 2);
+  display: flex;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+#initiative .slot {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  width: var(--step, 58px);
+  height: var(--disc);
+  pointer-events: auto;
+}
+
+/* a turn not there to show (nobody acted yet, or past the ones shown): an empty grey circle, so the reel balances */
+#initiative .slot.ghost {
+  pointer-events: none;
+}
+
+#initiative .slot.ghost .disc {
+  border-color: rgba(205, 198, 186, 0.55);
+  background: rgba(150, 144, 134, 0.42);
+  box-shadow: none;
+}
+
+#initiative .slot.ghost .line {
+  background: rgba(217, 164, 65, 0.3);
+}
+
+#initiative .line {
+  flex: 1;
+  height: 2px;
+  background: rgba(217, 164, 65, 0.55);
+}
+
+#initiative .slot:first-child .line {
+  visibility: hidden;
+}
+
+#initiative .disc {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--disc);
+  height: var(--disc);
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--side);
+  background: #2a2119;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+#initiative .disc img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+#initiative .letter {
+  display: none;
+  font: 600 16px var(--display);
+  color: #e3d6bf;
+}
+
+#initiative .disc.noface img {
+  display: none;
+}
+
+#initiative .disc.noface .letter {
+  display: block;
+}
+
+/* fading: the far past and the round after */
+#initiative .slot.fade-1 {
+  opacity: 0.55;
+}
+
+#initiative .slot.fade-2 {
+  opacity: 0.25;
+}
+
+#initiative .slot.past .disc {
+  filter: grayscale(1) brightness(0.8);
+}
+
+#initiative .slot.next .disc {
+  filter: brightness(0.85);
+}
+
+#initiative .slot.down .disc,
+#initiative .slot.gone .disc {
+  filter: grayscale(1) brightness(0.55);
+}
+
+/* the fixed frame over the current face, its name under it */
+#initiative .frame {
+  position: absolute;
+  top: 1px;
+  left: 50%;
+  width: calc(var(--disc) + 10px);
+  height: calc(var(--disc) + 10px);
+  transform: translateX(-50%);
+  border-radius: 50%;
+  border: 3px solid var(--gold-pale);
+  box-sizing: border-box;
+  box-shadow:
+    0 0 0 1px rgba(200, 149, 58, 0.7),
+    0 0 16px rgba(242, 194, 90, 0.6);
+  pointer-events: none;
+}
+
+#initiative .who,
+#initiative .slot:not(.now):hover::after {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 600 12px var(--serif);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#initiative .who {
+  top: calc(var(--disc) + 12px);
+  color: var(--gold-pale);
+  text-shadow: 0 1px 3px #000;
+}
+
+/* any other face's name on hover, under it (the slot's face is its right part) */
+#initiative .slot:not(.now):hover {
+  opacity: 1;
+}
+
+#initiative .slot:not(.now):hover::after {
+  content: attr(data-name);
+  top: calc(var(--disc) + 4px);
+  left: calc(100% - var(--disc) / 2);
+  z-index: 2;
+  padding: 1px 7px;
+  border-radius: 6px;
+  color: #e3d6bf;
+  background: rgba(16, 13, 11, 0.95);
+  border: 1px solid rgba(217, 164, 65, 0.35);
+}

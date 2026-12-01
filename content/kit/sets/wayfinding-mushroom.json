@@ -1,0 +1,30 @@
+{
+ "id": "wayfinding-mushroom",
+ "about": "A tall red mushroom with signs nailed to its stalk.",
+ "hides": false,
+ "size": [
+  1.0,
+  1.0
+ ],
+ "parts": [
+  {
+   "model": "kenney-nature-kit/mushroom_redTall.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 8.5
+  },
+  {
+   "model": "kenney-survival-kit/signpost.glb",
+   "at": [
+    0.5,
+    0,
+    0.25
+   ],
+   "scale": 2.6,
+   "turn": -20
+  }
+ ]
+}

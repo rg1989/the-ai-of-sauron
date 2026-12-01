@@ -1,0 +1,24 @@
+{
+ "id": "grave-marker-unfinished",
+ "about": "A grave marker of pale ash wood leaning on the wall, carved with a few square letters and left unfinished.",
+ "size": [
+  0.5,
+  0.35
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/cross-wood.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.15,
+   "lean": 12,
+   "grey": 1,
+   "tint": "#d8ccb4"
+  }
+ ]
+}

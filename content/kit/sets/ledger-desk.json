@@ -1,0 +1,51 @@
+{
+ "id": "ledger-desk",
+ "about": "The headman's desk: a dark cabinet with a big ledger lying open on it beside a candle.",
+ "size": [
+  1.4,
+  0.4
+ ],
+ "blocks": true,
+ "hides": false,
+ "glows": [
+  {
+   "at": [
+    -0.45,
+    1.2,
+    0
+   ],
+   "colour": "#ffb35c",
+   "size": 0.7
+  }
+ ],
+ "parts": [
+  {
+   "model": "props/Cabinet.gltf",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.0,
+   "tint": "#8a7a6a"
+  },
+  {
+   "model": "props/Book_7.gltf",
+   "at": [
+    0.15,
+    1.0,
+    0.0
+   ],
+   "scale": 1.6
+  },
+  {
+   "model": "props/CandleStick.gltf",
+   "at": [
+    -0.45,
+    1.0,
+    0.0
+   ],
+   "scale": 1.0
+  }
+ ]
+}

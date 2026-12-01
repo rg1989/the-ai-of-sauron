@@ -1,0 +1,165 @@
+/* The action panel's economy row (web/js/ui/panel.js), only on my turn in a fight: a green disc for the action, an
+   orange triangle for the bonus action (each hollow once used), the squares left, a blue diamond per spell slot
+   (hollow when spent). What the pointed tile would spend glows. Also the panel's sizes for a small window. */
+
+#turnbar .econ {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 22px;
+  padding-left: 8px;
+  font: 13px var(--serif);
+  color: #d9ccb4;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+#turnbar .econ .title {
+  font: 600 12px var(--display);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-pale);
+}
+
+#turnbar .stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#turnbar .disc {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #8ff09a;
+  background: #3fc65c;
+  box-shadow: 0 0 8px rgba(79, 208, 106, 0.8);
+}
+
+#turnbar .tri {
+  position: relative;
+  width: 16px;
+  height: 14px;
+  background: #f08a3a;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  filter: drop-shadow(0 0 4px rgba(240, 138, 58, 0.8));
+}
+
+#turnbar .disc.used {
+  background: #1a140f;
+  border-color: rgba(143, 240, 154, 0.4);
+  box-shadow: none;
+}
+
+#turnbar .tri.used {
+  background: rgba(240, 138, 58, 0.45);
+  filter: none;
+}
+
+#turnbar .tri.used::after {
+  content: "";
+  position: absolute;
+  inset: 4px 4px 2px;
+  background: #1a140f;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+#turnbar .squares {
+  display: inline-flex;
+  gap: 2px;
+}
+
+#turnbar .squares i {
+  width: 8px;
+  height: 13px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+#turnbar .squares i.spent {
+  background: rgba(255, 255, 255, 0.13);
+}
+
+#turnbar .slotpips {
+  display: inline-flex;
+  gap: 12px;
+}
+
+#turnbar .slv {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#turnbar .slv small {
+  font: 11px var(--serif);
+  color: var(--muted);
+}
+
+#turnbar .dia {
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg);
+  background: #6fa8ff;
+  box-shadow: 0 0 6px rgba(111, 168, 255, 0.8);
+}
+
+#turnbar .dia.spent {
+  background: transparent;
+  border: 1.5px solid rgba(111, 168, 255, 0.5);
+  box-shadow: none;
+}
+
+#turnbar .econ .glow {
+  animation: costglow 0.9s ease-in-out infinite alternate;
+}
+
+#turnbar .disc.glow,
+#turnbar .dia.glow {
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.35),
+    0 0 14px #fff;
+}
+
+@keyframes costglow {
+  to {
+    filter: brightness(1.7) drop-shadow(0 0 6px #fff);
+  }
+}
+
+/* ---- a small window (1280 x 720 and less): smaller tiles and portrait, so the board keeps its room */
+@media (max-height: 820px), (max-width: 1300px) {
+  #turnbar {
+    --tile: 42px;
+    --face: 62px;
+    --end: 78px;
+    grid-template-columns: 112px minmax(0, 1fr) calc(var(--end) + 10px);
+    padding: 8px 10px 6px 8px;
+  }
+
+  #turnbar.calm,
+  #turnbar.theirs {
+    grid-template-columns: 112px minmax(0, 1fr);
+  }
+
+  #turnbar .grp {
+    padding: 0 8px;
+  }
+
+  #turnbar .tiles {
+    gap: 4px;
+  }
+
+  #turnbar .glyph {
+    inset: 6px;
+  }
+
+  #turnbar .econ {
+    gap: 12px;
+  }
+
+  #turnbar .end-label {
+    font-size: 9.5px;
+    letter-spacing: 0.04em;
+  }
+}

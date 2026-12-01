@@ -1,0 +1,33 @@
+{
+ "id": "crystal-violet",
+ "about": "A cluster of violet crystals that glows in the dark.",
+ "size": [
+  0.8,
+  0.8
+ ],
+ "parts": [
+  {
+   "model": "cropots-crystals/crystal_13.glb",
+   "at": [
+    -0.011,
+    -0.0,
+    -0.032
+   ],
+   "scale": 0.14,
+   "tint": "#c3a2ff",
+   "emit": 0.5,
+   "bright": 0.55
+  }
+ ],
+ "glows": [
+  {
+   "at": [
+    0,
+    0.73,
+    0
+   ],
+   "colour": "#b58cff",
+   "size": 1.7
+  }
+ ]
+}

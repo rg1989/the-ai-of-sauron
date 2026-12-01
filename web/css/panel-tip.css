@@ -1,0 +1,86 @@
+/* A tile's card (web/js/ui/panel-tip.js): a dark parchment-edged card above the tile, never off the window. The
+   name, then the cost and kind, the roll, the damage and the maths, the area, the entry's own words, what is
+   left, how to use it, and for a spent one, why. The top edge takes the colour of the entry's kind. */
+
+.panel-tip {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 24;
+  width: max-content;
+  min-width: 220px;
+  max-width: 330px;
+  padding: 9px 13px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(217, 164, 65, 0.65);
+  border-top: 3px solid var(--tint, var(--gold));
+  background: linear-gradient(to bottom, #2a2017, #15100b);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 224, 138, 0.1);
+  font: 13px/1.38 var(--serif);
+  color: #eadfcd;
+  pointer-events: none;
+}
+
+.panel-tip .tip-name {
+  display: block;
+  margin-bottom: 2px;
+  font: 600 15px var(--display);
+  letter-spacing: 0.03em;
+  color: var(--gold-pale);
+}
+
+.panel-tip .tip-cost {
+  font-size: 12px;
+  color: #cdbb9a;
+}
+
+.panel-tip .tip-roll,
+.panel-tip .tip-save,
+.panel-tip .tip-damage {
+  margin-top: 3px;
+  font-weight: 600;
+  color: #fff3d6;
+}
+
+.panel-tip .tip-roll + .tip-save,
+.panel-tip .tip-save + .tip-damage,
+.panel-tip .tip-roll + .tip-damage {
+  margin-top: 0;
+}
+
+.panel-tip .tip-math {
+  font-size: 12px;
+  color: #bfae90;
+}
+
+.panel-tip .tip-area {
+  margin-top: 3px;
+  color: #ffcf9a;
+}
+
+.panel-tip .tip-about {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(217, 164, 65, 0.22);
+  color: #e3d6c0;
+}
+
+.panel-tip .tip-left {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #a9c8ff;
+}
+
+.panel-tip .tip-aim {
+  margin-top: 3px;
+  font: italic 12px var(--serif);
+  color: var(--muted);
+}
+
+.panel-tip .tip-why {
+  margin-top: 5px;
+  font-weight: 600;
+  color: #f2a08e;
+}

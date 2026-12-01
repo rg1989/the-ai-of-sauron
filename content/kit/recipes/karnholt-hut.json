@@ -1,0 +1,24 @@
+{
+ "id": "karnholt-hut",
+ "about": "A gravedigger's hut of dark boards under a low roof of mossy shingles.",
+ "walls": {
+  "piece": "wall-boards",
+  "tall": 1.8,
+  "tint": "#8a847c"
+ },
+ "roof": {
+  "kind": "hip",
+  "piece": "roof-shingle",
+  "pitch": 38,
+  "overhang": 0.3,
+  "tile": 1.8,
+  "tint": "#7c7c76",
+  "max": 3.4
+ },
+ "door": "door-round",
+ "doorTint": "#a39c94",
+ "window": null,
+ "dress": false,
+ "posts": "#2e2219",
+ "chimney": false
+}

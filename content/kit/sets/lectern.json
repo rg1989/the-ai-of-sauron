@@ -1,0 +1,7 @@
+{
+ "id": "lectern",
+ "about": "An empty reading stand: a tall wooden lectern with nothing on it.",
+ "hides": false,
+ "size": [0.6, 0.6],
+ "parts": [{"model": "props/BookStand.gltf", "at": [0, 0, 0]}]
+}

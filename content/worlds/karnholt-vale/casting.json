@@ -1,0 +1,179 @@
+{
+ "style": "Character concept art for a serious, dark gothic horror game: a realistic digital painting, like a production character sheet. A realistic adult human with true-to-life proportions (about seven and a half heads tall) and a realistic, believable face. NOT cartoon, NOT stylized, NOT chibi, NOT anime, no exaggerated features, no big head, no big eyes. Muted, natural colours and worn, real materials. Setting: a remote mountain village in eastern Europe, about the year 1750. Even, clear studio light so that every detail of the figure is easy to read. One figure only, the whole body from the top of the head to the soles of the feet, seen straight from the front, centred, with a margin all round. A plain flat light grey background: no scenery, no floor, no cast shadow, no text, no frame, no other objects. ",
+ "pose": "Pose: a neutral standing A-pose. Both arms are held straight and a little away from the body, with a clear gap between each arm and the body, hands EMPTY and open, fingers relaxed, touching nothing. The legs are a little apart with a clear gap between them, both feet flat on the ground, and both legs are visible: no long skirt, robe, coat or cape hides them. Nothing is held, and nothing floats around the figure.",
+ "figures": {
+  "lord": {
+   "name": "Lord Aurel Varga",
+   "look": "The lord of the castle, a vampire nobleman who looks about forty: tall, lean and pale, with dark hair combed back, a cold, calm, handsome face and tired eyes. He wears a fitted coat of black and deep red brocade that ends at the middle of the thigh, a dark waistcoat, a white neckcloth, black breeches and tall black riding boots, and a signet ring. No cape and no cloak. His mouth is closed: no fangs are shown. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.1
+  },
+  "ilona": {
+   "name": "Ilona Dragan",
+   "look": "The village headman's daughter, a woman of about twenty-five: slim and pale from loss of blood, with long dark-blonde hair in a loose braid, a tired but proud and beautiful face and shadows under her eyes. She wears a white linen blouse, a laced dark green bodice, a wool skirt that ends at the knee, dark stockings and worn leather ankle boots, and a narrow dark ribbon tied round her neck. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "risen-dead": {
+   "name": "the risen dead",
+   "look": "A villager who has risen from his grave, a dead man of about fifty: gaunt, with grey, sunken skin, hollow cheeks, thin grey hair, clouded pale eyes and dirt-stained hands and feet. He wears a torn, earth-stained linen burial shirt that ends at the hip and ragged dark breeches that end below the knee, and he is barefoot. He is frightening and sad, not comic: no exaggerated wounds, no gore. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "tobias": {
+   "name": "Tobias Dragan",
+   "look": "The village headman, a heavy-set man of about fifty-eight with a short grey beard, a stern, tired face and deep lines round his mouth. He wears a dark brown wool coat that ends at the hip, an embroidered dark red waistcoat, a plain iron chain of office round his neck, grey breeches and worn black boots. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "abram": {
+   "name": "Abram Voss",
+   "look": "An old vampire hunter, a lean, weathered man of about sixty-five with white stubble, a deep scar across his left cheek and hard pale eyes. He wears a battered wide-brimmed dark hat, a short scarred leather jerkin over a grey linen shirt with rolled sleeves, a wide belt with two pouches, dark breeches and tall worn boots. Three short sharpened wooden stakes hang in loops at his belt on his left hip. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "emeric": {
+   "name": "Father Emeric",
+   "look": "The village priest, a thin man of about forty-five with hollow, sleepless eyes, dark hair going grey and two days of stubble. He wears a plain black cassock cut short so that it ends at the knee, black breeches and worn black boots, a narrow white band at the collar, and a small wooden cross on a cord on his chest. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "marta": {
+   "name": "Old Marta",
+   "look": "The village gravedigger, a small, wiry woman of about seventy with a weathered brown face, sharp dark eyes and white hair under a dark headscarf tied at the back of her head. She wears a man's patched grey wool coat that ends at the hip, a heavy leather apron that ends at the middle of the thigh, dark trousers tucked into muddy boots, and fingerless wool mitts. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 0.9
+  },
+  "pell": {
+   "name": "Pell",
+   "look": "The village bell-ringer, a thin man of about thirty with a long neck, large restless eyes, lank pale hair and a nervous half smile. He wears a brown coat that is too short for him and ends at the hip, a frayed grey scarf, patched breeches, mismatched stockings and worn shoes. One large iron key hangs on a cord at his belt. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "dorka": {
+   "name": "Dorka",
+   "look": "The innkeeper, a strong, broad-shouldered woman of about thirty-five with warm brown hair pinned up, flushed cheeks and a direct, good-humoured look. She wears a rust-red wool bodice over a cream blouse with the sleeves rolled to the elbow, a dark skirt that ends at the knee, a short linen apron, grey stockings and sturdy shoes. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "sabine": {
+   "name": "Lady Sabine",
+   "look": "A noblewoman on her travels, a beautiful and very pale woman of about thirty with long black hair worn loose, dark red lips and calm, amused eyes. She wears a fitted riding coat of dark crimson velvet with black braid that ends at the middle of the thigh, white lace at her throat and cuffs, black breeches, tall black boots, and a black ribbon choker with one small ruby. Her mouth is closed: no fangs are shown. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.0
+  },
+  "luca": {
+   "name": "Captain Luca Brandt",
+   "look": "A young captain of the border guard, a tall, square-jawed man of about twenty-eight with short brown hair, a clean-shaven, earnest face and a straight back. He wears a dark blue uniform coat with brass buttons and white facings that ends at the hip, a white cross-belt, pale grey breeches and black boots to the knee. ",
+   "rig": "biped",
+   "clips": [
+    "idle",
+    "walk",
+    "slash"
+   ],
+   "size": "medium",
+   "tall": 1.05
+  },
+  "wolf": {
+   "name": "the grey wolf",
+   "face": [0.01, 0.17, 0.31, 0.2333],
+   "look": "A large grey mountain wolf, lean and scarred, seen from the side, standing on all four legs with its legs clearly apart, head level, mouth closed, tail down and clear of the legs. ",
+   "rig": "quadruped",
+   "clips": [
+    "walk"
+   ],
+   "size": "medium",
+   "tall": 1.0,
+   "style": "Creature concept art for a serious, dark gothic horror game: a realistic digital painting, like a production creature sheet. A real animal with true-to-life anatomy and proportions. NOT cartoon, NOT stylized, NOT anime, no exaggerated features. Muted, natural colours. Even, clear studio light so that every detail of the animal is easy to read. One animal only, the whole body from the nose to the tip of the tail and down to the paws, seen straight from the side, centred, with a margin all round. A plain flat light grey background: no scenery, no floor, no cast shadow, no text, no frame, no other objects. ",
+   "pose": "Pose: a neutral standing pose for rigging: all four legs straight and clearly apart, every paw flat on the ground and visible, the tail hanging clear of the legs and the body, the mouth closed. Nothing is held, and nothing floats around the animal."
+  }
+ },
+ "variants": {
+  "risen-pale": {
+   "of": "risen-dead",
+   "name": "the pale dead",
+   "tall": 0.92,
+   "tint": "#d4e0ee"
+  },
+  "grave-brute": {
+   "of": "risen-dead",
+   "name": "the grave brute",
+   "tall": 1.3,
+   "tint": "#806a56"
+  },
+  "pack-leader": {
+   "of": "wolf",
+   "name": "the pack leader",
+   "tall": 1.25,
+   "tint": "#8a8690",
+   "size": "medium"
+  }
+ },
+ "props": {
+  "ash-stake": {
+   "name": "ash stake",
+   "prompt": "a short sharpened wooden stake of pale ash wood, hand-carved, single object, plain background",
+   "length": 0.3
+  },
+  "hand-mirror": {
+   "name": "hand mirror",
+   "prompt": "a small silver hand mirror with an oval glass and a plain handle, tarnished, single object, plain background",
+   "length": 0.2
+  }
+ }
+}

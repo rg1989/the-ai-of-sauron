@@ -1,0 +1,355 @@
+/* What comes and goes over the board: the roll card, the cutscene's title card and letterbox bars, toasts, the
+   small confirm at the pointer, and the one "Click to start the sound" button. */
+
+/* ---- the roll card: a sheet of parchment at the right side of the screen, the verdict stamped on; off the middle,
+   where the camera frames the blow it tells (play-1: the card covered Nib, Roman and Nina while the hit played) */
+#rollcard {
+  position: absolute;
+  right: calc(var(--gutter) + 12px);
+  top: 46%;
+  transform: translateY(-50%);
+  /* one width, empty or full: the place the fight's camera keeps for it (ui/free-area.js) */
+  width: max(250px, min(360px, 42vw));
+  padding: 18px 24px 16px;
+  border-radius: 4px;
+  text-align: center;
+  color: #3a2714;
+  background: linear-gradient(
+      180deg,
+      rgba(90, 60, 25, 0.35),
+      transparent 14px,
+      transparent calc(100% - 14px),
+      rgba(90, 60, 25, 0.35)
+    ),
+    radial-gradient(ellipse at 50% 0%, rgba(255, 251, 236, 0.9), transparent 62%),
+    linear-gradient(180deg, #f6e8c4, #ead6a6);
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.6),
+    inset 0 0 26px rgba(140, 100, 50, 0.28);
+  animation: card-open 0.25s ease-out both;
+  pointer-events: none;
+  z-index: 6;
+}
+
+@keyframes card-open {
+  from {
+    clip-path: inset(44% -40px 44% -40px);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: inset(-40px);
+    opacity: 1;
+  }
+}
+
+#rollcard .rc-title {
+  font: 600 16px var(--display);
+  letter-spacing: 0.05em;
+}
+
+#rollcard .rc-math {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font: 20px var(--serif);
+  color: #7a5f3c;
+}
+
+#rollcard .die {
+  width: 46px;
+  height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 700 21px var(--display);
+  color: #fff3d4;
+  background: linear-gradient(145deg, #c88d2e, #7a4e14);
+  clip-path: polygon(50% 0, 96% 25%, 96% 75%, 50% 100%, 4% 75%, 4% 25%);
+}
+
+#rollcard .total {
+  font: 700 30px var(--display);
+  color: #3a2714;
+}
+
+#rollcard .verdict {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 18px 3px;
+  border: 3px double currentColor;
+  border-radius: 7px;
+  font: 700 19px var(--display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transform: rotate(-4deg);
+  animation: seal 0.24s 0.15s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+
+#rollcard .verdict.good {
+  color: #2f6b2a;
+}
+
+#rollcard .verdict.bad {
+  color: #9c2a1c;
+}
+
+#rollcard .verdict.crit {
+  color: #6b4300;
+  background: radial-gradient(ellipse at 50% 40%, #fff0bd, #ecc660);
+}
+
+#rollcard .damage {
+  margin-top: 8px;
+  font: 600 17px var(--serif);
+  color: #9c2a1c;
+}
+
+@keyframes seal {
+  from {
+    opacity: 0;
+    transform: rotate(-4deg) scale(1.9);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-4deg) scale(1);
+  }
+}
+
+/* ---- the cutscene: the title card with its backdrop, then letterbox bars over the board */
+#titlecard {
+  position: fixed;
+  inset: 0;
+  z-index: 9;
+  background: #000;
+  animation: fade-in 0.5s ease both;
+}
+
+#titlecard.out {
+  animation: fade-out 0.5s ease both;
+}
+
+#titlecard .tc-back {
+  position: absolute;
+  inset: -3%;
+  background: #0b0908 center / cover no-repeat;
+  animation: drift 9s ease-out both;
+}
+
+#titlecard .tc-title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14%;
+  text-align: center;
+  font: 600 clamp(28px, 3.2vw, 52px) var(--display);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  text-shadow:
+    0 3px 20px #000,
+    0 0 4px #000;
+}
+
+@keyframes drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06) translate(-1%, -1%);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+#cutscene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#cutscene .bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0;
+  background: #000;
+  transition: height 0.7s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#cutscene .bar.top {
+  top: 0;
+}
+
+#cutscene .bar.bottom {
+  bottom: 0;
+}
+
+body.cine #cutscene .bar {
+  height: 9vh;
+}
+
+#cutscene .cs-title {
+  font: 600 15px var(--display);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+body.cine #top,
+body.cine #party {
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+/* ---- toasts, at the pointer or at the top */
+#toasts {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.toast {
+  position: absolute;
+  max-width: 340px;
+  padding: 7px 14px;
+  border-radius: 10px;
+  font: 14px var(--sans);
+  color: #ffe4dc;
+  background: rgba(64, 20, 15, 0.92);
+  border: 1px solid rgba(224, 106, 90, 0.6);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  transform: translate(-50%, calc(-100% - 14px));
+  animation: fade-in 0.15s ease both;
+  white-space: normal;
+}
+
+.toast.top {
+  top: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.toast.calm {
+  color: #f3e7d0;
+  background: rgba(16, 13, 11, 0.92);
+  border-color: var(--line);
+}
+
+.toast.out {
+  animation: fade-out 0.3s ease both;
+}
+
+/* ---- the confirm at the pointer */
+#confirm {
+  position: fixed;
+  z-index: 21;
+  width: 300px;
+  padding: 14px 16px 12px;
+  border-radius: 12px;
+  background: rgba(16, 13, 11, 0.95);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  font: 15px/1.4 var(--serif);
+}
+
+#confirm .buttons {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+#confirm .buttons .gold {
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+/* ---- the one sound button: at the top right, under the corner's buttons (Sound among them), clear of the turn bar
+   and its Send at the foot of the screen (it covered Send at 1024x768: docs/notes/loose-ends.md piece 4e) */
+#soundGate {
+  position: fixed;
+  right: var(--gutter);
+  top: calc(var(--gutter) + 44px + 12px);
+  z-index: 22;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: 1px solid var(--gold-bright);
+  background: rgba(16, 13, 11, 0.92);
+  color: var(--gold-pale);
+  font: 600 14px var(--display);
+  letter-spacing: 0.06em;
+  box-shadow: 0 0 22px rgba(242, 194, 90, 0.35);
+}
+
+/* ---- the cover over a lost connection (ui/offline.js): over everything, the board dimmed behind */
+#offline {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 3, 2, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+#offline[hidden] {
+  display: none;
+}
+
+#offline .offline-box {
+  width: min(440px, calc(100vw - 48px));
+  padding: 28px 30px 24px;
+  border: 1px solid var(--line, #c9a24a66);
+  border-radius: 16px;
+  background: rgba(18, 13, 9, 0.94);
+  box-shadow: 0 10px 40px #000c;
+  text-align: center;
+}
+
+#offline h2 {
+  margin: 10px 0 6px;
+  font: 600 24px var(--display);
+  letter-spacing: 0.08em;
+  color: var(--gold-bright, #e8c46a);
+}
+
+#offline p {
+  margin: 0 0 18px;
+  color: var(--muted, #cbbfa6);
+  font: 16px/1.45 var(--serif);
+}
+
+#offline .offline-spin {
+  width: 34px;
+  height: 34px;
+  margin: 0 auto;
+  border: 3px solid rgba(232, 196, 106, 0.25);
+  border-top-color: var(--gold-bright, #e8c46a);
+  border-radius: 50%;
+  animation: offline-spin 1s linear infinite;
+}
+
+@keyframes offline-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

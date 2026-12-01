@@ -1,0 +1,159 @@
+/* The cinematic cutscene (web/js/ui/cutscene.js; owner, 2026-11-22): the scene's painting over the whole screen for
+   the whole scene, drifting slowly (a slow push in and pan), a second still cross-fading over the first; a warm light
+   that breathes and flickers like candles and lamps; a vignette; the speaker's painted face sliding in at a side
+   with their name. Only the subtitles and Skip stay over it (body.cine-full); the letterbox bars frame it. */
+
+#titlecard {
+  z-index: 9;
+  overflow: hidden;
+}
+
+#titlecard .tc-back {
+  inset: -6%;
+  opacity: 0;
+  transition: opacity 1.4s ease;
+  animation: none;
+}
+
+#titlecard .tc-back.on {
+  opacity: 1;
+  animation: cine-drift 34s ease-in-out infinite alternate;
+}
+
+@keyframes cine-drift {
+  0% {
+    transform: scale(1.02) translate(1.5%, 1%);
+  }
+  100% {
+    transform: scale(1.12) translate(-2%, -1.5%);
+  }
+}
+
+/* the light of the scene: warm, breathing, flickering a little; and the edges darker */
+#titlecard .tc-light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(60% 50% at 35% 60%, rgba(255, 170, 80, 0.16), transparent 70%),
+    radial-gradient(120% 90% at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.6));
+  mix-blend-mode: screen;
+  animation: cine-flicker 3.7s infinite;
+}
+
+#titlecard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 50%, rgba(0, 0, 0, 0.65));
+}
+
+@keyframes cine-flicker {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  12% {
+    opacity: 1;
+  }
+  19% {
+    opacity: 0.78;
+  }
+  33% {
+    opacity: 0.95;
+  }
+  47% {
+    opacity: 0.82;
+  }
+  61% {
+    opacity: 1;
+  }
+  74% {
+    opacity: 0.88;
+  }
+}
+
+#titlecard .tc-title {
+  z-index: 2;
+  transition: opacity 1.2s ease;
+}
+
+#titlecard .tc-title.gone {
+  opacity: 0;
+}
+
+/* the speaker: their painted face in the bronze ring, sliding in at the left or the right */
+#titlecard .tc-speaker {
+  position: absolute;
+  z-index: 2;
+  left: 6%;
+  bottom: 30%;
+  width: clamp(150px, 15vw, 240px);
+  opacity: 0;
+  transform: translateX(-60px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  pointer-events: none;
+}
+
+#titlecard .tc-speaker.right {
+  left: auto;
+  right: 6%;
+  transform: translateX(60px);
+}
+
+#titlecard .tc-speaker.on {
+  opacity: 1;
+  transform: none;
+}
+
+#titlecard .tc-speaker img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid rgba(217, 164, 65, 0.9);
+  box-shadow:
+    0 0 0 4px #120d09,
+    0 10px 30px rgba(0, 0, 0, 0.8),
+    0 0 26px rgba(242, 194, 90, 0.25);
+}
+
+#titlecard .tc-name {
+  margin-top: 10px;
+  text-align: center;
+  font: 600 clamp(14px, 1.1vw, 19px) var(--display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-bright, #e8c46a);
+  text-shadow: 0 2px 8px #000;
+}
+
+/* over the painting only the subtitles and Skip: the controls wait */
+body.cine-full #deck {
+  z-index: 10;
+}
+
+body.cine-full #composer,
+body.cine-full #composerNote,
+body.cine-full #panelbox,
+body.cine-full #replies,
+body.cine-full #heroCard,
+body.cine-full #minimap,
+body.cine-full #party,
+body.cine-full #initiative {
+  visibility: hidden;
+}
+
+/* the words over a bright painting stay easy to read: a soft dark pool behind them */
+body.cine-full #subtitle {
+  padding: 18px 60px 14px;
+  background: radial-gradient(
+    ellipse 70% 75% at center,
+    rgba(5, 4, 3, 0.66),
+    rgba(5, 4, 3, 0.38) 55%,
+    transparent 100%
+  );
+}

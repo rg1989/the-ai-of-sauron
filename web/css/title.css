@@ -1,0 +1,234 @@
+/* The title and the menu backdrop (docs/SPEC.md 5b), as the old game "The AI of Sauron" had them (its
+   web/css/menu/common.css and title.css): the old title pictures behind the menu screens and the party screen, two
+   layers that crossfade with a slow drift, sharp on the title and soft elsewhere (ui/menu-art.js), a shade that
+   keeps the words readable, the embers rising over it (ui/embers.js); the brand with its kicker, gold title,
+   ornament and tag; the title's entries at the left with a gold diamond on the marked one. */
+
+#menubg {
+  position: fixed;
+  inset: 0;
+  z-index: 3; /* over the board's plate layer (2), under the lobby (10) and the menus (12) */
+  overflow: hidden;
+  background: #07060a;
+}
+
+body[data-view="play"] #menubg {
+  display: none;
+}
+
+#menubg .kb {
+  position: absolute;
+  inset: -4%;
+  background: center / cover no-repeat;
+  opacity: 0;
+  transition:
+    opacity 1.4s ease,
+    filter 1.2s ease;
+  animation: drift 48s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+#menubg .kb.show {
+  opacity: 1;
+}
+
+#menubg.soft .kb {
+  filter: blur(2px) saturate(0.9) brightness(0.75); /* the painting shows behind the cards (owner, 2026-11-22) */
+}
+
+@keyframes drift {
+  from {
+    transform: scale(1.04) translate(0, 0);
+  }
+  to {
+    transform: scale(1.13) translate(-2.2%, -1.2%);
+  }
+}
+
+#menubg .shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 70% 40%, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, 0.55) 100%),
+    linear-gradient(90deg, rgba(6, 5, 8, 0.86) 0%, rgba(6, 5, 8, 0.55) 30%, rgba(6, 5, 8, 0) 58%),
+    linear-gradient(0deg, rgba(6, 5, 8, 0.8) 0%, rgba(6, 5, 8, 0) 35%);
+}
+
+#menubg.soft .shade {
+  background: radial-gradient(120% 100% at 50% 30%, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.7));
+}
+
+#embers {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* The title and the guest's waiting screen: the brand and the entries at the left, over the dark side. */
+#titleScreen,
+#waitingScreen {
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: clamp(12px, 7vw, 120px);
+}
+
+.brand {
+  margin-bottom: clamp(10px, 3vh, 36px);
+}
+
+.brand .kicker {
+  opacity: 0.9;
+  font: 600 12px var(--display);
+  letter-spacing: 0.32em;
+}
+
+.brand h1 {
+  font: 700 clamp(46px, 6.4vw, 92px) / 0.95 var(--display);
+  margin: 12px 0 0;
+  letter-spacing: 0.04em;
+  background: linear-gradient(180deg, #fff4d6 0%, #f2c879 38%, #b07a26 62%, #f6dc94 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 30px rgba(217, 164, 65, 0.22));
+}
+
+.brand h1 small {
+  display: block;
+  font-size: 0.34em;
+  letter-spacing: 0.42em;
+  margin-bottom: 0.3em;
+}
+
+.brand .ornament {
+  display: block;
+  width: 220px;
+  height: 12px;
+  margin: 10px 0 0;
+  opacity: 0.8;
+  background: linear-gradient(90deg, transparent, var(--gold) 30%, var(--gold) 70%, transparent) center / 100%
+    1px no-repeat;
+}
+
+.brand .ornament::after {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  margin: auto;
+  transform: translateY(1.5px) rotate(45deg);
+  background: var(--gold);
+  box-shadow: 0 0 8px var(--gold);
+}
+
+.brand .tag {
+  display: inline-block;
+  margin: 14px 0 0;
+  padding: 0;
+  white-space: normal; /* not the hero windows' .tag (heroes.css): it cut the line at 1100 px */
+  text-transform: none;
+  font: italic 600 23px / 1.35 var(--serif);
+  letter-spacing: 0.015em;
+  max-width: 560px;
+  background: linear-gradient(90deg, #f8dc98 0%, #efa24e 55%, #d8612e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 16px rgba(239, 130, 60, 0.3));
+}
+
+/* The title's entries: no boxes, a gold diamond and an underline on the marked one (the old game's .mm). */
+#titleMenu {
+  gap: 4px;
+  width: auto;
+}
+
+#titleMenu .mm {
+  position: relative;
+  padding: 10px 10px 10px 34px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  backdrop-filter: none;
+  cursor: pointer;
+}
+
+#titleMenu .mm b {
+  font: 600 clamp(22px, 2.2vw, 30px) var(--display);
+  letter-spacing: 0.08em;
+  color: #eadfca;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+  transition:
+    color 0.2s,
+    text-shadow 0.2s,
+    transform 0.25s;
+}
+
+#titleMenu .mm small {
+  font: italic 15px var(--serif);
+  color: #b3a48c;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95);
+  transition: color 0.2s;
+}
+
+#titleMenu .mm::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 24px;
+  width: 10px;
+  height: 10px;
+  transform: rotate(45deg) scale(0);
+  background: var(--gold-bright);
+  box-shadow: 0 0 12px var(--gold-bright);
+  transition: transform 0.25s;
+}
+
+#titleMenu .mm::after {
+  content: "";
+  position: absolute;
+  left: 34px;
+  bottom: 4px;
+  height: 1px;
+  width: 0;
+  background: linear-gradient(90deg, var(--gold-bright), transparent);
+  transition: width 0.35s;
+}
+
+#titleMenu .mm:hover,
+#titleMenu .mm.on {
+  background: none;
+}
+
+#titleMenu .mm:hover b,
+#titleMenu .mm.on b {
+  color: var(--gold-pale);
+  text-shadow: 0 0 18px rgba(242, 200, 121, 0.55);
+  transform: translateX(4px);
+}
+
+#titleMenu .mm:hover small,
+#titleMenu .mm.on small {
+  color: #d8c6a6;
+}
+
+#titleMenu .mm:hover::before,
+#titleMenu .mm.on::before {
+  transform: rotate(45deg) scale(1);
+}
+
+#titleMenu .mm:hover::after,
+#titleMenu .mm.on::after {
+  width: 70%;
+}
+
+#titleScreen .menu-foot {
+  position: absolute;
+  left: clamp(12px, 7vw, 120px);
+  bottom: 22px;
+  color: #8f826c;
+  letter-spacing: 0.04em;
+}

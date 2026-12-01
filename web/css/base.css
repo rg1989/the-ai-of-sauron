@@ -1,0 +1,192 @@
+/* The page basics: the palette and type of the old game (dark glass with gold), the board behind everything,
+   the glass panel and the buttons every part of the screen uses. */
+
+:root {
+  --bg: #14110f;
+  --ink: #0b0908;
+  --panel: rgba(16, 13, 11, 0.78);
+  --panel-solid: #1f1a16;
+  --line: rgba(217, 164, 65, 0.28);
+  --line-strong: rgba(242, 194, 90, 0.7);
+  --text: #eadfcd;
+  --muted: #a8998a;
+  --gold: #d9a441;
+  --gold-bright: #f2c25a;
+  --gold-pale: #ffe08a;
+  --good: #7fbf6a;
+  --bad: #e06a5a;
+  --foe: #d65a4a;
+  --friend: #7fc8d6;
+  --hero: #f2c25a;
+  --player: #9cc3ff;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --display: "Cinzel", "Trajan Pro", var(--serif);
+  --sans: -apple-system, system-ui, sans-serif;
+  --gutter: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--text);
+  font: 16px/1.45 var(--serif);
+  user-select: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#board {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  z-index: 0;
+  outline: none;
+}
+
+/* The board shows only on the play screen: behind the title, the stories or the lobby it is hidden (the host's title
+   over a game in play keeps the board running behind it, ui/views.js). */
+body:not([data-view="play"]) #board {
+  visibility: hidden;
+}
+
+/* The board's name plates (web/js/board/figures/labels.js, its own layer) go with it: they showed over the title. */
+body:not([data-view="play"]) .fig-layer {
+  visibility: hidden;
+}
+
+/* So do the chat bubbles (web/js/board/figures/bubbles.js): a townsperson's line showed over the host's title. */
+body:not([data-view="play"]) .fig-bubbles {
+  visibility: hidden;
+}
+
+#vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 58%, rgba(0, 0, 0, 0.5) 100%),
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.4) 0,
+      transparent 13%,
+      transparent 66%,
+      rgba(0, 0, 0, 0.7) 100%
+    );
+}
+
+.glass {
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  border-radius: 14px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button.gold {
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--gold-bright);
+  background: linear-gradient(180deg, #e7b955, #b8862f);
+  color: #1a1208;
+  font: 600 15px var(--display);
+  letter-spacing: 0.06em;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+button.gold:hover {
+  background: linear-gradient(180deg, #f5cc6c, #c8953a);
+}
+
+button.gold:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+button.plain {
+  padding: 6px 14px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: rgba(40, 32, 24, 0.7);
+  font-size: 14px;
+}
+
+button.plain:hover {
+  border-color: var(--line-strong);
+}
+
+button.icon {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+  transition:
+    border-color 0.15s,
+    background 0.15s,
+    transform 0.1s;
+}
+
+button.icon:hover {
+  border-color: var(--gold);
+  background: rgba(40, 32, 24, 0.92);
+}
+
+button.icon:active {
+  transform: scale(0.94);
+}
+
+button.icon.sm {
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+}
+
+button.icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.side-hero {
+  --side: var(--hero);
+}
+.side-foe {
+  --side: var(--foe);
+}
+.side-friend {
+  --side: var(--friend);
+}
+.side-neutral {
+  --side: #cfc3ae;
+}

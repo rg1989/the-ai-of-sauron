@@ -1,0 +1,23 @@
+{
+ "id": "coffin-waiting",
+ "about": "A new coffin of planed boards on two trestles, finished and empty, with no name on it yet.",
+ "size": [
+  0.8,
+  1.4
+ ],
+ "blocks": true,
+ "hides": false,
+ "parts": [
+  {
+   "model": "kenney-graveyard-kit/coffin.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "scale": 1.7,
+   "grey": 1,
+   "tint": "#5e5248"
+  }
+ ]
+}

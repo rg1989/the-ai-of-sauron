@@ -1,0 +1,433 @@
+{
+ "pie": {
+  "name": "pie",
+  "worlds": ["dappled-downs"],
+  "icon": "purse",
+  "words": ["pie", "pies", "berry pie"],
+  "slot": "hand",
+  "use": "food",
+  "skin": "pie-berry",
+  "stats": {},
+  "about": "One of Maple Crumbsworth's stolen pies: golden crust, berries, still warm."
+ },
+ "gooseberry-pie": {
+  "name": "gooseberry pie",
+  "worlds": ["dappled-downs"],
+  "icon": "purse",
+  "words": ["gooseberry pie", "gooseberry pies", "pie"],
+  "slot": "hand",
+  "use": "food",
+  "skin": "pie-gooseberry",
+  "stats": {},
+  "about": "Maple's emergency gooseberry pie, second only to the Grand Pie."
+ },
+ "shiny-button": {
+  "name": "shiny button",
+  "worlds": ["dappled-downs"],
+  "icon": "purse",
+  "words": ["button", "buttons", "shiny button"],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "button-brass",
+  "stats": {},
+  "about": "A shiny Bloomfest button: the Mayor hands them out by the pocketful."
+ },
+ "bottle-cap-crown": {
+  "name": "bottle-cap crown",
+  "worlds": ["dappled-downs"],
+  "icon": "it-circlet",
+  "words": ["crown", "crowns", "bottle-cap crown"],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "crown-cap",
+  "stats": {},
+  "about": "Snikk's crown: one big bottle cap, polished by the inside of a jelly cube."
+ },
+ "lift-crank": {
+  "name": "lift crank",
+  "worlds": ["dappled-downs"],
+  "icon": "purse",
+  "words": ["crank", "cranks", "lift crank"],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "crank-iron",
+  "stats": {},
+  "about": "The iron crank of the lift to Snoozeberry Peak, spotless after a morning inside the Wobbler."
+ },
+ "quarterstaff": {
+  "name": "quarterstaff",
+  "icon": "it-staff",
+  "words": ["staff", "quarterstaff"],
+  "slot": "hand",
+  "use": "staff",
+  "skin": "staff-wizard",
+  "stats": {
+   "damage": "1d6",
+   "type": "bludgeoning",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["versatile"],
+   "mastery": "topple",
+   "weight": 4,
+   "versatile": "1d8"
+  }
+ },
+ "dagger": {
+  "name": "dagger",
+  "icon": "it-dagger",
+  "words": ["dagger", "daggers", "knife"],
+  "slot": "hand",
+  "use": "dagger",
+  "skin": "dagger-steel",
+  "stats": {
+   "damage": "1d4",
+   "type": "piercing",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["finesse", "light", "thrown"],
+   "mastery": "nick",
+   "weight": 1,
+   "range": [4, 12]
+  }
+ },
+ "shortsword": {
+  "name": "shortsword",
+  "icon": "sword",
+  "words": ["shortsword", "sword", "blade"],
+  "slot": "hand",
+  "use": "blade",
+  "skin": "shortsword-rogue",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "cat": "martial",
+   "kind": "melee",
+   "props": ["finesse", "light"],
+   "mastery": "vex",
+   "weight": 2
+  }
+ },
+ "longsword": {
+  "name": "longsword",
+  "icon": "sword",
+  "words": ["longsword", "sword", "blade"],
+  "slot": "hand",
+  "use": "blade",
+  "skin": "longsword-paladin",
+  "stats": {
+   "damage": "1d8",
+   "type": "slashing",
+   "cat": "martial",
+   "kind": "melee",
+   "props": ["versatile"],
+   "mastery": "sap",
+   "weight": 3,
+   "versatile": "1d10"
+  }
+ },
+ "greatsword": {
+  "name": "greatsword",
+  "icon": "sword",
+  "words": ["greatsword", "sword", "blade"],
+  "slot": "hand",
+  "use": "blade",
+  "skin": "greatsword-fighter",
+  "stats": {
+   "damage": "2d6",
+   "type": "slashing",
+   "cat": "martial",
+   "kind": "melee",
+   "props": ["heavy", "two-handed"],
+   "mastery": "graze",
+   "weight": 6
+  }
+ },
+ "scimitar": {
+  "name": "scimitar",
+  "icon": "sword",
+  "words": ["scimitar", "sword", "blade"],
+  "slot": "hand",
+  "use": "blade",
+  "skin": "scimitar-ranger",
+  "stats": {
+   "damage": "1d6",
+   "type": "slashing",
+   "cat": "martial",
+   "kind": "melee",
+   "props": ["finesse", "light"],
+   "mastery": "nick",
+   "weight": 3
+  }
+ },
+ "mace": {
+  "name": "mace",
+  "icon": "it-mace",
+  "words": ["mace"],
+  "slot": "hand",
+  "use": "axe",
+  "skin": "mace-cleric",
+  "stats": {
+   "damage": "1d6",
+   "type": "bludgeoning",
+   "cat": "simple",
+   "kind": "melee",
+   "props": [],
+   "mastery": "sap",
+   "weight": 4
+  }
+ },
+ "flail": {
+  "name": "flail",
+  "icon": "it-mace",
+  "words": ["flail"],
+  "slot": "hand",
+  "use": "axe",
+  "skin": "flail-fighter",
+  "stats": {
+   "damage": "1d8",
+   "type": "bludgeoning",
+   "cat": "martial",
+   "kind": "melee",
+   "props": [],
+   "mastery": "sap",
+   "weight": 2
+  }
+ },
+ "greataxe": {
+  "name": "greataxe",
+  "icon": "it-axe",
+  "words": ["greataxe", "great axe", "axe"],
+  "slot": "hand",
+  "use": "axe",
+  "skin": "greataxe-barbarian",
+  "stats": {
+   "damage": "1d12",
+   "type": "slashing",
+   "cat": "martial",
+   "kind": "melee",
+   "props": ["heavy", "two-handed"],
+   "mastery": "cleave",
+   "weight": 7
+  }
+ },
+ "handaxe": {
+  "name": "handaxe",
+  "icon": "it-axe",
+  "words": ["handaxe", "handaxes", "hand axe", "hatchet", "axe"],
+  "slot": "hand",
+  "use": "axe",
+  "skin": "handaxe-hatchet",
+  "stats": {
+   "damage": "1d6",
+   "type": "slashing",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["light", "thrown"],
+   "mastery": "vex",
+   "weight": 2,
+   "range": [4, 12]
+  }
+ },
+ "spear": {
+  "name": "spear",
+  "icon": "it-staff",
+  "words": ["spear"],
+  "slot": "hand",
+  "use": "spear",
+  "skin": "spear-leaf",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["thrown", "versatile"],
+   "mastery": "sap",
+   "weight": 3,
+   "versatile": "1d8",
+   "range": [4, 12]
+  }
+ },
+ "javelin": {
+  "name": "javelin",
+  "icon": "it-staff",
+  "words": ["javelin", "javelins"],
+  "slot": "hand",
+  "use": "thrown",
+  "skin": "javelin-light",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["thrown"],
+   "mastery": "slow",
+   "weight": 2,
+   "range": [6, 24]
+  }
+ },
+ "shortbow": {
+  "name": "shortbow",
+  "icon": "bow",
+  "words": ["shortbow", "bow"],
+  "slot": "hand",
+  "use": "bow",
+  "skin": "shortbow-rogue",
+  "stats": {
+   "damage": "1d6",
+   "type": "piercing",
+   "cat": "simple",
+   "kind": "ranged",
+   "ammo": "arrow",
+   "props": ["ammunition", "two-handed"],
+   "mastery": "vex",
+   "weight": 2,
+   "range": [16, 64]
+  }
+ },
+ "longbow": {
+  "name": "longbow",
+  "icon": "bow",
+  "words": ["longbow", "bow"],
+  "slot": "hand",
+  "use": "bow",
+  "skin": "longbow-ranger",
+  "stats": {
+   "damage": "1d8",
+   "type": "piercing",
+   "cat": "martial",
+   "kind": "ranged",
+   "ammo": "arrow",
+   "props": ["ammunition", "heavy", "two-handed"],
+   "mastery": "slow",
+   "weight": 2,
+   "range": [30, 120]
+  }
+ },
+ "arrow": {
+  "name": "arrow",
+  "icon": "bow",
+  "words": ["arrow", "arrows"],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "arrow-wood",
+  "stats": {"weight": 0.05},
+  "about": "Ammunition for a bow: each shot spends one; after a fight half of those shot are found again."
+ },
+ "leather-armor": {
+  "name": "leather armor",
+  "icon": "it-leather",
+  "words": ["leather armor", "leather armour"],
+  "slot": "body",
+  "use": "armor",
+  "skin": "on-model",
+  "shows": ["leather"],
+  "stats": {"ac": 11, "cat": "light", "weight": 10}
+ },
+ "studded-leather-armor": {
+  "name": "studded leather armor",
+  "icon": "it-leather",
+  "words": ["studded leather armor", "studded leather"],
+  "slot": "body",
+  "use": "armor",
+  "skin": "on-model",
+  "shows": ["leather"],
+  "stats": {"ac": 12, "cat": "light", "weight": 13}
+ },
+ "chain-shirt": {
+  "name": "chain shirt",
+  "icon": "it-plate",
+  "words": ["chain shirt", "mail shirt"],
+  "slot": "body",
+  "use": "armor",
+  "skin": "on-model",
+  "shows": ["chain", "mail"],
+  "stats": {"ac": 13, "cat": "medium", "weight": 20}
+ },
+ "chain-mail": {
+  "name": "chain mail",
+  "icon": "it-plate",
+  "words": ["chain mail", "mail"],
+  "slot": "body",
+  "use": "armor",
+  "skin": "on-model",
+  "shows": ["chain mail"],
+  "stats": {"ac": 16, "cat": "heavy", "weight": 55, "str": 13, "stealth": "disadvantage"}
+ },
+ "shield": {
+  "name": "shield",
+  "icon": "it-shield",
+  "words": ["shield"],
+  "slot": "hand",
+  "use": "shield",
+  "skin": "shield-paladin",
+  "stats": {"ac": 2, "cat": "shield", "weight": 6}
+ },
+ "ash-stake": {
+  "name": "ash stake",
+  "worlds": ["karnholt-vale"],
+  "icon": "it-staff",
+  "words": [
+   "ash stake",
+   "stake",
+   "wooden stake"
+  ],
+  "slot": "hand",
+  "use": "dagger",
+  "skin": "ash-stake",
+  "stats": {
+   "damage": "1d4",
+   "type": "piercing",
+   "cat": "simple",
+   "kind": "melee",
+   "props": ["finesse", "light"],
+   "mastery": "nick",
+   "weight": 1
+  },
+  "about": "A stake of pale ash wood as long as a forearm, sharpened to a hard point and hardened in the fire: the old way to keep the dead in the ground."
+ },
+ "holy-water": {
+  "name": "holy water",
+  "worlds": ["karnholt-vale"],
+  "icon": "potion",
+  "words": [
+   "holy water",
+   "flask of holy water",
+   "flask"
+  ],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "holy-water-flask",
+  "stats": {"thrown_at": {"tags": ["fiend", "undead"], "damage": "2d8", "type": "radiant", "range": 4}},
+  "about": "A small stoppered flask of water blessed at Karnholt's altar. It burns what the dark has made."
+ },
+ "hand-mirror": {
+  "name": "hand mirror",
+  "worlds": ["karnholt-vale"],
+  "icon": "it-amulet",
+  "words": [
+   "hand mirror",
+   "silver mirror",
+   "mirror"
+  ],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "hand-mirror",
+  "stats": {},
+  "about": "Dorka's mother's silver hand mirror, tarnished at the rim. A mirror tells the truth about a face: some faces it does not show at all."
+ },
+ "crypt-key": {
+  "name": "crypt key",
+  "worlds": ["karnholt-vale"],
+  "icon": "purse",
+  "words": [
+   "crypt key",
+   "iron key",
+   "key"
+  ],
+  "slot": "hand",
+  "use": "trinket",
+  "skin": "key-crypt",
+  "stats": {},
+  "about": "A heavy iron key as long as a hand, oiled bright: the key of the Varga mausoleum in the churchyard."
+ }
+}

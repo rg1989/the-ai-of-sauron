@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Figures: dev page</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #1c1916;
+        color: #eee3cf;
+        font:
+          13px/1.4 system-ui,
+          sans-serif;
+      }
+      #stage {
+        position: absolute;
+        inset: 0 260px 0 0;
+      }
+      #panel {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 244px;
+        padding: 8px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        background: #26211c;
+      }
+      #panel h3 {
+        margin: 10px 0 4px;
+        font-size: 12px;
+        text-transform: uppercase;
+        color: #b9a98c;
+      }
+      #panel button,
+      #panel select {
+        margin: 2px;
+        padding: 3px 7px;
+        background: #3a3229;
+        color: #f1e7d4;
+        border: 1px solid #5a4d3e;
+        border-radius: 4px;
+      }
+      #panel select {
+        width: 220px;
+      }
+      #log {
+        white-space: pre-wrap;
+        word-break: break-all;
+        font:
+          11px ui-monospace,
+          monospace;
+        color: #cdbf9f;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="panel">
+      <h3>Figure</h3>
+      <select id="who"></select>
+      <h3>Cues</h3>
+      <div id="cues"></div>
+      <h3>Blows (the use's weapon goes into the hand)</h3>
+      <div id="blows"></div>
+      <h3>Talk and turns</h3>
+      <div id="marks"></div>
+      <h3>Camera</h3>
+      <div id="views"></div>
+      <h3>Log</h3>
+      <div id="log"></div>
+    </div>
+    <script type="module">
+      // The cast of the first slice in a row on a plain ground, with one tall box in front of two of them
+      // (their x-ray silhouettes), and every cue on any figure. A fake server builds each beat's snapshot.
+      //   window.figs: {stage, board, state, play(cue, who, extra) -> Promise, speak(id), turn(id),
+      //                 down(id, down), view(name), stand(knot), freeze(afterMs), thaw(), log}
+      //                 blow(id, {target, use, outcome, crit}) (an attack, then its hit or miss and a throw's drop),
+      //                 arm(id, item, slot) (any item in a hand; figures-blows.js)
+      //   ?knot=knot|line|pie|ladder|crowd stands those figures close at the start (figures-knots.js)
+      //   ?cast=<catalogue key>,<key>[&hold=<item>] those figures in a row in place of the fixed cast
+      //   (castOf, figures-server.js): figs.view('<last part of the key>') looks at one close up
+      //   extra: give {to, from: "stock", item}, drop {from: "pack", item}, walk {to}, attack {target, use}
+      // It reads content/catalog/*.json; ?catalog=fixtures reads web/dev/fixtures/ (built pies, emotes).
+      import { H, ROW, W, castOf, copy, fig, makeNext, stateOf } from "./figures-server.js";
+      import { KNOTS, standIn } from "./figures-knots.js";
+      import { makeMiniStage } from "./mini-stage.js";
+      import { blowRows, makeBlows } from "./figures-blows.js";
+      import { installClock } from "./figures-clock.js";
+      import { makeFigures } from "../js/board/figures/index.js";
+
+      const clock = installClock(window);
+      const BOX = { x: 20.5, y: ROW + 2.6, w: 3.4, d: 0.6, h: 2.6 }; // in front of Fizzwick and Nubbin
+      const log = (text) =>
+        (document.getElementById("log").textContent = `${text}\n${figs.log.slice(-1)}`.trim());
+
+      async function catalogOf() {
+        const fixture = new URLSearchParams(location.search).get("catalog") === "fixtures";
+        const from = fixture ? "./fixtures" : "/content/catalog";
+        const read = (name) => fetch(`${from}/${name}.json`).then((r) => r.json());
+        const [figures, skins, items] = await Promise.all(["figures", "skins", "items"].map(read));
+        return { figures, skins, items };
+      }
+
+      // like: the cue whose next snapshot this one has (slain and rested leave the board as a burst does)
+      async function play(cue, who, extra = {}, like = cue) {
+        const s = copy(figs.state);
+        const beat = beatOf(s, like, who, extra);
+        s.v += 1;
+        figs.state = s;
+        const full = { kind: "cue", cue, seq: s.v, v: s.v, ...beat, state: s };
+        const shown = { ...beat, state: undefined, path: beat.path?.length };
+        figs.log.push(`${cue} ${beat.who || ""} ${JSON.stringify(shown)}`);
+        log(`playing ${cue} on ${beat.who}`);
+        const t0 = performance.now();
+        await figs.board.cue(full);
+        log(`${cue} on ${beat.who}: ${Math.round(performance.now() - t0)} ms`);
+        refreshWho();
+        return full;
+      }
+
+      // ---------------------------------------------------------------- the camera
+      const VIEWS = {
+        row: { x: W / 2 - 1, y: ROW + 0.5, yaw: 0, tilt: 0.42, dist: 30 },
+        box: { x: 20.5, y: ROW + 0.5, yaw: 0, tilt: 0.2, dist: 11 },
+        behind: { x: W / 2 - 1, y: ROW + 0.5, yaw: Math.PI, tilt: 0.5, dist: 30 },
+        top: { x: W / 2, y: H / 2, yaw: 0, tilt: 1.45, dist: 34 },
+      };
+
+      // view(name | id | {x, y, yaw, tilt, dist}): a named view, a figure close up, or any camera
+      function view(name) {
+        if (typeof name === "object") return figs.stage.view({ ...VIEWS.row, ...name });
+        if (VIEWS[name]) return figs.stage.view(VIEWS[name]);
+        const f = fig(figs.state, name);
+        if (!f) throw new Error(`no view or figure ${name}`);
+        figs.stage.view({ x: f.cell[0] + 0.5, y: f.cell[1] + 0.5, yaw: 0, tilt: 0.25, dist: 5.5 });
+      }
+
+      // ---------------------------------------------------------------- the panel
+      const CUES = [
+        "walk",
+        "attack",
+        "hit",
+        "miss",
+        "heal",
+        "rise",
+        "down",
+        "drop",
+        "pick_up",
+        "give",
+        "equip",
+        "level_up",
+        "feature",
+        "flee",
+        "burst",
+        "spawn",
+        "travel",
+        "join_party",
+        "leave_party",
+      ];
+      const EMOTES = ["wave", "cheer", "laugh", "bow", "dance", "scared"];
+
+      function button(parent, text, run) {
+        const b = document.createElement("button");
+        b.textContent = text;
+        b.onclick = () => Promise.resolve(run()).catch((e) => log(`error: ${e.message}`));
+        document.getElementById(parent).appendChild(b);
+      }
+
+      const chosen = () => document.getElementById("who").value;
+
+      function refreshWho() {
+        const select = document.getElementById("who");
+        const was = select.value;
+        select.innerHTML = figs.state.figures
+          .map((f) => `<option value="${f.id}">${f.name} (${f.id})</option>`)
+          .join("");
+        if (figs.state.figures.some((f) => f.id === was)) select.value = was;
+      }
+
+      function panel() {
+        for (const cue of CUES) button("cues", cue, () => play(cue, chosen()));
+        button("cues", "give from stock", () => play("give", chosen(), { from: "stock" }));
+        button("cues", "drop from pack", () => play("drop", chosen(), { from: "pack" }));
+        button("cues", "slain", () => play("slain", chosen(), {}, "burst")); // a slay act's ends (cue-end.js)
+        button("cues", "rested", () => play("rested", chosen(), {}, "burst"));
+        button("cues", "fade", () => play("fade", chosen(), {}, "burst")); // let go, gone by a bargain
+        for (const e of EMOTES) button("cues", `emote ${e}`, () => play("emote", chosen(), { emote: e }));
+        button("marks", "speak", () => figs.speak(chosen()));
+        button("marks", "no one speaks", () => figs.speak(null));
+        button("marks", "turn", () => play("turn", chosen()));
+        button("marks", "no turn", () => play("turn", null));
+        button("marks", "down", () => figs.down(chosen(), true));
+        button("marks", "up", () => figs.down(chosen(), false));
+        blowRows("blows", figs, chosen, log);
+        for (const name of Object.keys(VIEWS)) button("views", name, () => view(name));
+        button("views", "close up", () => view(chosen()));
+        refreshWho();
+      }
+
+      // ---------------------------------------------------------------- start
+      const figsCatalog = await catalogOf();
+      const beatOf = makeNext(figsCatalog);
+      const stage = makeMiniStage(document.getElementById("stage"), W, H);
+      stage.box(BOX.x, BOX.y, BOX.w, BOX.d, BOX.h);
+      const board = makeFigures(stage, figsCatalog);
+      const figs = {
+        stage,
+        board,
+        catalog: figsCatalog,
+        state: stateOf(figsCatalog, castOf(location.search)),
+        log: [],
+        play,
+        view,
+        speak: (id) => board.speaking(id),
+        // Stop the board's clock `afterMs` from now (a screenshot shows that moment); thaw starts it again.
+        // Its timers wait too (figures-clock.js): the next cue of a blow does not start in a frozen moment.
+        freeze: (afterMs = 0) =>
+          new Promise((done) =>
+            setTimeout(() => {
+              clock.freeze();
+              done(performance.now());
+            }, afterMs),
+          ),
+        thaw: () => clock.thaw(),
+        // As the server tells it: no down field, a figure at 0 HP (a person here) lies down.
+        down(id, down = true) {
+          figs.state = copy(figs.state);
+          const me = fig(figs.state, id);
+          me.hp = down ? 0 : me.max_hp;
+          return board.sync(figs.state);
+        },
+        turn: (id) => play("turn", id),
+        // Stand figures close (figures-knots.js): a knot's name or {id: [x, y]}; the rest go far off.
+        stand(knot) {
+          const cells = typeof knot === "string" ? KNOTS[knot] : knot;
+          if (!cells) throw new Error(`no knot ${knot}`);
+          figs.state = standIn(figs.state, cells);
+          return board.sync(figs.state);
+        },
+      };
+      Object.assign(figs, makeBlows(figs));
+      window.figs = figs;
+      view("row");
+      panel();
+      const knot = new URLSearchParams(location.search).get("knot");
+      if (knot && !KNOTS[knot]) throw new Error(`no knot ${knot}`);
+      if (knot) figs.state = standIn(figs.state, KNOTS[knot]);
+      await board.sync(figs.state);
+      figs.ready = true;
+      log(`ready: ${figs.state.figures.length} figures; errors: ${board.errors().length}`);
+    </script>
+  </body>
+</html>
