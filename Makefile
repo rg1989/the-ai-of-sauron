@@ -1,5 +1,9 @@
 .PHONY: play play-lan stop assets voices check format test
 
+# Plain `make` starts the game, whatever the order of the targets below (it downloaded the art for a while on
+# 2026-12-01, when `assets` stood first).
+.DEFAULT_GOAL := play
+
 # The art and the music (about 550 MB) from the latest release into art/ and music/: they are not in git, and the
 # game cannot start without them. The archive is made by `uv run python -m tools.assets pack`.
 ASSETS = https://github.com/rg1989/the-ai-of-sauron/releases/latest/download/art-and-music.tar.gz
