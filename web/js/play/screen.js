@@ -9,7 +9,11 @@
 // guest's waiting screen, ...); the parts render by the phase, so a play screen behind the title keeps the newest
 // state and the board runs behind it. body[data-phase] is the server's phase, body[data-view] the view.
 //
-//   makeScreen({parts, meId(), viewOf(state)?, onView(view)?}) -> {latest(state), shown(state)}
+// The curtain (play/curtain.js): while it is down the board is not started and gets no shown state (the curtain
+// keeps it); showNow is the curtain's rise: the board starts if it has not, and takes the state.
+//
+//   makeScreen({parts, meId(), viewOf(state)?, onView(view)?, curtain?}) -> {latest(state), shown(state),
+//     showNow(state) -> the board's promise while it is busy, else null, started() -> the board has started}
 //     parts: {lobby, composer, turnbar, hud, boardView, replies?}; viewOf: the phase by default; onView: told the
 //     view at every render (the menu backdrop, ui/backdrop.js); replies: ui/replies.js makeReplies
 
@@ -36,7 +40,22 @@ function itemNamer(boardView) {
   };
 }
 
-export function makeScreen({ parts, meId, viewOf = (state) => state.phase, onView = () => {} }) {
+const NO_CURTAIN = { isDown: () => false, keep: () => false };
+
+// The shown state off the board, painted before the board hears the turn: the strip, the turn bar, the party cards.
+function paintShown({ turnbar, boardView }, state, me, paintBar) {
+  turnbar.strip(turnView(state, me));
+  paintBar();
+  renderParty(byId("party"), partyCards(state, me), itemNamer(boardView));
+}
+
+export function makeScreen({
+  parts,
+  meId,
+  viewOf = (state) => state.phase,
+  onView = () => {},
+  curtain = NO_CURTAIN,
+}) {
   const { lobby, composer, turnbar, hud, boardView, replies = null } = parts;
   let boardStarted = false;
   let newest = null;
@@ -64,12 +83,13 @@ export function makeScreen({ parts, meId, viewOf = (state) => state.phase, onVie
     const view = viewOf(state);
     setView(state.phase, view);
     onView(view);
-    if (boardStarted) boardView.setActive?.(view === "play");
+    const live = view === "play" && !curtain.isDown(); // under the curtain nothing of the board runs
+    if (boardStarted) boardView.setActive?.(live);
     if (state.phase !== "play") leavePlay();
     if (state.phase === "lobby") return lobby.render(state);
     if (state.phase !== "play") return;
-    if (view === "play") startBoard(); // never behind the title: nothing of a game loads before one is chosen
-    boardView.setActive?.(view === "play");
+    if (live) startBoard(); // never behind the title: nothing of a game loads before one is chosen
+    boardView.setActive?.(live);
     composer.render(state);
     newest = state;
     paintBar();
@@ -82,13 +102,25 @@ export function makeScreen({ parts, meId, viewOf = (state) => state.phase, onVie
   // finding 1: a hero's plate under her own turn bar).
   function shown(state) {
     if (state.phase !== "play") return;
-    boardView.show(state);
-    turnbar.strip(turnView(state, meId()));
-    seen = state;
-    paintBar();
-    renderParty(byId("party"), partyCards(state, meId()), itemNamer(boardView));
-    boardView.turn(state.fight ? currentOf(state.fight) : null);
+    if (curtain.keep(state)) return; // the curtain is down: the board waits with this state
+    showNow(state);
   }
 
-  return { latest, shown };
+  // The board takes the state now: a shown state while the curtain is up, or the curtain's rise. The board starts
+  // here if the play view shows and it has not started. Behind the title it has not started and gets no state
+  // (nothing waits in it for a start that may never come): it takes it when the play view shows.
+  function showNow(state) {
+    if (viewOf(newest || state) === "play") {
+      startBoard();
+      boardView.setActive?.(true);
+    }
+    if (boardStarted) boardView.show(state);
+    seen = state;
+    paintShown({ turnbar, boardView }, state, meId(), paintBar);
+    if (!boardStarted) return null;
+    boardView.turn(state.fight ? currentOf(state.fight) : null);
+    return boardView.settled?.() ?? null;
+  }
+
+  return { latest, shown, showNow, started: () => boardStarted };
 }

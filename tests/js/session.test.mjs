@@ -211,3 +211,55 @@ test("a hello of another build reloads the page, after taking up the game", asyn
   assert.deepEqual(posted, [["load", { slot: "s1" }]]);
   assert.equal(reloaded, 1);
 });
+
+// ---- the curtain (play/curtain.js; owner, 2026-12-01): a game opens on its first picture, never on the controls
+// over an empty screen. The session lowers it on a game's first beat, before the state reaches the screen.
+function withCurtain() {
+  const base = setup();
+  const curtain = {
+    down: () => base.events.push("curtain down"),
+    rise: () => base.events.push("curtain rise"),
+  };
+  const quiet = () => {};
+  const session = makeSession({
+    me: { id: null, name: "" },
+    states: base.states,
+    player: { play: (beat) => void base.events.push(`play ${beat.seq}`), cancel: quiet },
+    heard: { report: quiet },
+    voice: { stop: quiet },
+    subtitles: { clear: quiet },
+    cutscene: { sync: quiet },
+    log: { fill: quiet },
+    lobby: { setName: quiet },
+    speakerKind: () => "figure",
+    curtain,
+  });
+  return { ...base, session };
+}
+
+test("a game's first beat lowers the curtain before its state reaches the screen", () => {
+  const { session, events } = withCurtain();
+  session.hello({ me: {}, state: { v: 1, seq: 4, phase: "lobby", game: "g1" }, log: [] });
+  events.length = 0;
+  session.beat({ seq: 5, kind: "state", state: { v: 2, phase: "play", game: "g1" } });
+  assert.deepEqual(events.slice(0, 3), ["curtain down", "latest v2", "play 5"]);
+  session.beat({ seq: 6, kind: "state", state: { v: 3, phase: "play", game: "g1" } });
+  assert.equal(events.filter((e) => e === "curtain down").length, 1, "the game's later beats leave it alone");
+});
+
+test("another game's first beat (a save loaded in play) lowers the curtain too", () => {
+  const { session, events } = withCurtain();
+  session.hello({ me: {}, state: { v: 1, seq: 4, phase: "play", game: "g1" }, log: [] });
+  events.length = 0;
+  session.beat({ seq: 9, kind: "state", state: { v: 2, phase: "play", game: "g2" } });
+  assert.equal(events[0], "curtain down");
+});
+
+test("a hello shows its state behind the curtain and raises it: the controls come with the board", () => {
+  const { session, events } = withCurtain();
+  session.hello({ me: {}, state: { v: 7, seq: 30, phase: "play", game: "g1" }, log: [] });
+  const down = events.indexOf("curtain down");
+  const shown = events.indexOf("sync v7");
+  const rise = events.indexOf("curtain rise");
+  assert.ok(down >= 0 && down < shown && shown < rise, `${events}`);
+});

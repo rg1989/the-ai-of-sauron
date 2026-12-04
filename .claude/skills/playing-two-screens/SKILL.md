@@ -60,6 +60,12 @@ tools/playthrough/server.sh <run> stop
 All promises in `report.md` held; both screens show the same fighter in the same `v`; no toast "The DM lost the
 thread"; every speaker stands on the board; the party arrives together and the cutscene shows them all.
 
+The order on screen holds (the curtain: `web/js/play/curtain.js`, docs/SPEC.md section 7). At Begin, at Load game,
+at Continue on the title and at every cutscene: no control shows over an empty or loading board, the board does not
+flash between two paintings, and the painting goes only when the board stands. Look at the first seconds after
+Begin and at the seconds after the last line of a scene, on a page loaded fresh (a page that played before has the
+board in memory and hides a late load).
+
 ## Mistakes already made
 
 R4 (screens opened before an edit), R6 (a black board, cause only in the console: read `eye.mjs logs`), R10 (fight

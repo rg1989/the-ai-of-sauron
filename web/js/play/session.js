@@ -4,7 +4,11 @@
 // is taken as the latest state at once, then played in turn (play/timeline.js); once played, its state is shown
 // (the board syncs it) and its seq reported heard.
 //
-//   makeSession({me, states, player, heard, voice, subtitles, cutscene, log, lobby, speakerKind})
+// The curtain (play/curtain.js) goes down on a game's first beat, before its state reaches the screen: nothing of
+// the board loads and no control shows until the game's first picture. A hello shows its state behind the curtain
+// and raises it at once: the controls come with the board, not before it.
+//
+//   makeSession({me, states, player, heard, voice, subtitles, cutscene, log, lobby, speakerKind, curtain?})
 //     -> {hello(data), beat(data), timeline}
 //     me: {id, name}, filled from the hello; heard: net/heard.js; player: play/player.js
 
@@ -18,8 +22,18 @@ function replyOver(timeline, state) {
   return !timeline.waiting() && !(floor && WORKING.has(floor.busy));
 }
 
+const NO_CURTAIN = { down() {}, rise() {} };
+
+// This state is the first of a game on this screen: play after the lobby or the menu, or another game's.
+function begins(before, state) {
+  if (!state || state.phase !== "play") return false;
+  if (!before || before.phase !== "play") return true;
+  return Boolean(before.game && state.game && before.game !== state.game);
+}
+
 export function makeSession(deps) {
   const { me, states, player, heard, voice, subtitles, cutscene, log, lobby, speakerKind } = deps;
+  const curtain = deps.curtain || NO_CURTAIN;
 
   const timeline = createTimeline({
     play: player.play,
@@ -38,18 +52,22 @@ export function makeSession(deps) {
     player.reset?.();
     voice.stop();
     subtitles.clear();
+    curtain.down(); // the state shows behind the curtain
     states.reset(data.state);
     cutscene.reset?.();
     cutscene.sync(data.state);
     log.fill(data.log || [], speakerKind);
     heard.reset?.();
     heard.report(data.state.seq);
+    curtain.rise(); // the board takes it now; the controls come back when it stands
   }
 
   // Another game's first beat (a save loaded, a new adventure): what the old game still had waiting is dropped, its
   // voice and its words stop, so none of it plays over the new game (owner, 2026-11-22).
   function beat(data) {
-    const was = states.latest && states.latest.game;
+    const before = states.latest;
+    const was = before && before.game;
+    if (begins(before, data.state)) curtain.down(); // a game's first beat: nothing shows before its first picture
     if (data.state) states.take(data.state);
     if (data.state && was && data.state.game && data.state.game !== was && typeof data.seq === "number") {
       timeline.reset(data.seq - 1);

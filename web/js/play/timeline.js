@@ -4,7 +4,8 @@
 // voice ends, a roll card for its time, a cue until the board has shown it); any other beat applies at once.
 //
 //   createTimeline({play, done, cancel, limit, clock}) -> {push(beat), reset(seq), current(), waiting()}
-//     play(beat)   show the beat; return a promise to hold the queue
+//     play(beat, ahead)   show the beat; return a promise to hold the queue. ahead() -> the beats that wait
+//                  behind it at that moment, in order, as a copy (the player looks ahead: play/player.js)
 //     done(beat)   the beat has been played (the screen then shows its state and reports it heard)
 //     cancel(beat) the beat held the queue past the limit: stop it (its voice, its card) before the next one plays
 //     limit        ms: a beat never holds the queue longer than this (default LIMIT_MS). It is a last resort: every
@@ -40,9 +41,9 @@ function stop(cancel, beat) {
   }
 }
 
-function startPlay(play, beat) {
+function startPlay(play, beat, ahead) {
   try {
-    return play(beat);
+    return play(beat, ahead);
   } catch (error) {
     console.error("a beat failed to play", beat, error);
     return undefined;
@@ -70,7 +71,7 @@ export function createTimeline({ play, done, cancel = () => {}, limit = LIMIT_MS
       const beat = queue.shift();
       playing = beat;
       floor = Math.max(floor, beat.seq);
-      const held = startPlay(play, beat);
+      const held = startPlay(play, beat, () => queue.slice());
       if (!held || typeof held.then !== "function") {
         finish(beat, epoch);
         continue;

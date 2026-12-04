@@ -486,12 +486,29 @@ walks in from the nearest edge or door; a hired guide follows the party through 
   `game/rules/story_moves.py`): when a quest finishes the figure goes there once, walking out through the nearest
   way out when a hero sees it (a `flee` cue), else at once, with a quiet `story_move` beat; the BOARD says where they
   went.
-- A cutscene plays on the board, never as a picture with cut-outs: the painted backdrop shows only as a title card
-  for 2.5 s, then the camera frames the speakers where they stand. A mature act's interlude is not a cutscene: its
-  card stays while its own reply's lines play, then the board is back (section 5d). Its fixed lines are voiced, then the DM plays its
+- A cutscene is cinematic (the owner, 2026-11-22): its painting fills the screen for the whole scene, with the
+  speaker's painted face at a side and only the words and Skip over it (`web/js/ui/cutscene.js`); the figures take
+  their places on the board under it. A mature act's interlude is not a cutscene: its card stays while its own
+  reply's lines play, then the board is back (section 5d). A cutscene's fixed lines are voiced, then the DM plays its
   beat. An arrival cutscene starts after the whole party has arrived. A cutscene speaker must stand on the board in
   that zone (the check fails otherwise). The Underburrow's toll kobolds meet visitors at the ladder, speak, then walk
   back to their bridge.
+- **The curtain: the order of what a screen shows** (`web/js/play/curtain.js`, `web/js/play/staging.js`; the owner,
+  2026-12-01: "It should have been done in order, saving the resources for when they're needed. It should have felt
+  smooth. And it should be throughout the whole campaign, the whole game. Always."). The board is the last thing to
+  load, and nothing shows it, or the controls over it, before it stands. While the curtain is down the board gets
+  no state: nothing of it loads, draws or moves, and the controls are put away (`body.curtain`).
+  - It is down from a game's first beat until the first thing that game shows. A new game opens on its intro's
+    painting. A loaded game, a page loaded again and Continue on the title open on the board with its controls,
+    never on the controls over an empty screen.
+  - It is down while a cutscene's painting is up. One scene after another (the intro, then the act's opening scene)
+    keeps the painting up: the board does not show in between.
+  - A beat whose next beat to show is a scene lowers the curtain as it ends: a travel into a zone with an arrival
+    scene does not load that zone only to cover it.
+  - Under the painting a cue is not played on the board; its state stands there when the curtain rises.
+  - At a scene's `off` beat the painting stays until the board has taken the state it waited with and stands (its
+    zone loads only then, if it has none). Then the painting goes and the controls come back.
+  - The board's watchdog does not take a board under the curtain for a stuck one (`web/js/ui/board-watch.js`).
 
 ## 8. The 3D board
 

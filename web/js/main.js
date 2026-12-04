@@ -23,6 +23,7 @@ import { makeSubtitles } from "./ui/subtitles.js";
 import { makeLog } from "./ui/log.js";
 import { makeRollCard } from "./ui/dice.js";
 import { makeCutscene } from "./ui/cutscene.js";
+import { makePageCurtain } from "./play/curtain.js";
 import { makeHud } from "./ui/hud.js";
 import { makeComposer } from "./ui/composer.js";
 import { makeMic } from "./ui/mic.js";
@@ -136,6 +137,8 @@ const boardView = makeBoardView(byId("board"), {
   onZone: (zone) => hud.setZone(zone.name),
   aiming: () => Boolean(chosenAttack()), // no walk square while an entry is chosen
 });
+// The curtain (play/curtain.js): the board loads last and nothing shows it, or the controls, before it stands.
+const curtain = makePageCurtain({ boardView, screen: () => screen, latest: () => states.latest });
 makeCompass(byId("compass"), () => boardView.yaw());
 makeMinimap(byId("minimap"), {
   state: () => states.latest,
@@ -200,6 +203,7 @@ const player = createPlayer({
   note: (text) => toast(text, { calm: true, ms: 7000 }),
   speakerKind,
   levelUp,
+  curtain,
 });
 const session = makeSession({
   me,
@@ -215,6 +219,7 @@ const session = makeSession({
   log,
   lobby: parts.lobby,
   speakerKind,
+  curtain,
 });
 // The panel's chosen entry: on my turn, or outside a fight (a blow starts one with it); none on another's turn.
 function chosenAttack() {
@@ -279,7 +284,11 @@ const settings = makeSettings({
   toast,
   onChange: () => pageMenus.pauseChanged(), // in play the settings opened from the game menu pause the table
 });
-const screen = makeScreen({ parts, meId, viewOf: () => pageMenus.view(), onView: backdrop.show });
+const repaintScreen = () => {
+  if (states.latest) screen.latest(states.latest);
+  if (states.shown) screen.shown(states.shown);
+};
+const screen = makeScreen({ parts, meId, viewOf: () => pageMenus.view(), onView: backdrop.show, curtain });
 const pageMenus = makePageMenus({
   states,
   me,
@@ -287,10 +296,7 @@ const pageMenus = makePageMenus({
   settings,
   voice,
   log,
-  refresh: () => {
-    if (states.latest) screen.latest(states.latest);
-    if (states.shown) screen.shown(states.shown);
-  },
+  refresh: () => (screen.started() ? repaintScreen() : curtain.behind(repaintScreen)), // the board's first showing
 });
 wireStates(states, { pageMenus, screen, settings, heroes, rightClick: windows.rightClick, restNote });
 const lobbyFoot = makeLobbyFoot({ post, meId }); // the difficulty, a mature act's scenes and agreement

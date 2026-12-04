@@ -80,8 +80,8 @@ export function makeHolds() {
     }),
     player: (player) => ({
       ...player,
-      play(beat) {
-        const playing = player.play(beat);
+      play(beat, ahead) {
+        const playing = player.play(beat, ahead);
         setTimeout(() => {
           const moment = momentOf(beat);
           moments.push(moment);

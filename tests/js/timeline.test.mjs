@@ -237,3 +237,45 @@ test("the last-resort limit does not run out while held", async () => {
   assert.deepEqual(cancelled, [1]);
   assert.deepEqual(played, [1, 2]);
 });
+
+// The player looks ahead (play/player.js: a scene that follows a scene keeps its painting up; a travel into a scene
+// does not load the zone first). It asks when it needs to know: the beats that wait may have come while it played.
+test("play can ask for the beats that wait behind the one it plays, as they are at that moment", () => {
+  const asks = [];
+  const timeline = createTimeline({
+    play(beat, ahead) {
+      asks.push(ahead);
+      return beat.hold ? new Promise(() => {}) : undefined;
+    },
+    done() {},
+    limit: 50,
+  });
+  timeline.push({ seq: 1, hold: true });
+  assert.deepEqual(asks[0](), []);
+  timeline.push({ seq: 3 });
+  timeline.push({ seq: 2 });
+  assert.deepEqual(
+    asks[0]().map((waiting) => waiting.seq),
+    [2, 3],
+  );
+});
+
+test("the beats that wait are a copy: a player cannot change the queue", async () => {
+  const played = [];
+  const hold = deferred();
+  const timeline = createTimeline({
+    play(beat, ahead) {
+      played.push(beat.seq);
+      ahead().length = 0;
+      return beat.seq === 1 ? hold.promise : undefined;
+    },
+    done() {},
+    limit: 5000,
+  });
+  timeline.push({ seq: 1 });
+  timeline.push({ seq: 2 });
+  timeline.push({ seq: 3 });
+  hold.resolve();
+  await tick();
+  assert.deepEqual(played, [1, 2, 3]);
+});

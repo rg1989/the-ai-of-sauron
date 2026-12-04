@@ -8,6 +8,22 @@ Two campaigns:
 - **The Runaway Bestiary** (the Dappled Downs): a light storybook adventure, from Thimblewick to the Underburrow.
 - **The Invitation** (Karnholt Vale): a gothic story for adults (18+), built on _Dracula_ and _Carmilla_.
 
+<p>
+  <img src="docs/screenshots/title.jpg" width="49%" alt="The title screen">
+  <img src="docs/screenshots/stories.jpg" width="49%" alt="The story page: The Runaway Bestiary and The Invitation">
+</p>
+<p>
+  <img src="docs/screenshots/intro-runaway-bestiary.jpg" width="49%" alt="The Runaway Bestiary: the opening, told over its painting">
+  <img src="docs/screenshots/board-thimblewick.jpg" width="49%" alt="The Runaway Bestiary: the professor's tower in Thimblewick on the 3D board">
+</p>
+<p>
+  <img src="docs/screenshots/intro-the-invitation.jpg" width="49%" alt="The Invitation: the opening, over the Carrow Pass">
+  <img src="docs/screenshots/board-karnholt.jpg" width="49%" alt="The Invitation: Karnholt at dusk on the 3D board">
+</p>
+
+Each story opens on its painting, told by the narrator. Then the 3D board shows: every figure is its model, the DM's
+ready replies are over the text box, and the hero's actions are under it.
+
 ## What you need
 
 - A Mac with Apple silicon. The game is developed and tested there.
@@ -31,7 +47,7 @@ Two campaigns:
    make voices
    ```
 
-4. Set the DM's key (see "Keys"):
+4. Set the DM's key (see "Keys"; `SETUP.md` has every step for the DM, the decider and the voices):
 
    ```bash
    export ZAI_API_KEY=your-key
@@ -129,6 +145,10 @@ empty folder and runs the content check there. An archive that a fresh clone can
 
 Read `CLAUDE.md`, then `docs/SPEC.md`, `docs/contracts.md` and `docs/acceptance.md`. Lessons are in
 `docs/LESSONS.md`, the skills in `.claude/skills/`. `content/README.md` tells how to write a campaign.
+
+**With a coding agent.** `AGENTS.md` tells any agent where to start, which guide fits which job, and which lines
+of `CLAUDE.md` are about the first owner's own computers and accounts. Claude Code reads `CLAUDE.md` and the skills
+by itself. To set up the game, ask the agent to follow `SETUP.md`.
 
 ```bash
 make check

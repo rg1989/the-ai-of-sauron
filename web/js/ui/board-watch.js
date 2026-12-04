@@ -2,7 +2,8 @@
 // fault on screen, for a whole cutscene and fight; a reload drew it fine). Ticked about once a second, it tells
 // once (onStuck) when the board has drawn no frame for STOPPED_MS while the page is shown ("stopped": its frame
 // loop failed), when the browser took its drawing context ("lost"), or when the camera holds a value that is not a
-// number ("camera": it draws nothing but black).
+// number ("camera": it draws nothing but black). A board that is not meant to draw (a hidden page, a menu over the
+// game, the curtain down) is never stuck.
 //
 //   makeBoardWatch({frame() -> count, view() -> {x, y, yaw, tilt, dist} | null, visible() -> bool, onStuck(why)})
 //     -> {tick(ms), lost()}
@@ -66,10 +67,13 @@ function onStuck(why, onFault) {
   setTimeout(() => location.reload(), 1500);
 }
 
-function boardVisible() {
-  if (document.visibilityState !== "visible") return false;
-  const view = document.body?.dataset?.view;
+// The board is meant to draw now: the page is shown, the play view is up and the curtain is not down (under the
+// curtain the board is held still on purpose: play/curtain.js).
+export function boardVisible(doc = document) {
+  if (doc.visibilityState !== "visible") return false;
+  const view = doc.body?.dataset?.view;
   if (view && view !== "play") return false;
+  if (doc.body?.classList?.contains("curtain")) return false;
   return true;
 }
 

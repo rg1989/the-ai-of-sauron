@@ -147,6 +147,22 @@ body.cine-full #initiative {
   visibility: hidden;
 }
 
+/* The curtain is down (play/curtain.js): the board is not there yet, so none of the controls over it show, with or
+   without a painting: a game opens on its first picture, never on the controls over an empty screen. */
+body.curtain #composer,
+body.curtain #composerNote,
+body.curtain #panelbox,
+body.curtain #replies,
+body.curtain #heroCard,
+body.curtain #minimap,
+body.curtain #party,
+body.curtain #initiative,
+body.curtain #zone,
+body.curtain #compass,
+body.curtain #corner {
+  visibility: hidden;
+}
+
 /* the words over a bright painting stay easy to read: a soft dark pool behind them */
 body.cine-full #subtitle {
   padding: 18px 60px 14px;

@@ -107,3 +107,42 @@ test("reset hides the title card cleanly and cancels an in-flight open", async (
   assert.equal(card.hidden, false);
   assert.equal(card.classList.contains("out"), false);
 });
+
+// The curtain (play/curtain.js; owner, 2026-12-01): the off beat does not show an empty or half-loaded board. The
+// painting and the put-away controls stay until `until` ends (the board stands), then the painting fades.
+test("the off beat keeps the painting and the controls away until the board stands", async () => {
+  const cutscene = makeCutscene({ card, bars });
+  cutscene.open(beat);
+  let stands;
+  let ended = false;
+  cutscene.close({ until: () => new Promise((r) => (stands = r)) }).then(() => (ended = true));
+  await flush();
+  assert.equal(cutscene.active(), false, "the scene is over: the board may load behind the painting");
+  assert.equal(card.hidden, false);
+  assert.equal(document.body.classList.contains("cine-full"), true);
+  assert.equal(cine(), true);
+  stands();
+  await flush();
+  assert.equal(document.body.classList.contains("cine-full"), false);
+  assert.equal(cine(), false);
+  mock.timers.tick(1000);
+  await flush();
+  assert.equal(card.hidden, true);
+  assert.equal(ended, true);
+});
+
+test("a scene that opens while the painting waits for the board keeps the painting", async () => {
+  const cutscene = makeCutscene({ card, bars });
+  cutscene.open(beat);
+  let stands;
+  cutscene.close({ until: () => new Promise((r) => (stands = r)) });
+  await flush();
+  cutscene.open({ ...beat, id: "pass-closes", title: "The Pass Closes" });
+  stands();
+  await flush();
+  mock.timers.tick(1000);
+  await flush();
+  assert.equal(card.hidden, false);
+  assert.equal(document.body.classList.contains("cine-full"), true);
+  assert.equal(cutscene.active(), true);
+});

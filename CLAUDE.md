@@ -2,6 +2,7 @@
 
 A voiced, multiplayer, 3D game master. Python 3.13 in `game/`, plain ES modules and three.js in `web/js/`, content
 in `content/`. Read `docs/SPEC.md` first, then `docs/contracts.md` (exact shapes) and `docs/acceptance.md`.
+To set up the game and its keys (the DM's brain, the decider, the voices), follow `SETUP.md`.
 Lessons from the old project are in `docs/LESSONS.md`. Project skills are in `.claude/skills/`.
 
 ## The three rules

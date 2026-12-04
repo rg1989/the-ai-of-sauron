@@ -3,10 +3,14 @@
 // a warm flicker of light over it; the scene's title shows for TITLE_MS, then fades. A second `on` beat of the same
 // scene (the opening: the pass, then the village) cross-fades to its new still. While someone speaks, their painted
 // face slides in from a side (the next speaker from the other), with their name; the narrator shows none. Only the
-// subtitles and Skip stay over it (body.cine-full). The off beat fades it all out. Letterbox bars frame it.
+// subtitles and Skip stay over it (body.cine-full). The off beat fades it all out, but only once the board stands
+// behind it (`until`: play/curtain.js): the painting never gives way to an empty or half-loaded board. A scene that
+// opens meanwhile keeps the painting. Letterbox bars frame it.
 //
-//   makeCutscene({card, bars, faceOf(id)?}) -> {open(beat) -> Promise, close(), reset(), sync(state), speak(beat),
-//     quiet(), active()}
+//   makeCutscene({card, bars, faceOf(id)?}) -> {open(beat) -> Promise, close({until()?}) -> Promise, reset(),
+//     sync(state), speak(beat), quiet(), active()}
+//     close: until() -> a promise of the board standing; the painting and the put-away controls stay till then
+//     active(): a scene's painting is up and the scene goes on (false from the off beat, also while it waits)
 //     faceOf(id) -> the url of that figure's face, or null: a hero's portrait, else art/faces/<model>.jpg (main.js)
 //     sync(state): a screen that reconnects in the middle of a cutscene gets the bars (no painting), with the title
 //     if this page saw the cutscene begin.
@@ -98,10 +102,12 @@ export function makeCutscene({ card, bars, faceOf = () => null }) {
     if (mine === run) title.classList.add("gone");
   }
 
-  async function close() {
+  async function close({ until = null } = {}) {
     const mine = ++run;
     showing = null;
     quiet();
+    if (until) await until(); // the board loads behind the painting; a scene that opens meanwhile keeps it
+    if (mine !== run) return;
     letterbox(false);
     document.body.classList.remove("cine-full");
     card.classList.add("out");
